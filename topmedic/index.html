@@ -92,6 +92,31 @@
     .grid2,.igs,.passos,.preco{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}
     .barra{grid-template-columns:110px 1fr 44px}section{padding:52px 0}h2{font-size:26px}
   }
+
+  .botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .bt{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 26px;font-weight:700;font-size:15px;text-decoration:none}
+  .bt.ouro{background:linear-gradient(180deg,#fbe7a8,#e2b65c 50%,#b07d2c);color:#0b2c30}
+  .bt.linha{border:2px solid rgba(255,255,255,.5);color:#fff}
+  .tempo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+  .tempo div{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:20px}
+  .tempo b{display:block;color:var(--ciano);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+  .tempo h3{color:var(--azul);font-size:17px;margin-top:6px}
+  .tempo p{color:var(--sub);font-size:14px;margin-top:4px}
+  .riscado{font-size:18px;color:var(--sub);text-decoration:line-through;margin-left:8px;font-weight:600}
+  .regras{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}
+  .regras div{background:#fff;border-left:4px solid var(--ouro);border-radius:12px;padding:16px 18px;font-size:15px}
+  .regras b{color:var(--azul)}
+  .dep{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .dep blockquote{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:22px;font-size:15px;color:#2b3a44}
+  .dep cite{display:block;margin-top:10px;font-style:normal;font-weight:700;color:var(--azul);font-size:14px}
+  .port{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .port a{border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--azul2);text-decoration:none;font-weight:600}
+  details{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:18px 20px;margin-top:10px}
+  summary{cursor:pointer;font-weight:700;color:var(--azul)}
+  details p{color:var(--sub);margin-top:8px;font-size:15px}
+  .final{background:linear-gradient(135deg,var(--azul),var(--azul2) 60%,var(--ciano));color:#fff;border-radius:26px;padding:40px;text-align:center}
+  .final .botoes{justify-content:center}
+  @media (max-width:860px){.tempo,.regras,.dep{grid-template-columns:1fr}.final{padding:28px 20px}}
 </style>
 </head>
 <body>
@@ -101,8 +126,9 @@
 <div class="hero">
   <div class="wrap">
     <h1>Mais pacientes de Nova Iguaçu chegando direto no WhatsApp da TopMedic</h1>
-    <p>Vocês já têm a estrutura completa: nota 4,8 com 469 avaliações, +25 especialidades, exames no mesmo lugar e a Sofia atendendo no WhatsApp. O que falta é aparecer primeiro para quem está procurando agora.</p>
+    <p>Vocês já têm a estrutura completa: nota 4,8 com 469 avaliações, +25 especialidades, exames no mesmo lugar, o Cartão TopMais Saúde e a Sofia atendendo no WhatsApp. A ideia é colocar essas ofertas na frente de quem está procurando agora.</p>
     <div class="pills"><span class="pill">Google: quem busca agora</span><span class="pill">Instagram: quem mora perto</span><span class="pill">Tudo cai no WhatsApp</span><span class="pill">Relatório todo mês</span></div>
+    <div class="botoes"><a class="bt ouro" href="https://wa.me/5521984980723?text=Ol%C3%A1%2C%20Juan%21%20Sou%20da%20TopMedic%2C%20vi%20a%20pr%C3%A9via%20do%20plano%20de%20an%C3%BAncios.%20Podemos%20marcar%2015%20minutos%20para%20voc%C3%AA%20apresentar%3F" target="_blank" rel="noopener">Marcar 15 min na clínica</a><a class="bt linha" href="#proposta">Ver a proposta</a></div>
   </div>
 </div>
 
@@ -139,13 +165,13 @@
     <h2>Anúncios para quem mora perto</h2>
     <p class="sub">Para lembrar a região de que a TopMedic existe, com foco no que traz paciente recorrente.</p>
     <div class="igs">
-      <div class="ig"><div class="topo"><div class="av">TM</div><div>topmedicsaude<small>Patrocinado</small></div></div>
+      <div class="ig"><div class="topo"><img class="av" src="artes/logo-topmedic.png" alt="" style="background:none"><div>topmedicsaude<small>Patrocinado</small></div></div>
         <img class="arte-img" src="artes/topmais-feed.png" alt="">
         <div class="cta">Enviar mensagem <span>›</span></div></div>
-      <div class="ig"><div class="topo"><div class="av">TM</div><div>topmedicsaude<small>Patrocinado</small></div></div>
+      <div class="ig"><div class="topo"><img class="av" src="artes/logo-topmedic.png" alt="" style="background:none"><div>topmedicsaude<small>Patrocinado</small></div></div>
         <img class="arte-img" src="artes/psiquiatria-feed.png" alt="">
         <div class="cta">Saiba mais <span>›</span></div></div>
-      <div class="ig"><div class="topo"><div class="av">TM</div><div>topmedicsaude<small>Patrocinado</small></div></div>
+      <div class="ig"><div class="topo"><img class="av" src="artes/logo-topmedic.png" alt="" style="background:none"><div>topmedicsaude<small>Patrocinado</small></div></div>
         <img class="arte-img" src="artes/pneumologia-feed.png" alt="">
         <div class="cta">Agendar pelo WhatsApp <span>›</span></div></div>
     </div>
@@ -191,21 +217,76 @@
   </div>
 </section>
 
-<section>
+<section id="proposta">
   <div class="wrap">
-    <span class="tag">Investimento</span>
-    <h2>Como funciona</h2>
+    <span class="tag">Proposta</span>
+    <h2>Piloto de 30 dias, sem compromisso</h2>
+    <p class="sub">Para vocês verem funcionando antes de decidir. Se no fim dos 30 dias não fizer sentido, a gente encerra ali.</p>
+    <div class="tempo">
+      <div><b>Semana 1</b><h3>Configuração</h3><p>Contas no nome da TopMedic, artes aprovadas por vocês, links do WhatsApp rastreados.</p></div>
+      <div><b>Semana 2</b><h3>Anúncios no ar</h3><p>Google e Instagram rodando, com o primeiro relatório parcial para vocês.</p></div>
+      <div><b>Semana 4</b><h3>Reunião de resultado</h3><p>Mostro quantas conversas cada anúncio trouxe e o custo de cada uma. Vocês decidem se seguem.</p></div>
+    </div>
     <div class="preco">
       <div class="card dest">
-        <h3>Gestão de tráfego (Google + Instagram)</h3>
-        <div class="v">a partir de R$ 500/mês</div>
-        <ul><li>Criação e ajuste dos anúncios toda semana</li><li>Segmentação só na região</li><li>Link do WhatsApp rastreado por anúncio</li><li>Relatório mensal e conversa direta comigo</li></ul>
+        <h3>Piloto de 30 dias: gestão de tráfego</h3>
+        <div class="v">R$ 350 <span class="riscado">R$ 500</span></div>
+        <ul><li>Campanhas no Google e no Instagram</li><li>Artes no estilo da TopMedic (como as desta página)</li><li>Segmentação só na região</li><li>Relatório na 2ª semana e reunião no fim do mês</li><li>Bônus: ajustes na ficha do Google Meu Negócio</li></ul>
       </div>
       <div class="card">
         <h3>Verba dos anúncios</h3>
-        <div class="v">vocês definem</div>
-        <ul><li>Paga direto ao Google e à Meta, no cartão de vocês</li><li>Dá para começar pequeno e aumentar no que funcionar</li><li>Sem fidelidade: dá para pausar quando quiser</li></ul>
+        <div class="v">R$ 20 a 30/dia</div>
+        <ul><li>Sugestão para começar; vocês definem o valor</li><li>Paga direto ao Google e à Meta, no cartão de vocês</li><li>Aumenta só no que der resultado</li><li>Depois do piloto: R$ 500/mês de gestão, contrato de 3 meses</li></ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="cinza">
+  <div class="wrap">
+    <span class="tag">Publicidade médica</span>
+    <h2>Dentro das regras</h2>
+    <p class="sub">Clínica não pode anunciar de qualquer jeito. Os anúncios seguem a Resolução CFM 2.336/2023 e as políticas de saúde do Google e da Meta.</p>
+    <div class="regras">
+      <div><b>Sem promessa de resultado</b><br>Nada de "cura garantida" nem garantia de tratamento.</div>
+      <div><b>Preço com clareza</b><br>A resolução permite divulgar valores de consulta, como vocês já fazem no catálogo.</div>
+      <div><b>Responsável técnico</b><br>Espaço reservado nas artes para o nome e o CRM do diretor técnico.</div>
+      <div><b>Sem expor o paciente</b><br>O anúncio fala do serviço e nunca supõe a condição de quem está vendo.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="tag">Quem vai cuidar disso</span>
+    <h2>Juan Sued, aqui de Nova Iguaçu</h2>
+    <p class="sub">Desenvolvedor e gestor de presença digital há 6 anos. Atendo pessoalmente: posso ir até a clínica sempre que precisarem.</p>
+    <div class="dep">
+      <blockquote>"Depois que colocamos o agendamento online e configuramos o Google Meu Negócio, os clientes marcam sozinhos pelo celular e começou a aparecer gente nova do bairro todo dia."<cite>Barbearia Mendes</cite></blockquote>
+      <blockquote>"Precisávamos de um site institucional profissional para passar mais credibilidade e rodar anúncios no Google. [...] Já estamos fechando serviços toda semana através do formulário."<cite>Almeida Climatização</cite></blockquote>
+    </div>
+    <div class="port"><a href="https://juansuedservicos.cobraploy.online" target="_blank" rel="noopener">Meu site e portfólio</a><a href="https://bikerway.com.br" target="_blank" rel="noopener">BikerWay · +2.500 usuários</a><a href="https://promogrupo.com.br" target="_blank" rel="noopener">PromoGrupo · +5.000 cliques/semana</a><a href="https://contaecanta.com.br" target="_blank" rel="noopener">Conta e Canta</a></div>
+  </div>
+</section>
+
+<section class="cinza">
+  <div class="wrap">
+    <span class="tag">Dúvidas</span>
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Quem paga os anúncios?</summary><p>A verba vai direto para o Google e a Meta, no cartão da TopMedic. Eu nunca seguro esse dinheiro: vocês veem cada centavo nas próprias contas.</p></details>
+    <details><summary>Em quanto tempo aparece resultado?</summary><p>Com os anúncios no ar, as primeiras conversas costumam chegar já na primeira semana. Na 2ª semana mando um relatório parcial, e no fim do piloto vocês têm os números para decidir.</p></details>
+    <details><summary>Precisa mexer no site ou na Sofia?</summary><p>Não. Os anúncios levam para o WhatsApp e o site que vocês já têm. Só uso links rastreados para saber de qual anúncio veio cada conversa.</p></details>
+    <details><summary>As contas ficam no nome de quem?</summary><p>Da TopMedic. Eu entro como gestor e vocês mantêm o acesso total, mesmo se pararem de trabalhar comigo.</p></details>
+    <details><summary>E se não gostarem do piloto?</summary><p>O piloto não tem compromisso: no fim dos 30 dias vocês decidem. Se seguirem, aí é um contrato de 3 meses, que é o tempo para as campanhas amadurecerem.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="final">
+      <h2 style="color:#fff">Vamos conversar 15 minutos?</h2>
+      <p style="color:#d6ecf5;margin-top:8px">Passo aí na clínica (Av. Gov. Roberto Silveira, 470) ou faço por vídeo, como preferirem.</p>
+      <div class="botoes"><a class="bt ouro" href="https://wa.me/5521984980723?text=Ol%C3%A1%2C%20Juan%21%20Sou%20da%20TopMedic%2C%20vi%20a%20pr%C3%A9via%20do%20plano%20de%20an%C3%BAncios.%20Podemos%20marcar%2015%20minutos%20para%20voc%C3%AA%20apresentar%3F" target="_blank" rel="noopener">Marcar 15 min na clínica</a><a class="bt linha" href="https://wa.me/5521984980723?text=Ol%C3%A1%2C%20Juan%21%20Sou%20da%20TopMedic%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20pr%C3%A9via%20do%20plano%20de%20an%C3%BAncios." target="_blank" rel="noopener">Falar com o Juan</a><a class="bt linha" href="proposta-topmedic.pdf" target="_blank" rel="noopener">Baixar a proposta (PDF)</a></div>
     </div>
   </div>
 </section>

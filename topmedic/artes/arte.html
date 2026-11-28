@@ -53,6 +53,9 @@
   .cta{flex:none}.logo{flex:none}
   .feed h1{font-size:84px}.feed h1 small{font-size:54px}.feed .plano .v strong{font-size:60px}.feed .plano .n{padding:14px 24px}.feed .end{margin-top:16px;font-size:20px}.feed{padding-bottom:110px}.feed .logo{width:130px;height:130px}
   .end{margin-top:24px;font-size:22px;color:#bfe3df;font-weight:500}
+  .rt{position:absolute;left:0;right:0;bottom:20px;font-size:17px;color:#8fb5b0;font-weight:500;letter-spacing:.02em}
+  .feed .rt{bottom:66px}
+  .story .rt{bottom:160px;font-size:22px}
 </style>
 </head>
 <body>
@@ -113,7 +116,8 @@ const artes = {
 };
 const q = new URLSearchParams(location.search);
 const f = q.get("formato") || "feed", h = f === "story" ? 1920 : 1350;
-document.getElementById("raiz").innerHTML = `<div class="arte ${f}">${artes[q.get("arte") || "topmais"](h)}</div>`;
+const rt = `<p class="rt">Resp. técnico: Dr(a). ____________ · CRM-RJ ________</p>`;
+document.getElementById("raiz").innerHTML = `<div class="arte ${f}">${artes[q.get("arte") || "topmais"](h)}${rt}</div>`;
 </script>
 </body>
 </html>
