@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;overflow:hidden;font-family:Inter,sans-serif}
+  .arte{position:relative;width:1080px;color:#fff;overflow:hidden;display:flex;flex-direction:column;padding:84px 84px 90px}
+  .feed{height:1350px}.story{height:1920px;padding:180px 84px 230px}
+  .t1{background:radial-gradient(900px 700px at 90% 0%,rgba(255,255,255,.18),transparent 60%),linear-gradient(160deg,#11618f,#0b3d5c 70%)}
+  .t2{background:radial-gradient(900px 700px at 0% 0%,rgba(255,255,255,.2),transparent 60%),linear-gradient(160deg,#18a5b8,#0b5d6d 75%)}
+  .t3{background:radial-gradient(900px 700px at 100% 0%,rgba(255,255,255,.16),transparent 60%),linear-gradient(160deg,#a9823f,#0b3d5c 65%)}
+  .cruz{position:absolute;right:-120px;top:180px;width:620px;height:620px;opacity:.07}
+  .cruz:before,.cruz:after{content:"";position:absolute;background:#fff;border-radius:40px}
+  .cruz:before{left:210px;top:0;width:200px;height:620px}.cruz:after{top:210px;left:0;width:620px;height:200px}
+  .story .cruz{top:420px;width:760px;height:760px}
+  .story .cruz:before{left:260px;width:240px;height:760px}.story .cruz:after{top:260px;width:760px;height:240px}
+  .logo{font-weight:900;font-size:46px;letter-spacing:-.5px;position:relative}
+  .logo span{color:#e6c987}
+  .logo small{display:block;font-size:20px;font-weight:500;letter-spacing:.32em;opacity:.75;margin-top:4px}
+  .meio{flex:1;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+  .k{display:inline-block;align-self:flex-start;font-size:24px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.3);padding:12px 26px;border-radius:999px}
+  h1{font-size:92px;line-height:1.02;font-weight:900;letter-spacing:-2px;margin-top:34px}
+  .story h1{font-size:104px}
+  h1 em{font-style:normal;color:#e6c987}
+  .desc{font-size:36px;line-height:1.35;opacity:.92;margin-top:28px;max-width:860px}
+  .chips{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+  .chip{font-size:26px;font-weight:600;background:rgba(0,0,0,.18);padding:12px 22px;border-radius:14px}
+  .rodape{display:flex;justify-content:space-between;align-items:center;margin-top:54px;position:relative}
+  .btn{background:#fff;color:#0b3d5c;font-weight:800;font-size:32px;padding:26px 44px;border-radius:999px;display:flex;align-items:center;gap:16px}
+  .btn i{display:inline-block;width:36px;height:36px;border-radius:50%;background:#128c4a}
+  .nota{text-align:right;font-size:24px;opacity:.9;line-height:1.35}
+  .nota b{display:block;font-size:34px;color:#e6c987;letter-spacing:4px}
+  .end{font-size:22px;opacity:.75;margin-top:26px;position:relative}
+</style>
+</head>
+<body>
+<div id="raiz"></div>
+<script>
+const artes = {
+  checkup: {tema:"t1", k:"Check-up preventivo", h:"Consulta e exames <em>no mesmo dia</em>", d:"Sem pular de clínica em clínica: o especialista e os exames ficam no mesmo endereço, no Centro de Nova Iguaçu.", chips:["Laboratório","Imagem","Cardiológicos"], btn:"Agende pelo WhatsApp"},
+  cartao: {tema:"t2", k:"Cartão Top Medic", h:"Cuidado contínuo para a <em>família toda</em>", d:"Benefícios em consultas e exames para quem quer cuidar da saúde o ano inteiro, não só quando aperta.", chips:["Consultas","Exames","Prevenção"], btn:"Quero saber mais"},
+  especialidades: {tema:"t3", k:"+25 especialidades", h:"Do clínico ao <em>especialista</em>, em um só lugar", d:"Cardiologia, ginecologia, dermatologia, ortopedia, pediatria e muito mais.", chips:["Cardiologia","Ginecologia","Dermatologia","Pediatria"], btn:"Agende pelo WhatsApp"}
+};
+const q = new URLSearchParams(location.search);
+const a = artes[q.get("arte") || "checkup"], f = q.get("formato") || "feed";
+document.getElementById("raiz").innerHTML = `
+<div class="arte ${f} ${a.tema}">
+  <div class="cruz"></div>
+  <div class="logo">Top<span>Medic</span><small>CLÍNICA MÉDICA</small></div>
+  <div class="meio">
+    <span class="k">${a.k}</span>
+    <h1>${a.h}</h1>
+    <p class="desc">${a.d}</p>
+    <div class="chips">${a.chips.map(c=>`<span class="chip">${c}</span>`).join("")}</div>
+  </div>
+  <div class="rodape">
+    <div class="btn"><svg width="40" height="40" viewBox="0 0 24 24" fill="#128c4a"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .2-3.4-.7a12 12 0 0 1-4.6-4.1c-.4-.5-1.1-1.6-1.1-3s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6a8 8 0 0 0 1.5 1.9 7 7 0 0 0 2.2 1.3c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4s0 .8-.2 1.3Z"/></svg>${a.btn}</div>
+    <div class="nota"><b>★★★★★</b>4,8 no Google<br>469 avaliações</div>
+  </div>
+  <div class="end">Av. Gov. Roberto Silveira, 470 · Sala 221 · Centro, Nova Iguaçu</div>
+</div>`;
+</script>
+</body>
+</html>
