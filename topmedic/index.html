@@ -59,6 +59,9 @@
   .a1{background:radial-gradient(circle at 80% 15%,rgba(255,255,255,.25),transparent 40%),linear-gradient(160deg,var(--azul2),var(--azul))}
   .a2{background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.22),transparent 40%),linear-gradient(160deg,var(--ciano),#0e6f80)}
   .a3{background:radial-gradient(circle at 80% 15%,rgba(255,255,255,.2),transparent 40%),linear-gradient(160deg,#a9823f,var(--azul))}
+  .arte-img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+  .stories{display:flex;gap:18px;margin-top:28px;overflow-x:auto;padding-bottom:6px}
+  .stories img{width:230px;border-radius:18px;flex:none;box-shadow:0 10px 30px rgba(11,61,92,.15)}
   .cta{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#f6f8fa;font-size:14px;font-weight:600;color:var(--azul2)}
   /* caminho */
   .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
@@ -137,15 +140,17 @@
     <p class="sub">Para lembrar a região de que a TopMedic existe, com foco no que traz paciente recorrente.</p>
     <div class="igs">
       <div class="ig"><div class="topo"><div class="av">TM</div><div>topmedicsaude<small>Patrocinado</small></div></div>
-        <div class="arte a1"><span class="k">Check-up preventivo</span><h4>Consulta e exames no mesmo dia, no Centro de NI</h4><p>Sem pular de clínica em clínica.</p></div>
+        <img class="arte-img" src="artes/checkup-feed.png" alt="">
         <div class="cta">Enviar mensagem <span>›</span></div></div>
       <div class="ig"><div class="topo"><div class="av">TM</div><div>topmedicsaude<small>Patrocinado</small></div></div>
-        <div class="arte a2"><span class="k">Cartão Top Medic</span><h4>Cuidado contínuo para a família toda</h4><p>Benefícios em consultas e exames.</p></div>
+        <img class="arte-img" src="artes/cartao-feed.png" alt="">
         <div class="cta">Saiba mais <span>›</span></div></div>
       <div class="ig"><div class="topo"><div class="av">TM</div><div>topmedicsaude<small>Patrocinado</small></div></div>
-        <div class="arte a3"><span class="k">+25 especialidades</span><h4>Do clínico ao especialista, em um só lugar</h4><p>Nota 4,8 com 469 avaliações.</p></div>
+        <img class="arte-img" src="artes/especialidades-feed.png" alt="">
         <div class="cta">Agendar pelo WhatsApp <span>›</span></div></div>
     </div>
+    <h3 style="margin-top:44px;color:var(--azul);font-size:20px">E nos stories</h3>
+    <div class="stories"><img src="artes/checkup-story.png" alt=""><img src="artes/cartao-story.png" alt=""><img src="artes/especialidades-story.png" alt=""></div>
   </div>
 </section>
 
