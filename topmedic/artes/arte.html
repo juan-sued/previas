@@ -2,65 +2,118 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  html,body{width:1080px;overflow:hidden;font-family:Inter,sans-serif}
-  .arte{position:relative;width:1080px;color:#fff;overflow:hidden;display:flex;flex-direction:column;padding:84px 84px 90px}
-  .feed{height:1350px}.story{height:1920px;padding:180px 84px 230px}
-  .t1{background:radial-gradient(900px 700px at 90% 0%,rgba(255,255,255,.18),transparent 60%),linear-gradient(160deg,#11618f,#0b3d5c 70%)}
-  .t2{background:radial-gradient(900px 700px at 0% 0%,rgba(255,255,255,.2),transparent 60%),linear-gradient(160deg,#18a5b8,#0b5d6d 75%)}
-  .t3{background:radial-gradient(900px 700px at 100% 0%,rgba(255,255,255,.16),transparent 60%),linear-gradient(160deg,#a9823f,#0b3d5c 65%)}
-  .cruz{position:absolute;right:-120px;top:180px;width:620px;height:620px;opacity:.07}
-  .cruz:before,.cruz:after{content:"";position:absolute;background:#fff;border-radius:40px}
-  .cruz:before{left:210px;top:0;width:200px;height:620px}.cruz:after{top:210px;left:0;width:620px;height:200px}
-  .story .cruz{top:420px;width:760px;height:760px}
-  .story .cruz:before{left:260px;width:240px;height:760px}.story .cruz:after{top:260px;width:760px;height:240px}
-  .logo{font-weight:900;font-size:46px;letter-spacing:-.5px;position:relative}
-  .logo span{color:#e6c987}
-  .logo small{display:block;font-size:20px;font-weight:500;letter-spacing:.32em;opacity:.75;margin-top:4px}
-  .meio{flex:1;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
-  .k{display:inline-block;align-self:flex-start;font-size:24px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.3);padding:12px 26px;border-radius:999px}
-  h1{font-size:92px;line-height:1.02;font-weight:900;letter-spacing:-2px;margin-top:34px}
-  .story h1{font-size:104px}
-  h1 em{font-style:normal;color:#e6c987}
-  .desc{font-size:36px;line-height:1.35;opacity:.92;margin-top:28px;max-width:860px}
-  .chips{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-  .chip{font-size:26px;font-weight:600;background:rgba(0,0,0,.18);padding:12px 22px;border-radius:14px}
-  .rodape{display:flex;justify-content:space-between;align-items:center;margin-top:54px;position:relative}
-  .btn{background:#fff;color:#0b3d5c;font-weight:800;font-size:32px;padding:26px 44px;border-radius:999px;display:flex;align-items:center;gap:16px}
-  .btn i{display:inline-block;width:36px;height:36px;border-radius:50%;background:#128c4a}
-  .nota{text-align:right;font-size:24px;opacity:.9;line-height:1.35}
-  .nota b{display:block;font-size:34px;color:#e6c987;letter-spacing:4px}
-  .end{font-size:22px;opacity:.75;margin-top:26px;position:relative}
+  :root{--ouro:linear-gradient(180deg,#fbe7a8 0%,#e2b65c 45%,#b07d2c 100%);--ouroc:#e2b65c}
+  html,body{width:1080px;overflow:hidden;font-family:Montserrat,sans-serif;background:#041d22}
+  .arte{position:relative;width:1080px;color:#fff;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;
+    background:radial-gradient(700px 520px at 50% 34%,rgba(36,140,140,.45),transparent 70%),radial-gradient(900px 600px at 50% 110%,rgba(10,80,80,.7),transparent 70%),linear-gradient(180deg,#073238,#041d22)}
+  .feed{height:1350px;padding:60px 70px 70px}.story{height:1920px;padding:200px 70px 240px}
+  .arco{position:absolute;inset:0;pointer-events:none}
+  .logo{width:150px;height:150px;filter:drop-shadow(0 10px 30px rgba(0,0,0,.5));position:relative}
+  .story .logo{width:190px;height:190px}
+  .ouro{background:var(--ouro);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .k{margin-top:26px;font-size:26px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#bfe3df}
+  h1{font-size:96px;line-height:.98;font-weight:900;font-style:italic;letter-spacing:-1px;margin-top:10px}
+  h1 small{display:block;font-size:64px;font-style:italic}
+  .story h1{font-size:112px}
+  .sub{font-size:32px;font-weight:500;font-style:italic;color:#e9f3f1;margin-top:18px;line-height:1.3}
+  .planos{width:100%;display:grid;gap:18px;margin-top:38px}
+  .plano{display:grid;grid-template-columns:1fr 330px;border-radius:22px;overflow:hidden;border:2px solid rgba(226,182,92,.75);box-shadow:0 12px 30px rgba(0,0,0,.35)}
+  .plano .n{background:linear-gradient(90deg,#052a2f,#0a3f45);display:flex;align-items:center;gap:22px;padding:18px 26px;text-align:left}
+  .plano .n svg{flex:none}
+  .plano .n b{display:block;font-size:24px;font-weight:600;letter-spacing:.06em}
+  .plano .n strong{font-size:34px;font-weight:800;letter-spacing:.02em}
+  .plano .n em{display:block;font-style:normal;font-size:18px;opacity:.8}
+  .plano .v{background:var(--ouro);color:#0b2c30;display:flex;align-items:center;justify-content:center;gap:6px}
+  .plano .v span{font-size:30px;font-weight:800}
+  .plano .v strong{font-size:72px;font-weight:900;letter-spacing:-2px}
+  .plano .v i{font-style:normal;font-size:24px;font-weight:700;line-height:1;text-align:left}
+  .bens{width:100%;display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;background:rgba(3,25,29,.55);border-radius:22px;padding:22px 8px}
+  .bens div{display:flex;flex-direction:column;align-items:center;gap:12px;font-size:21px;font-weight:600;line-height:1.2;padding:0 10px}
+  .bens div+div{border-left:1px solid rgba(226,182,92,.4)}
+  .anel{width:84px;height:84px;border-radius:50%;border:3px solid var(--ouroc);display:flex;align-items:center;justify-content:center}
+  .cta{margin-top:auto;display:flex;align-items:center;gap:22px;background:var(--ouro);color:#0b2c30;border-radius:999px;padding:22px 52px 22px 26px;font-size:30px;font-weight:800;line-height:1.15;text-align:left;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+  .cta .z{width:66px;height:66px;border-radius:50%;border:3px solid #0b2c30;display:flex;align-items:center;justify-content:center;flex:none}
+  /* consulta */
+  .preco{margin-top:40px;display:flex;align-items:center;gap:28px}
+  .preco .de{font-size:34px;font-weight:600;color:#9fc3bf;text-decoration:line-through}
+  .preco .por{border:3px solid var(--ouroc);border-radius:26px;padding:16px 38px;background:rgba(3,25,29,.6)}
+  .preco .por small{display:block;font-size:22px;font-weight:700;letter-spacing:.14em;color:#bfe3df}
+  .preco .por b{font-size:110px;font-weight:900;line-height:1}
+  .lista{margin-top:38px;display:grid;grid-template-columns:1fr 1fr;gap:16px 26px;width:100%;text-align:left}
+  .lista div{display:flex;align-items:center;gap:16px;font-size:28px;font-weight:600;background:rgba(3,25,29,.5);border:1px solid rgba(226,182,92,.35);border-radius:18px;padding:18px 22px}
+  .lista div:before{content:"";width:16px;height:16px;border-radius:50%;background:var(--ouro);flex:none}
+  .icone{flex:none;margin-top:26px;width:190px;height:190px;border-radius:50%;border:4px solid var(--ouroc);display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(36,140,140,.45),rgba(3,25,29,.3));box-shadow:0 0 80px rgba(226,182,92,.18)}
+  .story .icone{width:300px;height:300px;margin-top:40px}
+  .feed .icone svg{width:110px;height:110px}
+  .feed .preco{margin-top:28px}.feed .lista{margin-top:28px;gap:12px 22px}.feed .lista div{padding:14px 20px;font-size:26px}
+  .feed .planos{margin-top:30px}.feed .bens{margin-top:26px}
+  .cta{flex:none}.logo{flex:none}
+  .feed h1{font-size:84px}.feed h1 small{font-size:54px}.feed .plano .v strong{font-size:60px}.feed .plano .n{padding:14px 24px}.feed .end{margin-top:16px;font-size:20px}.feed{padding-bottom:110px}.feed .logo{width:130px;height:130px}
+  .end{margin-top:24px;font-size:22px;color:#bfe3df;font-weight:500}
 </style>
 </head>
 <body>
 <div id="raiz"></div>
 <script>
+const ic = {
+  pessoa:`<svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>`,
+  dupla:`<svg width="66" height="58" viewBox="0 0 28 24" fill="none" stroke="#e2b65c" stroke-width="1.6"><circle cx="9" cy="8" r="3.5"/><circle cx="19" cy="8" r="3.5"/><path d="M2 21c1-3.5 3.5-5.5 7-5.5s6 2 7 5.5M12 21c1-3.5 3.5-5.5 7-5.5s6 2 7 5.5"/></svg>`,
+  familia:`<svg width="70" height="58" viewBox="0 0 30 24" fill="none" stroke="#e2b65c" stroke-width="1.6"><circle cx="8" cy="7" r="3"/><circle cx="22" cy="7" r="3"/><circle cx="15" cy="12" r="2.4"/><path d="M2 20c.8-3 3-4.8 6-4.8M28 20c-.8-3-3-4.8-6-4.8M10 22c.8-2.6 2.6-4 5-4s4.2 1.4 5 4"/></svg>`,
+  esteto:`<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.7"><path d="M6 3v6a5 5 0 0 0 10 0V3"/><path d="M11 14v2a5 5 0 0 0 10 0v-2"/><circle cx="21" cy="12" r="2"/></svg>`,
+  micro:`<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.7"><path d="M6 21h12M9 17h6M10 3l4 2-3 7-4-2z"/><path d="M14 9a5 5 0 0 1 0 8"/></svg>`,
+  imagem:`<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="11" r="4"/><path d="M7 19h10"/></svg>`,
+  agenda:`<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>`,
+  zap:`<svg width="38" height="38" viewBox="0 0 24 24" fill="#0b2c30"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .2-3.4-.7a12 12 0 0 1-4.6-4.1c-.4-.5-1.1-1.6-1.1-3s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6a8 8 0 0 0 1.5 1.9 7 7 0 0 0 2.2 1.3c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4s0 .8-.2 1.3Z"/></svg>`,
+  cerebro:`<svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.1"><path d="M9 3a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 1 5 3 3 0 0 0 4 4 2 2 0 0 0 3-1V5a2 2 0 0 0-3-2Z"/><path d="M15 3a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-1 5 3 3 0 0 1-4 4 2 2 0 0 1-3-1V5a2 2 0 0 1 3-2Z"/><path d="M8 8.5c1 0 2 .5 2.5 1.5M16 8.5c-1 0-2 .5-2.5 1.5M8 14c1 0 2-.5 2.5-1.5M16 14c-1 0-2-.5-2.5-1.5"/></svg>`,
+  pulmao:`<svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.1"><path d="M12 3v8M12 11l-3 2M12 11l3 2"/><path d="M9 6C6 6 3 11 3 16c0 3 1.5 4 3.5 4S10 19 10 16v-5"/><path d="M15 6c3 0 6 5 6 10 0 3-1.5 4-3.5 4S14 19 14 16v-5"/></svg>`
+};
+const arco = (h) => `<svg class="arco" viewBox="0 0 1080 ${h}" preserveAspectRatio="none"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#b07d2c" stop-opacity="0"/><stop offset=".5" stop-color="#fbe7a8"/><stop offset="1" stop-color="#b07d2c" stop-opacity="0"/></linearGradient></defs>
+  <path d="M-40 ${h*0.16} C 300 ${h*0.02}, 780 ${h*0.02}, 1120 ${h*0.14}" stroke="url(#g)" stroke-width="5" fill="none"/>
+  <path d="M-40 ${h*0.975} C 360 ${h*0.90}, 760 ${h*1.03}, 1120 ${h*0.94}" stroke="url(#g)" stroke-width="5" fill="none"/></svg>`;
+const cta = (t) => `<div class="cta"><span class="z">${ic.zap}</span><span>${t}</span></div>`;
+const logo = `<img class="logo" src="logo-topmedic.png" alt="TopMedic">`;
+
 const artes = {
-  checkup: {tema:"t1", k:"Check-up preventivo", h:"Consulta e exames <em>no mesmo dia</em>", d:"Sem pular de clínica em clínica: o especialista e os exames ficam no mesmo endereço, no Centro de Nova Iguaçu.", chips:["Laboratório","Imagem","Cardiológicos"], btn:"Agende pelo WhatsApp"},
-  cartao: {tema:"t2", k:"Cartão Top Medic", h:"Cuidado contínuo para a <em>família toda</em>", d:"Benefícios em consultas e exames para quem quer cuidar da saúde o ano inteiro, não só quando aperta.", chips:["Consultas","Exames","Prevenção"], btn:"Quero saber mais"},
-  especialidades: {tema:"t3", k:"+25 especialidades", h:"Do clínico ao <em>especialista</em>, em um só lugar", d:"Cardiologia, ginecologia, dermatologia, ortopedia, pediatria e muito mais.", chips:["Cardiologia","Ginecologia","Dermatologia","Pediatria"], btn:"Agende pelo WhatsApp"}
+  topmais: (h) => `${arco(h)}${logo}
+    <h1 class="ouro" style="margin-top:22px">TOPMAIS<small>Saúde</small></h1>
+    <p class="sub">Mais saúde, mais cuidado e mais vantagens<br>para você e sua família.</p>
+    <div class="planos">
+      <div class="plano"><div class="n">${ic.pessoa}<div><b>PLANO</b><strong>INDIVIDUAL</strong></div></div><div class="v"><span>R$</span><strong>79,90</strong><i>/mês</i></div></div>
+      <div class="plano"><div class="n">${ic.dupla}<div><b>PLANO</b><strong>DUPLO</strong></div></div><div class="v"><span>R$</span><strong>120</strong><i>,00<br>/mês</i></div></div>
+      <div class="plano"><div class="n">${ic.familia}<div><b>PLANO</b><strong>FAMILIAR</strong><em>até 5 pessoas</em></div></div><div class="v"><span>R$</span><strong>200</strong><i>,00<br>/mês</i></div></div>
+    </div>
+    <div class="bens">
+      <div><span class="anel">${ic.esteto}</span>Consultas com valores especiais</div>
+      <div><span class="anel">${ic.micro}</span>Descontos em exames laboratoriais</div>
+      <div><span class="anel">${ic.imagem}</span>Exames de imagem com condições exclusivas</div>
+      <div><span class="anel">${ic.agenda}</span>Mais cuidado para toda a família</div>
+    </div>
+    ${cta("Conheça os planos e faça<br>seu cartão TopMais Saúde")}`,
+  psiquiatria: (h) => `${arco(h)}${logo}
+    <span class="k">Consultas com</span>
+    <h1 class="ouro">Psiquiatra</h1>
+    <p class="sub">Cuidado especializado para a sua<br>saúde mental e bem-estar emocional.</p>
+    <div class="icone">${ic.cerebro}</div>
+    <div class="preco"><span class="de">de R$ 250</span><div class="por"><small>POR APENAS</small><b class="ouro">R$ 60</b></div></div>
+    <div class="lista"><div>Ansiedade</div><div>Depressão</div><div>Transtorno de humor</div><div>Estresse e burnout</div><div>Distúrbios do sono</div><div>Outras demandas</div></div>
+    ${cta("Agende sua consulta<br>pelo WhatsApp")}
+    <p class="end">Centro de Nova Iguaçu · Av. Gov. Roberto Silveira, 470</p>`,
+  pneumologia: (h) => `${arco(h)}${logo}
+    <span class="k">Consulta com</span>
+    <h1 class="ouro">Pneumologista</h1>
+    <p class="sub">Respire melhor: avaliação completa<br>de pulmões e vias respiratórias.</p>
+    <div class="icone">${ic.pulmao}</div>
+    <div class="preco"><span class="de">de R$ 250</span><div class="por"><small>POR APENAS</small><b class="ouro">R$ 100</b></div></div>
+    <div class="lista"><div>Asma e bronquite</div><div>Falta de ar</div><div>Tosse persistente</div><div>Rinite e alergias</div><div>Apneia do sono</div><div>Espirometria no local</div></div>
+    ${cta("Agende sua consulta<br>pelo WhatsApp")}
+    <p class="end">Centro de Nova Iguaçu · Av. Gov. Roberto Silveira, 470</p>`
 };
 const q = new URLSearchParams(location.search);
-const a = artes[q.get("arte") || "checkup"], f = q.get("formato") || "feed";
-document.getElementById("raiz").innerHTML = `
-<div class="arte ${f} ${a.tema}">
-  <div class="cruz"></div>
-  <div class="logo">Top<span>Medic</span><small>CLÍNICA MÉDICA</small></div>
-  <div class="meio">
-    <span class="k">${a.k}</span>
-    <h1>${a.h}</h1>
-    <p class="desc">${a.d}</p>
-    <div class="chips">${a.chips.map(c=>`<span class="chip">${c}</span>`).join("")}</div>
-  </div>
-  <div class="rodape">
-    <div class="btn"><svg width="40" height="40" viewBox="0 0 24 24" fill="#128c4a"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .2-3.4-.7a12 12 0 0 1-4.6-4.1c-.4-.5-1.1-1.6-1.1-3s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6a8 8 0 0 0 1.5 1.9 7 7 0 0 0 2.2 1.3c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4s0 .8-.2 1.3Z"/></svg>${a.btn}</div>
-    <div class="nota"><b>★★★★★</b>4,8 no Google<br>469 avaliações</div>
-  </div>
-  <div class="end">Av. Gov. Roberto Silveira, 470 · Sala 221 · Centro, Nova Iguaçu</div>
-</div>`;
+const f = q.get("formato") || "feed", h = f === "story" ? 1920 : 1350;
+document.getElementById("raiz").innerHTML = `<div class="arte ${f}">${artes[q.get("arte") || "topmais"](h)}</div>`;
 </script>
 </body>
 </html>
