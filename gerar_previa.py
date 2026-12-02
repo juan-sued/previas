@@ -181,7 +181,7 @@ def montar(lead: dict, g: dict, extra: dict, tem_logo: bool) -> tuple[dict, str]
     elif lead.get("tipo_site") == "rede_social":
         situacao = "Hoje a ficha de vocês no Google leva só para a rede social: quem pesquisa não encontra uma página com serviços e preços."
     elif not lead.get("site"):
-        situacao = f"Hoje a ficha de vocês no Google tem nota {str(nota).replace('.', ',')} com {n_av} avaliações, mas não tem site."
+        situacao = f"Hoje a ficha de vocês no Google tem nota {f'{float(nota):.1f}'.replace('.', ',')} com {n_av} avaliações, mas não tem site."
     else:
         situacao = "Com site próprio, vocês ganham um endereço no próprio nome e o cliente agenda sozinho."
     ganhos = [
@@ -269,7 +269,8 @@ def main() -> None:
     D, slug = montar(lead, g, extra, tem_logo)
 
     titulo = f"{D['nomeCurto']} · prévia do site"
-    desc = f"Prévia do site ({D['nomeCurto']}): serviços, agendamento e nota {str(D['nota']).replace('.', ',')} no Google. Feita por Juan Sued."
+    nota_txt = f"{float(D['nota'] or 0):.1f}".replace(".", ",")
+    desc = f"Prévia do site ({D['nomeCurto']}): serviços, agendamento e nota {nota_txt} no Google. Feita por Juan Sued."
     html = MODELO.read_text(encoding="utf-8")
     html = (html.replace("__TITULO__", titulo).replace("__DESCRICAO__", desc)
                 .replace("__OG_IMAGE__", f"https://juan-sued.github.io/previas/{slug}/desktop.png")

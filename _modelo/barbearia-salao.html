@@ -10,6 +10,7 @@
 <meta property="og:image" content="__OG_IMAGE__">
 <meta property="og:type" content="website">
 <title>__TITULO__</title>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -148,6 +149,44 @@
     section{padding:56px 0}h2{font-size:29px}.nums strong{font-size:26px}.preco{font-size:44px}.final{padding:28px 20px}
   }
   @media (max-width:480px){.marca{font-size:16px}.marca img{width:38px;height:38px}.btn.peq{padding:8px 13px;font-size:13px}.g4,.passos{grid-template-columns:1fr}}
+
+  /* ===== animações (só com JS ligado; desligam com "reduzir movimento") ===== */
+  .js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js .rv.vis{opacity:1;transform:none}
+  .js .h1-anim .pal{display:inline-block;opacity:0;transform:translateY(.5em) rotate(2deg);animation:sobe .7s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes sobe{to{opacity:1;transform:none}}
+  .js .hero .selo,.js .hero .lead,.js .hero .ctas{opacity:0;animation:aparece .8s ease forwards}
+  .js .hero .lead{animation-delay:.55s}.js .hero .ctas{animation-delay:.75s}
+  @keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .escudo{animation:flutua 6s ease-in-out infinite;position:relative}
+  .escudo:after{content:"";position:absolute;inset:-2px;border-radius:30px;background:conic-gradient(from var(--ang,0deg),transparent 0 70%,rgba(var(--acs),.7) 85%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:2px;animation:gira 5s linear infinite;pointer-events:none}
+  @property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+  @keyframes gira{to{--ang:360deg}}
+  @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .btn.ac{position:relative;overflow:hidden}
+  .btn.ac:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:brilho 3.6s ease-in-out infinite}
+  @keyframes brilho{0%,60%{left:-60%}100%{left:130%}}
+  .faixa-serv{overflow:hidden;border-bottom:1px solid var(--line);background:var(--card2);white-space:nowrap}
+  .faixa-serv div{display:inline-block;padding:14px 0;animation:corre 28s linear infinite;font-family:Oswald;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);font-size:15px}
+  .faixa-serv b{color:var(--ac2);font-weight:500;margin:0 18px}
+  @keyframes corre{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .serv,.cx,.av,.estilo,.passos div{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+  .serv:hover,.cx:hover,.av:hover,.passos div:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  .estilo:hover{transform:translateY(-4px) scale(1.02)}
+  .opt{transition:border-color .15s,background .15s,transform .12s}
+  .opt:active{transform:scale(.97)}
+  .opt.on{animation:marca .28s ease}
+  @keyframes marca{50%{transform:scale(1.04)}}
+  .entra{animation:entra .35s ease}
+  @keyframes entra{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+  .pulo{animation:pulo .4s ease}
+  @keyframes pulo{40%{transform:scale(1.15);color:#fff}}
+  .dest .big{background:linear-gradient(90deg,var(--ac2),#fff,var(--ac2));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:reluz 3s linear infinite}
+  @keyframes reluz{to{background-position:-200% 0}}
+  .flutua:before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--zap);animation:onda 2.2s ease-out infinite;z-index:-1}
+  @keyframes onda{from{transform:scale(1);opacity:.6}to{transform:scale(1.8);opacity:0}}
+  .prog i{transition:background .4s ease}
+  @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .rv,.js .h1-anim .pal,.js .hero .selo,.js .hero .lead,.js .hero .ctas{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
@@ -164,7 +203,8 @@
   <div class="escudo" id="escudo"></div>
 </div></div>
 
-<div class="wrap"><div class="nums" id="nums"></div></div>
+<div class="faixa-serv" aria-hidden="true"><div id="faixaServ"></div></div>
+<div class="wrap" style="margin-top:28px"><div class="nums" id="nums"></div></div>
 
 <section id="secDestaque" style="padding-bottom:0;display:none"><div class="wrap"><div class="dest" id="destaque"></div></div></section>
 
@@ -284,18 +324,19 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 const zap = (num, txt) => "https://wa.me/" + num + (txt ? "?text=" + encodeURIComponent(txt) : "");
 const NOMES_DIA = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
 const salao = D.tema === "salao";
+const notaTxt = D.nota ? Number(D.nota).toFixed(1).replace(".", ",") : "";
 if (salao) document.body.classList.add("salao");
 
 /* ---------- topo ---------- */
 $("faixa").textContent = "🔒 " + D.dominio + " · prévia feita por Juan Sued · role até o fim para ver a proposta";
 const logoTag = D.logo ? `<img src="${D.logo}" alt="">` : "";
 $("marca").innerHTML = logoTag + `<span>${esc(D.nomeCurto)}<small>${esc(D.rotulo)}</small></span>`;
-$("selo").textContent = D.nota ? `★ ${String(D.nota).replace(".", ",")} no Google · ${D.avaliacoes} avaliações` : "Prévia do seu site";
+$("selo").textContent = D.nota ? `★ ${notaTxt} no Google · ${D.avaliacoes} avaliações` : "Prévia do seu site";
 $("h1").innerHTML = D.titulo;
 $("lead").textContent = "Escolha o serviço, o dia e o horário em menos de 1 minuto. Sem esperar resposta no direct.";
 $("escudo").innerHTML = D.logo ? `<img src="${D.logo}" alt="${esc(D.nome)}">` : `<div class="mono">${esc(D.iniciais)}</div>`;
 $("nums").innerHTML = [
-  [D.nota ? String(D.nota).replace(".", ",") : "—", "nota no Google"],
+  [D.nota ? notaTxt : "—", "nota no Google"],
   [D.avaliacoes || "—", "avaliações"],
   [D.diasAbertos + " dias", "por semana"]
 ].map(([a, b]) => `<div><strong>${a}</strong><span>${b}</span></div>`).join("");
@@ -369,7 +410,7 @@ $("estilos").innerHTML = SERV.slice(0, 6).map((s, i) => { const f = D.fotos && D
 
 /* ---------- avaliações reais ---------- */
 if (D.reviews && D.reviews.length) {
-  $("subAv").innerHTML = `${D.avaliacoes} avaliações, nota ${String(D.nota).replace(".", ",")} no Google. Algumas delas:`;
+  $("subAv").innerHTML = `${D.avaliacoes} avaliações, nota ${notaTxt} no Google. Algumas delas:`;
   $("avs").innerHTML = D.reviews.map(r => `<div class="av"><div class="est">${"★".repeat(r.nota)}</div><p>“${esc(r.texto)}”</p><small>${esc(r.autor)} · ${esc(r.quando)} · Google</small></div>`).join("");
 } else $("secAv").style.display = "none";
 
@@ -403,6 +444,50 @@ $("subFinal").textContent = O.promo + ": " + R(O.preco) + (O.de ? " (de " + R(O.
 $("ctaJuan").href = zap(D.juanWhatsapp, "Oi, Juan! Vi a prévia do site (" + D.nomeCurto + ") e quero conversar.");
 $("rodape").innerHTML = esc(D.nome) + " · " + esc(D.bairroCidade) + " · " + esc(D.telefone) + "<br>Prévia desenvolvida por Juan Sued · juansuedservicos.cobraploy.online";
 render();
+
+/* ---------- animações ---------- */
+(function () {
+  const calmo = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.documentElement.classList.add("js");
+  // faixa corrida com os serviços (duplicada para o loop ficar contínuo)
+  const itens = SERV.map(s => `${esc(s.nome)}<b>✦</b>`).join("");
+  $("faixaServ").innerHTML = itens + itens + itens + itens;
+  // título entrando palavra por palavra (mantém o destaque colorido)
+  const h1 = $("h1"); let n = 0;
+  h1.innerHTML = h1.innerHTML.split(/(<span>.*?<\/span>)/).map(parte => parte.startsWith("<span>")
+    ? `<span>${parte.slice(6, -7).split(" ").map(p => `<i class="pal" style="font-style:normal;animation-delay:${(n++) * 0.08}s">${p}</i>`).join(" ")}</span>`
+    : parte.split(" ").filter(Boolean).map(p => `<i class="pal" style="font-style:normal;animation-delay:${(n++) * 0.08}s">${p}</i>`).join(" ")).join(" ");
+  h1.classList.add("h1-anim");
+  // revelar ao rolar, com pequeno atraso entre cartões vizinhos
+  const alvos = document.querySelectorAll("section h2, section .sub, .g3 > *, .g4 > *, .g2 > *, .passos > div, details, .wiz, .dest, .final, .nums div");
+  alvos.forEach(el => { el.classList.add("rv"); const irmaos = [...el.parentNode.children]; el.style.transitionDelay = (irmaos.indexOf(el) % 4) * 0.09 + "s"; });
+  // garantia: confere a posição de cada bloco ao rolar (não depende só do IntersectionObserver)
+  const revela = () => { const lim = innerHeight * 0.95; alvos.forEach(el => { if (!el.classList.contains("vis") && el.getBoundingClientRect().top < lim) el.classList.add("vis"); }); };
+  let pendente = false;
+  addEventListener("scroll", () => { if (!pendente) { pendente = true; requestAnimationFrame(() => { pendente = false; revela(); }); } }, {passive: true});
+  addEventListener("resize", revela);
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("vis"); io.unobserve(e.target); } }), {threshold: 0.12});
+    alvos.forEach(el => io.observe(el));
+  }
+  revela();
+  // última garantia: depois de 6 s sem animar, mostra tudo
+  setTimeout(() => alvos.forEach(el => el.classList.add("vis")), 6000);
+  // contadores dos números do topo
+  const conta = el => { const txt = el.textContent, m = txt.match(/^([\d.,]+)(.*)$/); if (!m || calmo) return; const alvo = parseFloat(m[1].replace(",", ".")), dec = m[1].includes(",") ? 1 : 0, t0 = performance.now();
+    const passo = t => { const k = Math.min(1, (t - t0) / 1200), v = alvo * (1 - Math.pow(1 - k, 3)); el.textContent = v.toFixed(dec).replace(".", ",") + m[2]; if (k < 1) requestAnimationFrame(passo); };
+    requestAnimationFrame(passo); };
+  const io2 = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.querySelectorAll("strong").forEach(conta); io2.unobserve(e.target); } }), {threshold: 0.5});
+  io2.observe($("nums"));
+  // agendamento: etapa desliza ao trocar, total "pula" ao mudar
+  const pulsar = el => { el.classList.remove("pulo"); void el.offsetWidth; el.classList.add("pulo"); };
+  let ultimoPasso = ST.passo;
+  new MutationObserver(() => { if (ST.passo !== ultimoPasso || ST.enviado) { const c = $("wCorpo"); c.classList.remove("entra"); void c.offsetWidth; c.classList.add("entra"); ultimoPasso = ST.passo; } }).observe($("wCorpo"), {childList: true});
+  let ultimoTotal = $("wTot").textContent;
+  new MutationObserver(() => { if ($("wTot").textContent !== ultimoTotal) { ultimoTotal = $("wTot").textContent; pulsar($("wTot")); } }).observe($("wTot"), {childList: true, characterData: true, subtree: true});
+  // simulador: o valor "pula" quando muda
+  new MutationObserver(() => pulsar($("oRec"))).observe($("oRec"), {childList: true});
+})();
 </script>
 </body>
 </html>
