@@ -81,14 +81,14 @@
     .servs,.dep,.local{grid-template-columns:1fr}.agenda{grid-template-columns:1fr;padding:24px}
     header .linha{display:none}.nums strong{font-size:26px}section{padding:60px 0}h2{font-size:30px}
   }
-</style>
+@media(max-width:480px){.marca{font-size:16px}.marca small{letter-spacing:.2em}.btn.peq{padding:8px 13px;font-size:13px}}</style>
 </head>
 <body>
 <div class="faixa">🔒 domgriffman.com.br · prévia feita por Juan Sued</div>
 
 <div class="wrap">
   <header>
-    <div class="marca"><span>DOM GRIFFMAN<small>BARBEARIA</small></span></div>
+    <div class="marca" style="display:flex;align-items:center;gap:10px"><img src="logo.png" alt="" style="height:44px;width:44px;border-radius:50%"><span>DOM GRIFFMAN<small>BARBEARIA</small></span></div>
     <a class="btn ouro peq" href="#agendar">Agendar horário</a>
   </header>
 </div>
@@ -105,7 +105,7 @@
       </div>
     </div>
     <div class="escudo" aria-hidden="true">
-      <div class="mono">DG</div><b style="font-family:Oswald;font-size:26px;letter-spacing:.12em">DOM GRIFFMAN</b><i>BARBEARIA</i>
+      <img src="logo.png" alt="Dom Griffman Barbearia" style="width:68%;border-radius:50%">
     </div>
   </div>
 </div>
@@ -117,6 +117,21 @@
     <div><strong>7 dias</strong><span>por semana</span></div>
   </div>
 </div>
+
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div style="border:1.5px solid var(--ouro);border-radius:24px;padding:32px;background:linear-gradient(135deg,#17171b,#101013);display:grid;gap:18px">
+      <span class="selo" style="justify-self:start">★ Assinatura mensal</span>
+      <h2 style="margin:0">Assinatura da Barbearia</h2>
+      <p class="sub" style="margin:0;font-size:20px"><b style="color:var(--ouro2);font-family:Oswald;font-size:38px">a partir de R$ 99,90</b> por mês</p>
+      <ul style="list-style:none;display:grid;gap:8px;color:var(--txt)">
+        <li>✓ Cortes ilimitados</li><li>✓ Alinhado o mês inteiro</li><li>✓ Economia e praticidade</li>
+      </ul>
+      <a class="btn ouro" style="justify-self:start" href="https://wa.me/5521990753286?text=Oi!%20Quero%20saber%20da%20assinatura%20da%20barbearia." target="_blank" rel="noopener">Quero assinar</a>
+      <p class="nota" style="margin:0">Hoje a assinatura só aparece no perfil do WhatsApp. No site, ela ganha destaque e um botão para assinar.</p>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
