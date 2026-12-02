@@ -1,0 +1,27 @@
+{
+  "tema": "barbearia",
+  "servicoInicial": 3,
+  "servicos": [
+    {"nome": "Corte", "preco": 48, "min": 45, "desc": "Corte na tesoura ou na máquina."},
+    {"nome": "Barba Express", "preco": 30, "min": 15, "desc": "Barba rápida, com acabamento."},
+    {"nome": "Corte e Barba Express", "preco": 65, "min": 60, "desc": "Corte e barba no mesmo horário."},
+    {"nome": "Combo Clássico", "preco": 80, "min": 75, "desc": "O combo completo da casa."},
+    {"nome": "Barboterapia", "preco": 40, "min": 30, "desc": "Cuidado especial para a barba."},
+    {"nome": "Selagem", "preco": 75, "min": 45, "desc": "Tratamento para o cabelo."},
+    {"nome": "Luzes", "preco": 100, "min": 30, "desc": "Mechas para dar outro visual."},
+    {"nome": "Platinado", "preco": 200, "min": 30, "desc": "Descoloração e tratamento."}
+  ],
+  "destaque": {
+    "tipo": "assinatura",
+    "selo": "Assinatura mensal",
+    "titulo": "Assinatura da Barbearia",
+    "valor": 99.9,
+    "preco": "a partir de R$ 99,90",
+    "periodo": "por mês",
+    "itens": ["Cortes ilimitados", "Alinhado o mês inteiro", "Economia e praticidade"],
+    "botao": "Quero assinar"
+  },
+  "agendaExterna": {"nome": "AppBarber", "url": "https://sites.appbarber.com.br/domgriffman-t5c9"},
+  "comodidades": ["Wi-Fi", "Estacionamento", "Acessibilidade", "Atende crianças"],
+  "pagamento": "dinheiro, crédito, débito e PIX"
+}
