@@ -123,7 +123,7 @@
     <h2>Serviços</h2>
     <p class="sub">Toque num serviço para já começar o agendamento.</p>
     <div class="servs" id="servs"></div>
-    <p class="nota">Serviços e valores ilustrativos nesta prévia: no site final entram os de vocês.</p>
+    <p class="nota">Serviços e valores conforme o cadastro de vocês no AppBarber. No site final, vocês atualizam quando quiserem.</p>
   </div>
 </section>
 
@@ -137,7 +137,7 @@
         <div class="passo">3 · Horário</div><div class="chips" id="cHora"></div>
       </div>
       <div>
-                <p class="sub">O cliente escolhe sozinho e a mensagem já chega pronta no WhatsApp da barbearia. No site final dá para ligar numa agenda online com confirmação automática.</p>
+                <p class="sub">O cliente escolhe sozinho e a mensagem já chega pronta no WhatsApp da barbearia. Já usam o AppBarber? O site leva direto para a agenda de vocês, ou pode usar uma agenda própria.</p>
         <div class="resumo" id="resumo"></div>
         <button class="btn ouro" style="width:100%;margin-top:16px" id="confirmar">Confirmar pelo WhatsApp</button>
       </div>
@@ -164,6 +164,7 @@
       <div class="bloco">
         <h3>Endereço</h3>
         <p class="sub">Estr. Santa Bárbara, 87 · Miguel Couto<br>Belford Roxo · RJ · 26070-401</p>
+        <p class="sub" style="margin-top:12px">Wi-Fi · Estacionamento · Acessibilidade · Atende crianças<br>Pagamento: dinheiro, crédito, débito e PIX</p>
         <a class="mapa" href="https://maps.google.com/?cid=10431676044282847965" target="_blank" rel="noopener">📍 Abrir no Google Maps</a>
       </div>
       <div class="bloco">
@@ -171,7 +172,7 @@
         <div class="hor"><span>Segunda a quinta</span><span>9h às 19h</span></div>
         <div class="hor"><span>Sexta e sábado</span><span>9h às 20h</span></div>
         <div class="hor"><span>Domingo</span><span>9h às 14h</span></div>
-        <a class="btn linha" style="width:100%;margin-top:20px" href="https://wa.me/5521990753286" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn linha" style="width:100%;margin-top:20px" href="https://sites.appbarber.com.br/domgriffman-t5c9" target="_blank" rel="noopener">Agendar pelo AppBarber</a>
       </div>
     </div>
   </div>
@@ -185,14 +186,16 @@
 
 <script>
 const servicos=[
-  {n:"Corte",d:"Na tesoura ou máquina, com acabamento na navalha.",p:"R$ 40",t:"40 min"},
-  {n:"Barba",d:"Toalha quente, navalha e hidratação.",p:"R$ 35",t:"30 min"},
-  {n:"Corte + Barba",d:"O combo completo de quem é lenda.",p:"R$ 70",t:"1h10"},
-  {n:"Pigmentação",d:"Disfarça falhas no cabelo ou na barba.",p:"R$ 30",t:"20 min"},
-  {n:"Sobrancelha",d:"Alinhamento na navalha.",p:"R$ 15",t:"10 min"},
-  {n:"Platinado / Luzes",d:"Descoloração com tratamento.",p:"R$ 120",t:"2h"}
+  {n:"Corte",d:"Corte na tesoura ou na máquina.",p:"R$ 48",t:"45 min"},
+  {n:"Barba Express",d:"Barba rápida, com acabamento.",p:"R$ 30",t:"15 min"},
+  {n:"Corte e Barba Express",d:"Corte e barba no mesmo horário.",p:"R$ 65",t:"1h"},
+  {n:"Combo Clássico",d:"O combo completo da casa.",p:"R$ 80",t:"1h15"},
+  {n:"Barboterapia",d:"Cuidado especial para a barba.",p:"R$ 40",t:"30 min"},
+  {n:"Selagem",d:"Tratamento para o cabelo.",p:"R$ 75",t:"45 min"},
+  {n:"Luzes",d:"Mechas para dar outro visual.",p:"R$ 100",t:"30 min"},
+  {n:"Platinado",d:"Descoloração e tratamento.",p:"R$ 200",t:"30 min"}
 ];
-const sel={s:2,d:0,h:null};
+const sel={s:3,d:0,h:null};
 const dias=[];const hoje=new Date();
 for(let i=0;dias.length<6;i++){const x=new Date(hoje);x.setDate(hoje.getDate()+i);dias.push(x)}
 const nomeDia=x=>x.toLocaleDateString("pt-BR",{weekday:"short"}).replace(".","");
