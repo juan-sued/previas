@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Academia RJ Fitness · prévia do site</title>
+<meta property="og:title" content="Academia RJ Fitness · prévia do site">
+<meta property="og:image" content="https://juan-sued.github.io/previas/rjfitness/desktop.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07100b;--card:#0f1b14;--line:#1f3327;--g:#34d17a;--g2:#b6ff5c;--dg:#00603a;--txt:#f1f6f2;--sub:#a3b5aa}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.w{max-width:1100px;margin:auto;padding:0 20px}
+h1,h2,h3,.num{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;line-height:1}
+h1{font-size:clamp(48px,9vw,104px);font-style:italic}h2{font-size:clamp(34px,5vw,54px);margin-bottom:10px}h3{font-size:26px;margin-bottom:8px}
+em{color:var(--g2);font-style:inherit}.sub{color:var(--sub)}
+.faixa{background:var(--g2);color:#07100b;text-align:center;font-weight:600;font-size:13px;padding:8px 12px}
+header{position:sticky;top:0;z-index:5;background:rgba(7,16,11,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:10px}
+.marca{display:flex;align-items:center;gap:10px;font:800 22px 'Barlow Condensed';text-transform:uppercase}.marca img{width:46px;height:46px;border-radius:50%}
+.b{display:inline-block;border:0;cursor:pointer;border-radius:8px;background:var(--g2);color:#07100b;font:700 15px Inter;padding:13px 22px}
+.b.o{background:transparent;color:var(--txt);border:1.5px solid rgba(255,255,255,.35)}
+.hero{position:relative;background:linear-gradient(90deg,rgba(7,16,11,.96) 30%,rgba(0,96,58,.55)),url(https://images.unsplash.com/photo-1778828494354-9b717d36dc99?fit=crop&w=1600&q=70) center/cover;padding:76px 0 54px}
+.status{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:#0b1610;border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600;margin-bottom:18px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--g)}.off .dot{background:#e0a23a}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-block:1px solid var(--line)}
+.stats div{background:var(--bg);text-align:center;padding:22px 8px}.num{font-size:42px;color:var(--g2);display:block}.stats span:last-child{font-size:13px;color:var(--sub)}
+section{padding:64px 0}.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.natal{background:radial-gradient(circle at 20% 0,#0b7a4a,#04261a 70%);border-block:2px solid var(--g2)}
+.rel{display:flex;gap:10px;margin:20px 0;flex-wrap:wrap}.rel div{background:#07100b;border-radius:10px;padding:12px 6px;width:84px;text-align:center;font-size:12px;color:var(--sub)}
+.premios{display:flex;flex-wrap:wrap;gap:10px}.premios span{border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:7px 14px;font-size:14px;font-weight:600}
+input,select{width:100%;background:#07100b;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:13px;font:15px Inter;margin-top:10px}
+.destaque{border:2px solid var(--g2)}.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--g2);color:#07100b;border-radius:5px;padding:3px 9px;margin-bottom:12px}
+.vencida{opacity:.55}.vencida .tag{background:#6b7a71}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.chips button{border:1px solid var(--line);background:#07100b;color:var(--txt);border-radius:99px;padding:10px 16px;cursor:pointer;font:600 14px Inter}.chips button.on{background:var(--g2);color:#07100b}
+.foto{background:linear-gradient(rgba(7,16,11,.82),rgba(7,16,11,.9)),url(https://images.unsplash.com/photo-1517836357463-d25dfeac3438?fit=crop&w=1600&q=70) center/cover}
+table{width:100%;border-collapse:collapse;margin-top:10px}td{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}td:last-child{text-align:right;font-weight:600;white-space:nowrap}
+.preco{font:800 58px 'Barlow Condensed';color:var(--g2);line-height:1.1}
+ul{list-style:none}li{padding:6px 0 6px 24px;position:relative}li:before{content:"✓";position:absolute;left:0;color:var(--g2);font-weight:700}
+footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:12px;color:var(--sub)}footer a{text-decoration:underline}
+.fz{position:fixed;right:16px;bottom:16px;background:#128c4a;color:#fff;border-radius:99px;padding:15px 20px;font-weight:700;box-shadow:0 8px 24px #0008;z-index:6}
+@media(max-width:620px){.stats{grid-template-columns:1fr 1fr}header .b{padding:10px 14px;font-size:13px}.marca{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="faixa">Prévia feita por Juan Sued para a RJ Fitness · role até o fim para ver a proposta</div>
+<header><div class="w"><div class="marca"><img src="logo.png" alt="Logo RJ Fitness">RJ Fitness</div><a class="b" href="#montar">Quero treinar</a></div></header>
+
+<div class="hero"><div class="w">
+  <div class="status" id="status"><span class="dot"></span><span></span></div>
+  <h1>12 anos mudando<br>vidas em <em>Cerâmica</em></h1>
+  <p class="sub" style="max-width:520px;font-size:18px;margin-top:16px">Mais qualidade de vida, saúde e bem-estar. Escolha o seu plano e comece sem enrolação, direto pelo celular.</p>
+  <div class="acoes"><a class="b" href="#montar">Montar meu plano</a><a class="b o" href="#natal">Natal Premiado RJ</a></div>
+</div></div>
+
+<div class="stats">
+  <div><span class="num">4,8</span><span>no Google · 82 avaliações</span></div>
+  <div><span class="num">12</span><span>anos de mercado</span></div>
+  <div><span class="num">2.293</span><span>seguidores no Instagram</span></div>
+  <div><span class="num">15.983</span><span>curtidas no Facebook</span></div>
+</div>
+
+<section class="natal" id="natal"><div class="w">
+  <h2>Natal Premiado <em>RJ</em></h2>
+  <p>Vale para alunos novos, ex-alunos e renovação, de 1 a 23 de dezembro, até as 18h.</p>
+  <div class="rel" id="rel"></div>
+  <div class="premios"><span>1 Whey Protein</span><span>1 garrafa Stanley</span><span>2 creatinas</span><span>2 planos trimestrais</span></div>
+  <form style="max-width:420px;margin-top:18px" onsubmit="event.preventDefault();zap('Oi! Sou '+this.nome.value+' e quero participar do Natal Premiado RJ. Perfil: '+this.perfil.value+'.')">
+    <input name="nome" placeholder="Seu nome" required>
+    <select name="perfil"><option>Aluno novo</option><option>Ex-aluno</option><option>Quero renovar</option></select>
+    <button class="b" style="margin-top:12px">Quero participar</button>
+  </form>
+</div></section>
+
+<section id="planos"><div class="w">
+  <h2>Planos e <em>campanhas</em></h2>
+  <p class="sub">Cada campanha entra com data para começar e acabar: venceu, o site tira do ar sozinho.</p>
+  <div class="grid">
+    <div class="card destaque"><span class="tag">OFERTA DA CASA</span><h3>Plano Club+</h3><ul><li>Ganhe 5 meses grátis</li><li>Parcelamento em até 10x</li><li>Valores conforme a campanha vigente</li></ul><p style="margin-top:14px"><button class="b" onclick="zap('Oi! Quero saber do Plano Club+.')">Quero o Club+</button></p></div>
+    <div class="card vencida"><span class="tag">ENCERRADA EM 30/11</span><h3>Plano Prime</h3><ul><li>Pague 9 e ganhe 1 mês</li><li>Em até 9x de R$ 67,00 sem juros</li><li>Matrícula e avaliação grátis</li></ul><p class="sub" style="margin-top:14px;font-size:13px">Exemplo de como fica uma campanha que já acabou.</p></div>
+  </div>
+</div></section>
+
+<section class="foto" id="montar"><div class="w" style="max-width:720px">
+  <h2>Monte o seu <em>treino</em></h2>
+  <p class="sub">Três toques e o pedido chega pronto no WhatsApp da academia.</p>
+  <div class="card" style="margin-top:22px">
+    <h3>Seu objetivo</h3><div class="chips" data-k="objetivo"><button>Emagrecer</button><button>Ganhar massa</button><button>Condicionamento</button><button>Saúde e bem-estar</button></div>
+    <h3>Melhor horário</h3><div class="chips" data-k="horário"><button>Manhã</button><button>Tarde</button><button>Noite</button></div>
+    <h3>Dias por semana</h3><div class="chips" data-k="frequência"><button>2 vezes</button><button>3 a 4 vezes</button><button>5 ou mais</button></div>
+    <button class="b" id="enviar">Falar com a academia</button>
+  </div>
+</div></section>
+
+<section><div class="w"><div class="grid">
+  <div class="card"><h3>Horários</h3><table><tr><td>Segunda a sexta</td><td>6h–12h e 15h–22h</td></tr><tr><td>Sábado</td><td>8h–13h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div>
+  <div class="card"><h3>Onde estamos</h3><p>Estrada da Gama, 1447, 2º andar<br>Cerâmica, Nova Iguaçu - RJ</p><p style="margin-top:18px"><a class="b o" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Academia+RJ+Fitness+Estrada+da+Gama+1447+Nova+Igua%C3%A7u">Abrir no Maps</a></p></div>
+  <div class="card"><h3>Acompanhe</h3><p class="sub">Novidades, sorteios e campanhas.</p><p style="margin-top:18px"><a class="b o" target="_blank" rel="noopener" href="https://instagram.com/rj.fitness1">@rj.fitness1</a></p></div>
+</div></div></section>
+
+<section style="border-top:2px solid var(--g2);background:#0a140e" id="proposta"><div class="w">
+  <h2>A <em>proposta</em></h2>
+  <p class="sub">Parte para o responsável pela academia. Não aparece no site final.</p>
+  <div class="grid">
+    <div class="card destaque"><span class="tag">PACOTE ACADEMIA</span>
+      <ul><li>Site completo no domínio próprio, com campanhas com data e captação do sorteio</li><li>Google Meu Negócio ajustado para aparecer melhor no Maps</li><li>Matrícula online com Pix e cartão</li><li>1º mês de manutenção grátis</li></ul>
+      <p class="sub" style="margin-top:14px">Separado: <s>R$ 1.150</s></p><div class="preco">R$ 920</div>
+      <p><button class="b" onclick="juan('Oi Juan, vi a prévia da RJ Fitness e quero conversar sobre o Pacote Academia.')">Quero esse pacote</button></p></div>
+    <div class="card"><h3>Só o site</h3><div class="preco">R$ 600</div><p class="sub">a partir de, pagamento único</p><h3 style="margin-top:22px">Para acrescentar</h3>
+      <table><tr><td>Chat com IA tirando dúvidas no site</td><td>R$ 400</td></tr><tr><td>Programa de indicação com desconto</td><td>R$ 200</td></tr><tr><td>Fotos do Instagram atualizando sozinhas</td><td>R$ 200</td></tr><tr><td>Pedido automático de avaliação no Google</td><td>R$ 150</td></tr><tr><td>Relatório mensal de visitas e cliques</td><td>R$ 100</td></tr></table></div>
+    <div class="card"><h3>Conta de retorno</h3><p class="sub">Exemplo usando 9x de R$ 67 (R$ 603 por aluno), valor da campanha Prime.</p>
+      <label style="display:block;margin-top:16px">Matrículas novas pelo site: <b id="qt">2</b><input type="range" id="rg" min="1" max="20" value="2" style="padding:0"></label>
+      <div class="preco" id="tot"></div><p class="sub" id="res"></p></div>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Pagamento</h3><ul><li>Pix: metade no início e metade na entrega</li><li>Cartão parcelado pela InfinitePay, com os juros da operadora</li><li>Manutenção: R$ 80/mês, já com domínio</li></ul></div>
+    <div class="card"><h3>Como funciona</h3><ul><li>Vocês mandam planos, valores e fotos reais</li><li>Ajusto e vocês aprovam antes de ir ao ar</li><li>Atendimento direto comigo, aqui da Baixada</li></ul></div>
+  </div>
+</div></section>
+
+<footer><div class="w">Prévia de demonstração: horários, planos e campanhas foram tirados dos perfis públicos e precisam ser confirmados. Fotos ilustrativas: <a href="https://unsplash.com/@salman_sidheek">Salman Sidheek</a> e <a href="https://unsplash.com/@victorfreitas">Victor Freitas</a> / Unsplash.</div></footer>
+<a class="fz" href="#" onclick="event.preventDefault();zap('Oi! Vim pelo site e quero saber dos planos.')">WhatsApp</a>
+<script>
+const $=id=>document.getElementById(id);
+const abrir=(n,t)=>window.open(`https://wa.me/${n}?text=${encodeURIComponent(t)}`,"_blank");
+const zap=t=>abrir("5521992129357",t),juan=t=>abrir("5521984980723",t);
+const escolha={};
+document.querySelectorAll(".chips").forEach(c=>c.addEventListener("click",e=>{if(e.target.tagName!=="BUTTON")return;[...c.children].forEach(b=>b.classList.toggle("on",b===e.target));escolha[c.dataset.k]=e.target.textContent}));
+$("enviar").onclick=()=>zap("Oi! Quero começar a treinar. "+(Object.entries(escolha).map(([k,v])=>k+": "+v).join(", ")||"Pode me explicar os planos?"));
+function status(){const p=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"})),d=p.getDay(),h=p.getHours()+p.getMinutes()/60;
+const t=d===0?[]:d===6?[[8,13]]:[[6,12],[15,22]],a=t.find(([i,f])=>h>=i&&h<f);
+$("status").classList.toggle("off",!a);$("status").lastElementChild.textContent=a?`Aberta agora · até ${a[1]}h`:"Fechada agora · veja os horários"}
+function relogio(){let s=Math.max(0,(new Date("2026-12-23T18:00:00-03:00")-Date.now())/1000|0);
+$("rel").innerHTML=s?[[s/86400|0,"dias"],[s%86400/3600|0,"horas"],[s%3600/60|0,"min"],[s%60,"seg"]].map(([v,n])=>`<div><span class="num">${v}</span>${n}</div>`).join(""):"<b>Promoção encerrada.</b>"}
+function conta(){const n=+$("rg").value;$("qt").textContent=n;$("tot").textContent="R$ "+(n*603).toLocaleString("pt-BR");$("res").textContent=n*603>=920?"Já paga o Pacote Academia (R$ 920).":"Com 2 matrículas o pacote já se paga."}
+$("rg").oninput=conta;conta();status();relogio();setInterval(relogio,1000);
+</script>
+</body>
+</html>

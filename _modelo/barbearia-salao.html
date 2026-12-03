@@ -326,6 +326,7 @@ const NOMES_DIA = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sába
 const salao = D.tema === "salao";
 const notaTxt = D.nota ? Number(D.nota).toFixed(1).replace(".", ",") : "";
 if (salao) document.body.classList.add("salao");
+if (D.cores) for (const [k, v] of Object.entries(D.cores)) document.body.style.setProperty("--" + k, v);
 
 /* ---------- topo ---------- */
 $("faixa").textContent = "🔒 " + D.dominio + " · prévia feita por Juan Sued · role até o fim para ver a proposta";
@@ -376,7 +377,7 @@ function render() {
   $("wAvancar").textContent = ST.passo === 4 ? "Enviar pelo WhatsApp" : "Continuar";
   const c = $("wCorpo");
   if (ST.enviado) {
-    c.innerHTML = `<div class="ok"><div class="chk">✓</div><h3>Pedido enviado</h3><p class="sub" style="max-width:420px;margin:8px auto 0">O pedido de ${dataTxt()} às ${ST.hora} foi para o WhatsApp ${salao ? "do salão" : "da barbearia"}. A confirmação do horário vem por lá.</p><button class="btn linha peq" style="margin-top:18px" onclick="ST.enviado=false;ST.passo=1;render()">Fazer outro agendamento</button></div>`;
+    c.innerHTML = `<div class="ok"><div class="chk">✓</div><h3>Pedido enviado</h3><p class="sub" style="max-width:420px;margin:8px auto 0">O pedido de ${dataTxt()} às ${ST.hora} foi para o WhatsApp ${D.local || (salao ? "do salão" : "da barbearia")}. A confirmação do horário vem por lá.</p><button class="btn linha peq" style="margin-top:18px" onclick="ST.enviado=false;ST.passo=1;render()">Fazer outro agendamento</button></div>`;
     return;
   }
   if (ST.passo === 1) {

@@ -161,7 +161,7 @@ def preparar_logo(destino: Path, logo: str | None, logo_print: str | None) -> bo
 
 def montar(lead: dict, g: dict, extra: dict, tem_logo: bool) -> tuple[dict, str]:
     tema = extra.get("tema") or ("salao" if lead.get("nicho") in ("salao", "estetica") else "barbearia")
-    nome = (g.get("displayName") or {}).get("text") or lead["nome"]
+    nome = extra.get("nome") or (g.get("displayName") or {}).get("text") or lead["nome"]
     nome = re.sub(r"^[^\wÀ-ÿ]+", "", nome).strip()  # tira emoji e símbolos do começo ("👉 Studio Lessa")
     curto = re.split(r"\s[|–-]\s|,", nome)[0].strip()
     bairro = lead.get("bairro") or lead.get("cidade") or ""
@@ -202,11 +202,11 @@ def montar(lead: dict, g: dict, extra: dict, tem_logo: bool) -> tuple[dict, str]
         ["Dá para parcelar?", "Dá: no cartão, pela InfinitePay, com os juros da operadora (o valor exato aparece na hora de pagar)."],
     ]
     D = {
-        "tema": tema, "nome": nome, "nomeCurto": curto, "rotulo": "Barbearia" if tema == "barbearia" else "Salão de beleza",
+        "tema": tema, "nome": nome, "nomeCurto": curto, "rotulo": extra.get("rotulo") or ("Barbearia" if tema == "barbearia" else "Salão de beleza"), "cores": extra.get("cores"), "local": extra.get("local"),
         "iniciais": "".join(w[0] for w in curto.split()[:2]).upper(), "logo": "logo.png" if tem_logo else None,
         "dominio": dominio, "dominioLivre": livre, "nota": nota, "avaliacoes": n_av,
         "diasAbertos": len(hs), "horarios": {str(k): v for k, v in hs.items()}, "gruposHorario": grupos_horario(hs),
-        "titulo": (f"Estilo e <span>respeito</span> em {bairro}" if tema == "barbearia" else f"Sua beleza em <span>boas mãos</span> em {bairro}"),
+        "titulo": extra.get("titulo") or (f"Estilo e <span>respeito</span> em {bairro}" if tema == "barbearia" else f"Sua beleza em <span>boas mãos</span> em {bairro}"),
         "whatsapp": lead.get("telefone_usado") or "55" + re.sub(r"\D", "", lead.get("telefone") or ""),
         "juanWhatsapp": JUAN, "telefone": lead.get("telefone") or g.get("nationalPhoneNumber") or "",
         "servicos": servicos, "servicosReais": bool(servs_extra), "servicoInicial": extra.get("servicoInicial", 0),
