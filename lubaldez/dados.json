@@ -1,0 +1,12 @@
+{"tema":"salao","rotulo":"Especialistas em alisamento",
+ "titulo":"Cabelos <span>lisos</span> e com muito brilho",
+ "cores":{"bg":"#0f0d0a","card":"#1a1611","card2":"#13100c","line":"#332b1f","ac":"#c9a15a","ac2":"#ecd9a8","acs":"201,161,90","txt":"#f4ecdd","sub":"#b5ab99"},
+ "servicos":[
+  {"nome":"Alisamento / Progressiva","preco":250,"min":180,"desc":"A especialidade da casa: fio liso, alinhado e com brilho."},
+  {"nome":"Fast Blond","preco":450,"min":240,"desc":"Loiro iluminado com tratamento, no ritmo do salão."},
+  {"nome":"Mechas e morena iluminada","preco":380,"min":210,"desc":"Luzes naturais, com cor que valoriza o tom da pele."},
+  {"nome":"Reconstrução e hidratação","preco":90,"min":60,"desc":"Devolve força e maciez para os fios."},
+  {"nome":"Corte feminino","preco":70,"min":45,"desc":"Corte com finalização."},
+  {"nome":"Escova modelada","preco":60,"min":45,"desc":"Para o dia a dia ou para uma ocasião."}],
+ "comodidades":["Equipe estruturada","Atendimento de terça a sábado"],
+ "preco":800,"de":900}
