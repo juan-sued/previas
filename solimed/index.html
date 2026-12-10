@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Solimed · Solidariedade Médica · Nova Iguaçu</title>
+<meta name="description" content="Consultas e exames em Nova Iguaçu, nota 4,9 no Google. Escolha o atendimento e marque pelo WhatsApp em 1 toque.">
+<meta property="og:title" content="Solimed · prévia do site">
+<meta property="og:description" content="Marque sua consulta ou exame em 1 toque. Prévia feita por Juan Sued.">
+<meta property="og:image" content="https://juan-sued.github.io/previas/solimed/card.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    fontFamily: { sans: ['Schibsted Grotesk','system-ui','sans-serif'], mono: ['IBM Plex Mono','monospace'] },
+    colors: { ink:'#0E1726', mist:'#F4F6FA', line:'#D9DFEA', stone:'#5B6578', blue:{DEFAULT:'#1B4FBF',dark:'#143E99',soft:'#E4ECFB'}, red:{DEFAULT:'#D91E18',dark:'#B31510'} }
+  } }
+}
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  .js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js .rv.in{opacity:1;transform:none}
+  .faq-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+  .faq-open .faq-body{grid-template-rows:1fr}.faq-open .faq-icon{transform:rotate(45deg)}
+  .chip{border:1px solid #D9DFEA;background:#fff;border-radius:6px;padding:.6rem .95rem;font-size:.9rem;font-weight:600;transition:all .2s}
+  .chip:hover{border-color:#1B4FBF}.chip.on{background:#1B4FBF;color:#fff;border-color:#1B4FBF}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+
+<div class="bg-ink px-4 py-2 text-center font-mono text-[11px] text-white sm:text-xs">PRÉVIA FEITA POR JUAN SUED PARA A SOLIMED · ROLE ATÉ O FIM PARA VER A PROPOSTA</div>
+
+<header class="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
+    <a href="#" class="leading-none"><span class="text-2xl font-extrabold tracking-tight text-red">Solimed</span><span class="ml-2 hidden font-mono text-[10px] uppercase tracking-[.18em] text-stone sm:inline">Solidariedade Médica</span></a>
+    <nav class="hidden items-center gap-8 text-sm font-medium text-stone md:flex">
+      <a href="#atendimentos" class="transition-colors hover:text-ink">Atendimentos</a>
+      <a href="#avaliacoes" class="transition-colors hover:text-ink">Avaliações</a>
+      <a href="#duvidas" class="transition-colors hover:text-ink">Dúvidas</a>
+      <a href="#mapa" class="transition-colors hover:text-ink">Como chegar</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#" data-zap="Oi! Vim pelo site e quero marcar um atendimento." class="hidden rounded-md bg-blue px-5 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-dark sm:inline-flex">Marcar pelo WhatsApp</a>
+      <button id="menuBtn" aria-label="Abrir menu" class="grid h-10 w-10 place-items-center rounded-md border border-line md:hidden"><i data-lucide="menu" class="h-5 w-5"></i></button>
+    </div>
+  </div>
+  <div id="menu" class="hidden border-t border-line bg-white px-5 pb-5 md:hidden">
+    <a href="#atendimentos" class="block py-3 text-stone">Atendimentos</a><a href="#avaliacoes" class="block py-3 text-stone">Avaliações</a><a href="#duvidas" class="block py-3 text-stone">Dúvidas</a><a href="#mapa" class="block py-3 text-stone">Como chegar</a>
+    <a href="#" data-zap="Oi! Vim pelo site e quero marcar um atendimento." class="mt-2 flex justify-center rounded-md bg-blue px-5 py-3 text-sm font-semibold text-white">Marcar pelo WhatsApp</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-16 pt-12 md:grid-cols-12 md:pb-24 md:pt-20">
+  <div class="md:col-span-7">
+    <span class="rv inline-flex items-center gap-2 border border-line px-3 py-1.5 font-mono text-[11px] uppercase tracking-[.14em] text-blue"><i data-lucide="map-pin" class="h-3.5 w-3.5"></i> Nova Iguaçu · Centro</span>
+    <h1 class="rv mt-6 text-5xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">Consulta ou exame marcado <span class="text-blue">em 1 toque.</span></h1>
+    <p class="rv mt-6 max-w-xl text-lg leading-relaxed text-stone">Escolha o atendimento, o dia e o período aqui no site. A mensagem chega pronta no WhatsApp da Solimed, sem fila de telefone e sem procurar o contato certo.</p>
+    <div class="rv mt-9 flex flex-col gap-5 sm:flex-row sm:items-center">
+      <a href="#agendar" class="inline-flex items-center justify-center gap-2 rounded-md bg-red px-7 py-4 text-base font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-red-dark">Montar meu atendimento <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+      <div class="flex items-center gap-3 text-sm text-stone">
+        <div class="flex text-red"><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i></div>
+        <span><strong class="text-ink">Nota 4,9</strong> · 2.349 avaliações no Google</span>
+      </div>
+    </div>
+  </div>
+  <div class="rv relative md:col-span-5">
+    <div class="aspect-[4/5] overflow-hidden border border-line">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=75" alt="Profissional de saúde usando o celular" class="h-full w-full object-cover transition-transform duration-[1200ms] hover:scale-105">
+    </div>
+    <div class="absolute -left-4 bottom-8 flex items-center gap-3 border border-line bg-white px-4 py-3 sm:-left-10">
+      <span class="grid h-10 w-10 place-items-center bg-blue-soft text-blue"><i data-lucide="message-circle" class="h-5 w-5"></i></span>
+      <div><p class="text-sm font-semibold leading-tight" id="statusTxt">Atendimento</p><p class="font-mono text-[11px] text-stone">Seg–sex 8h–17h · sáb 8h–12h</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<section class="border-y border-line">
+  <div class="mx-auto grid max-w-6xl grid-cols-2 md:grid-cols-4">
+    <div class="border-b border-r border-line px-5 py-8 md:border-b-0"><p class="text-4xl font-extrabold tracking-tight">4,9</p><p class="mt-1 font-mono text-xs text-stone">NOTA NO GOOGLE</p></div>
+    <div class="border-b border-line px-5 py-8 md:border-b-0 md:border-r"><p class="text-4xl font-extrabold tracking-tight">2.349</p><p class="mt-1 font-mono text-xs text-stone">AVALIAÇÕES</p></div>
+    <div class="border-r border-line px-5 py-8"><p class="text-4xl font-extrabold tracking-tight">6.978</p><p class="mt-1 font-mono text-xs text-stone">SEGUIDORES NO INSTAGRAM</p></div>
+    <div class="px-5 py-8"><p class="text-4xl font-extrabold tracking-tight">1</p><p class="mt-1 font-mono text-xs text-stone">TOQUE ATÉ O WHATSAPP</p></div>
+  </div>
+</section>
+
+<!-- PROBLEMA x SOLUÇÃO -->
+<section class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="rv max-w-2xl">
+    <p class="font-mono text-xs uppercase tracking-[.16em] text-blue">O caminho até o agendamento</p>
+    <h2 class="mt-3 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">Quem precisa de atendimento não quer <span class="text-blue">procurar contato</span></h2>
+  </div>
+  <div class="mt-12 grid gap-px border border-line bg-line md:grid-cols-2">
+    <div class="rv bg-white p-8">
+      <p class="font-mono text-xs uppercase tracking-[.14em] text-stone">Hoje</p>
+      <ul class="mt-5 space-y-4">
+        <li class="flex gap-3 text-stone"><i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-red"></i>No Google, o link do site mostra erro de conexão (conferido em 10/12)</li>
+        <li class="flex gap-3 text-stone"><i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-red"></i>O paciente vai ao Instagram atrás de horário e contato</li>
+        <li class="flex gap-3 text-stone"><i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-red"></i>Dúvidas simples, como horário e endereço, viram mensagem no WhatsApp</li>
+      </ul>
+    </div>
+    <div class="rv bg-ink p-8 text-white">
+      <p class="font-mono text-xs uppercase tracking-[.14em] text-white/60">Com o site da Solimed</p>
+      <ul class="mt-5 space-y-4">
+        <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-blue-soft"></i>Um endereço que abre, com nota, horários e endereço na primeira tela</li>
+        <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-blue-soft"></i>O link do Instagram leva ao agendamento, não a uma conversa solta</li>
+        <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-blue-soft"></i>A mensagem chega pronta, com o atendimento que a pessoa escolheu</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ATENDIMENTOS (bento) -->
+<section id="atendimentos" class="border-t border-line bg-mist py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="rv max-w-2xl">
+      <p class="font-mono text-xs uppercase tracking-[.16em] text-blue">Atendimentos</p>
+      <h2 class="mt-3 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">O que as pessoas procuram, <span class="text-blue">à vista</span></h2>
+      <p class="mt-4 text-stone">Os temas abaixo vêm do que a Solimed já divulga no Instagram. No site final entram as especialidades e os exames reais.</p>
+    </div>
+    <div class="mt-12 grid auto-rows-[220px] gap-4 md:grid-cols-6">
+      <article class="rv group relative overflow-hidden border border-line md:col-span-4 md:row-span-2">
+        <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1100&q=75" alt="Profissional atendendo paciente" class="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent"></div>
+        <div class="absolute bottom-0 p-7 text-white"><span class="bg-red px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider">Fim de ano</span><h3 class="mt-3 text-3xl font-bold">Check-up de fim de ano</h3><p class="mt-2 max-w-md text-sm text-white/85">Marque sua avaliação antes que o ano acabe.</p></div>
+      </article>
+      <article class="rv border border-line bg-white p-6 transition-all duration-300 hover:-translate-y-1 md:col-span-2">
+        <span class="grid h-11 w-11 place-items-center bg-blue-soft text-blue"><i data-lucide="file-text" class="h-5 w-5"></i></span>
+        <h3 class="mt-4 text-xl font-bold">Exames para concurso</h3><p class="mt-2 text-sm text-stone">Cada concurso pede exames próprios: confira o edital antes de marcar.</p>
+      </article>
+      <article class="rv group relative overflow-hidden border border-line md:col-span-2">
+        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=700&q=75" alt="Ambiente de atendimento" class="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-ink/75 to-transparent"></div>
+        <div class="absolute bottom-0 p-6 text-white"><h3 class="text-xl font-bold">Saúde mental</h3><p class="text-sm text-white/85">Preocupação que não passa merece cuidado.</p></div>
+      </article>
+      <article class="rv border border-line bg-white p-6 transition-all duration-300 hover:-translate-y-1 md:col-span-2">
+        <span class="grid h-11 w-11 place-items-center bg-blue-soft text-blue"><i data-lucide="sun" class="h-5 w-5"></i></span>
+        <h3 class="mt-4 text-xl font-bold">Cuidado com a pele</h3><p class="mt-2 text-sm text-stone">Dezembro Laranja: proteger a pele do sol é cuidado todo dia.</p>
+      </article>
+      <article class="rv border border-line bg-white p-6 transition-all duration-300 hover:-translate-y-1 md:col-span-2">
+        <span class="grid h-11 w-11 place-items-center bg-blue-soft text-blue"><i data-lucide="stethoscope" class="h-5 w-5"></i></span>
+        <h3 class="mt-4 text-xl font-bold">Consultas</h3><p class="mt-2 text-sm text-stone">Peça o horário pelo site e receba a confirmação no WhatsApp.</p>
+      </article>
+      <article class="rv group relative overflow-hidden border border-line md:col-span-4">
+        <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1100&q=75" alt="Profissional explicando resultados" class="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/45 to-transparent"></div>
+        <div class="absolute inset-y-0 left-0 flex max-w-sm flex-col justify-center p-7 text-white"><h3 class="text-2xl font-bold">Dúvida sobre qual atendimento escolher?</h3><p class="mt-2 text-sm text-white/85">Use a opção “Quero ajuda para escolher” e a equipe orienta pelo WhatsApp.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MONTADOR -->
+<section id="agendar" class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="grid items-start gap-10 md:grid-cols-12">
+    <div class="rv md:col-span-6">
+      <p class="font-mono text-xs uppercase tracking-[.16em] text-blue">Experimente agora</p>
+      <h2 class="mt-3 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">Monte seu atendimento em <span class="text-blue">3 toques</span></h2>
+      <div class="mt-8 space-y-7">
+        <div><p class="mb-3 text-sm font-semibold">1. Atendimento</p><div class="flex flex-wrap gap-2" data-k="atendimento"><button class="chip">Consulta</button><button class="chip">Check-up</button><button class="chip">Exames para concurso</button><button class="chip">Saúde mental</button><button class="chip">Pele</button><button class="chip">Quero ajuda para escolher</button></div></div>
+        <div><p class="mb-3 text-sm font-semibold">2. Melhor dia</p><div class="flex flex-wrap gap-2" data-k="dia"><button class="chip">Segunda a sexta</button><button class="chip">Sábado</button></div></div>
+        <div><p class="mb-3 text-sm font-semibold">3. Período</p><div class="flex flex-wrap gap-2" data-k="periodo"><button class="chip">Manhã</button><button class="chip">Tarde</button></div></div>
+      </div>
+      <button id="enviar" class="mt-9 inline-flex items-center gap-2 rounded-md bg-red px-7 py-4 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-red-dark"><i data-lucide="message-circle" class="h-5 w-5"></i> Enviar no WhatsApp</button>
+      <p class="mt-4 text-xs text-stone">A lista de atendimentos é um exemplo: no site final entram os reais.</p>
+    </div>
+    <div class="rv md:col-span-6">
+      <div class="overflow-hidden border border-line">
+        <div class="flex items-center gap-3 border-b border-line bg-mist px-5 py-4"><span class="grid h-10 w-10 place-items-center bg-red text-sm font-extrabold text-white">S</span><div><p class="text-sm font-semibold leading-tight">Solimed · Solidariedade Médica</p><p class="font-mono text-[11px] text-blue">responde pelo WhatsApp</p></div></div>
+        <div class="min-h-[230px] bg-mist/60 p-5"><div id="bolha" class="ml-auto max-w-[88%] rounded-lg rounded-br-sm bg-blue px-4 py-3 text-[15px] leading-relaxed text-white"></div><p class="mt-4 text-center text-xs text-stone">A mensagem vai pronta. É só tocar em enviar.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section id="avaliacoes" class="bg-ink py-20 text-white md:py-28">
+  <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-12">
+    <div class="rv md:col-span-5"><p class="text-8xl font-extrabold leading-none tracking-tight md:text-9xl">4,9</p><div class="mt-3 flex text-red"><i data-lucide="star" class="h-6 w-6 fill-current"></i><i data-lucide="star" class="h-6 w-6 fill-current"></i><i data-lucide="star" class="h-6 w-6 fill-current"></i><i data-lucide="star" class="h-6 w-6 fill-current"></i><i data-lucide="star" class="h-6 w-6 fill-current"></i></div><p class="mt-3 font-mono text-xs text-white/60">NO GOOGLE · 2.349 AVALIAÇÕES</p></div>
+    <div class="rv md:col-span-7">
+      <h2 class="text-3xl font-extrabold leading-tight tracking-tight md:text-5xl">Mais de 2 mil pessoas já avaliaram o atendimento</h2>
+      <p class="mt-4 max-w-xl text-white/70">Essa é a prova que o paciente procura antes de chamar. No site, ela fica na primeira tela, junto do botão de agendar.</p>
+      <a href="https://maps.google.com/?cid=5004723349382183178" target="_blank" rel="noopener" class="mt-7 inline-flex items-center gap-2 rounded-md border border-white/30 px-6 py-3 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-ink">Ver no Google <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas" class="mx-auto max-w-3xl px-5 py-20 md:py-28">
+  <div class="rv"><p class="font-mono text-xs uppercase tracking-[.16em] text-blue">Dúvidas</p><h2 class="mt-3 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">Antes de marcar</h2></div>
+  <div class="rv mt-10 divide-y divide-line border-y border-line">
+    <div class="faq-item py-5"><button class="flex w-full items-center justify-between gap-4 text-left text-lg font-semibold"><span>Como eu marco?</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-red transition-transform duration-300"></i></button><div class="faq-body"><div class="overflow-hidden"><p class="pt-3 text-stone">Você escolhe o atendimento, o dia e o período no site e toca em enviar. O WhatsApp abre com a mensagem pronta, e a equipe confirma o horário.</p></div></div></div>
+    <div class="faq-item py-5"><button class="flex w-full items-center justify-between gap-4 text-left text-lg font-semibold"><span>Vou fazer concurso. Quais exames preciso?</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-red transition-transform duration-300"></i></button><div class="faq-body"><div class="overflow-hidden"><p class="pt-3 text-stone">Cada concurso pede exames próprios. Confira o edital antes de marcar e envie a lista pelo WhatsApp para a equipe orientar.</p></div></div></div>
+    <div class="faq-item py-5"><button class="flex w-full items-center justify-between gap-4 text-left text-lg font-semibold"><span>Qual o horário de atendimento?</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-red transition-transform duration-300"></i></button><div class="faq-body"><div class="overflow-hidden"><p class="pt-3 text-stone">No perfil do Google, de segunda a sexta das 8h às 17h e aos sábados das 8h às 12h. Domingo fechado. Confirme a vaga pelo WhatsApp.</p></div></div></div>
+    <div class="faq-item py-5"><button class="flex w-full items-center justify-between gap-4 text-left text-lg font-semibold"><span>Como funcionam valores e pagamento?</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-red transition-transform duration-300"></i></button><div class="faq-body"><div class="overflow-hidden"><p class="pt-3 text-stone">Os valores de cada atendimento e as formas de pagamento são informados pela equipe no WhatsApp, antes de confirmar o horário.</p></div></div></div>
+  </div>
+</section>
+
+<!-- MAPA -->
+<section id="mapa" class="border-t border-line bg-mist py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="grid items-stretch gap-6 md:grid-cols-12">
+      <div class="rv flex flex-col justify-between border border-line bg-white p-8 md:col-span-4">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-[.16em] text-blue">Como chegar</p>
+          <h2 class="mt-3 text-3xl font-extrabold leading-tight tracking-tight">No Centro de <span class="text-blue">Nova Iguaçu</span></h2>
+          <ul class="mt-6 space-y-4 text-sm">
+            <li class="flex gap-3"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-red"></i><span>R. Cel. Francisco Soares, 221<br>Centro, Nova Iguaçu - RJ, 26220-031</span></li>
+            <li class="flex gap-3"><i data-lucide="clock" class="mt-0.5 h-4 w-4 shrink-0 text-red"></i><span>Seg a sex, 8h às 17h<br>Sábado, 8h às 12h</span></li>
+            <li class="flex gap-3"><i data-lucide="phone" class="mt-0.5 h-4 w-4 shrink-0 text-red"></i><span>(21) 2667-6131</span></li>
+          </ul>
+        </div>
+        <div class="mt-8 flex flex-col gap-3">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=R.+Cel.+Francisco+Soares%2C+221%2C+Centro%2C+Nova+Igua%C3%A7u%2C+RJ" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-md bg-blue px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-dark"><i data-lucide="navigation" class="h-4 w-4"></i> Traçar rota</a>
+          <a href="https://maps.google.com/?cid=5004723349382183178" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-md border border-line px-6 py-3.5 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 hover:bg-ink hover:text-white"><i data-lucide="external-link" class="h-4 w-4"></i> Abrir no Google Maps</a>
+        </div>
+      </div>
+      <div class="rv relative min-h-[380px] overflow-hidden border border-line md:col-span-8">
+        <iframe title="Mapa: Solimed" class="absolute inset-0 h-full w-full" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=R.%20Cel.%20Francisco%20Soares%2C%20221%2C%20Centro%2C%20Nova%20Igua%C3%A7u%2C%20RJ&z=17&hl=pt-BR&output=embed"></iframe>
+      </div>
+    </div>
+    <p class="mt-3 text-xs text-stone">Arraste o mapa e use o zoom para ver os arredores.</p>
+  </div>
+</section>
+
+<!-- PROPOSTA -->
+<section id="proposta" class="border-t-2 border-red bg-white py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <p class="font-mono text-xs uppercase tracking-[.16em] text-red">Para a Solimed · não aparece no site final</p>
+    <h2 class="mt-3 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">A proposta</h2>
+
+    <div class="mt-10 grid gap-px border border-line bg-line md:grid-cols-2">
+      <div class="bg-white p-7"><p class="font-mono text-xs uppercase tracking-[.14em] text-stone">O que encontrei</p>
+        <ul class="mt-4 space-y-3 text-[15px]">
+          <li class="flex gap-3"><i data-lucide="alert-triangle" class="mt-1 h-4 w-4 shrink-0 text-red"></i><span>O link <strong>solimed.online</strong>, que o Google mostra no perfil, hoje abre uma página de erro do Wix (domínio não conectado). Conferi em 10/12.</span></li>
+          <li class="flex gap-3"><i data-lucide="instagram" class="mt-1 h-4 w-4 shrink-0 text-blue"></i><span>O Instagram tem 6.978 seguidores e cada post termina em “Conversar com a empresa”. Falta uma página que organize esse pedido.</span></li>
+          <li class="flex gap-3"><i data-lucide="star" class="mt-1 h-4 w-4 shrink-0 text-blue"></i><span>Nota 4,9 com 2.349 avaliações é a prova que o site pode mostrar logo na primeira tela.</span></li>
+        </ul></div>
+      <div class="bg-white p-7"><p class="font-mono text-xs uppercase tracking-[.14em] text-stone">Pacote Pacientes Novos</p>
+        <ul class="mt-4 space-y-3 text-[15px]">
+          <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-blue"></i>Site como este, com agendamento que chega pronto no WhatsApp</li>
+          <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-blue"></i>Domínio conectado e funcionando (reconecto o seu ou registro um novo)</li>
+          <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-blue"></i>Google Meu Negócio ajustado para apontar para o site</li>
+          <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-blue"></i>1º mês de anúncios no Google e Instagram, com relatório na 2ª semana e reunião de resultado</li>
+        </ul>
+        <p class="mt-5 text-sm text-stone">Separado: <s>R$ 1.350</s></p>
+        <p class="text-6xl font-extrabold tracking-tight text-blue">R$ 980</p>
+        <p class="text-sm text-stone">preço de lançamento, até 31/12 (depois R$ 1.080)</p>
+        <button class="mt-5 rounded-md bg-red px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-red-dark" onclick="juan('Oi Juan, vi a prévia da Solimed e quero conversar sobre o Pacote Pacientes Novos.')">Quero conversar sobre esse pacote</button></div>
+    </div>
+
+    <div class="mt-4 grid gap-px border border-line bg-line md:grid-cols-3">
+      <div class="bg-white p-7"><h3 class="text-lg font-bold">Só o site</h3><p class="mt-2 text-4xl font-extrabold tracking-tight">R$ 600</p><p class="text-sm text-stone">a partir de, pagamento único</p>
+        <table class="mt-4 w-full text-sm"><tr class="border-b border-line"><td class="py-2">Lista de espera quando a agenda lota</td><td class="text-right font-semibold">R$ 150</td></tr><tr class="border-b border-line"><td class="py-2">Relatório mensal de visitas e cliques</td><td class="text-right font-semibold">R$ 100</td></tr><tr><td class="py-2">Site também em inglês ou espanhol</td><td class="text-right font-semibold">R$ 300</td></tr></table></div>
+      <div class="bg-white p-7"><h3 class="text-lg font-bold">Depois do 1º mês</h3><ul class="mt-3 space-y-3 text-sm text-stone"><li>Anúncios: gestão de R$ 500/mês, com contrato de 3 meses. A verba dos anúncios é paga direto ao Google e à Meta.</li><li>Site no ar: manutenção de R$ 50/mês, com domínio, hospedagem, segurança e atualizações.</li></ul></div>
+      <div class="bg-white p-7"><h3 class="text-lg font-bold">Pagamento e cuidados</h3><ul class="mt-3 space-y-3 text-sm text-stone"><li>Pix: metade no início e metade na entrega.</li><li>Cartão parcelado pela InfinitePay, com os juros da operadora.</li><li>Sem promessa de resultado: anúncios de saúde seguem as regras do CFM e da Meta.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-line bg-mist">
+  <div class="mx-auto grid max-w-6xl gap-8 px-5 py-10 md:grid-cols-3">
+    <div><p class="text-2xl font-extrabold tracking-tight text-red">Solimed</p><p class="font-mono text-[11px] uppercase tracking-[.18em] text-stone">Solidariedade Médica</p></div>
+    <div class="text-sm text-stone"><p class="font-semibold text-ink">Onde estamos</p><p class="mt-2">R. Cel. Francisco Soares, 221<br>Centro, Nova Iguaçu - RJ</p></div>
+    <div class="text-sm text-stone"><p class="font-semibold text-ink">WhatsApp</p><p class="mt-2">(21) 2667-6131</p></div>
+  </div>
+  <p class="border-t border-line px-5 py-5 text-center text-xs text-stone">Prévia de demonstração por Juan Sued. Nota, avaliações, endereço, horários e seguidores vêm de perfis públicos (Google e Instagram) e precisam ser confirmados. Atendimentos são exemplos. Fotos ilustrativas do Unsplash.</p>
+</footer>
+
+<a href="#" data-zap="Oi! Vim pelo site e quero marcar um atendimento." aria-label="WhatsApp" class="fixed bottom-4 right-4 z-50 grid h-14 w-14 place-items-center rounded-full bg-[#128c4a] text-white transition-all duration-300 hover:-translate-y-1"><i data-lucide="message-circle" class="h-6 w-6"></i></a>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+document.documentElement.classList.add('js');
+const abrir=(n,t)=>window.open('https://wa.me/'+n+'?text='+encodeURIComponent(t),'_blank');
+const zap=t=>abrir('552126676131',t), juan=t=>abrir('5521984980723',t);
+document.querySelectorAll('[data-zap]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();zap(a.dataset.zap)}));
+if(window.lucide) lucide.createIcons();
+
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('menu');
+mb.addEventListener('click',()=>mn.classList.toggle('hidden'));
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mn.classList.add('hidden')));
+
+document.querySelectorAll('.faq-item button').forEach(b=>b.addEventListener('click',()=>{
+  const it=b.closest('.faq-item'),abre=!it.classList.contains('faq-open');
+  document.querySelectorAll('.faq-item').forEach(x=>x.classList.remove('faq-open'));
+  if(abre) it.classList.add('faq-open');
+}));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const esc={};
+const msg=()=>{const a=esc.atendimento,d=esc.dia,p=esc.periodo;
+  return 'Oi! Vim pelo site e quero marcar '+(a?(a==='Quero ajuda para escolher'?'um atendimento, mas quero ajuda para escolher':a.toLowerCase()):'um atendimento')+(d?'. Melhor dia: '+d.toLowerCase():'')+(p?', pela '+p.toLowerCase():'')+'. Pode me ajudar?'};
+const bolha=document.getElementById('bolha');
+const pinta=()=>{bolha.textContent=msg()};pinta();
+document.querySelectorAll('[data-k]').forEach(g=>g.addEventListener('click',e=>{
+  if(e.target.tagName!=='BUTTON')return;
+  [...g.children].forEach(b=>b.classList.toggle('on',b===e.target));
+  esc[g.dataset.k]=e.target.textContent;pinta();
+}));
+document.getElementById('enviar').addEventListener('click',()=>zap(msg()));
+
+// status: Google, seg-sex 8h-17h, sáb 8h-12h
+const ag=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const d=ag.getDay(),h=ag.getHours()+ag.getMinutes()/60;
+const aberta=(d>=1&&d<=5&&h>=8&&h<17)||(d===6&&h>=8&&h<12);
+document.getElementById('statusTxt').textContent=aberta?'Atendendo agora':'Fora do horário · veja os horários';
+</script>
+</body>
+</html>
