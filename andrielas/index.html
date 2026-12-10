@@ -377,7 +377,8 @@ tailwind.config = {
 <script>
 document.documentElement.classList.add('js');
 const NUM='5521992924030';
-const zap=t=>window.open('https://wa.me/'+NUM+'?text='+encodeURIComponent(t),'_blank');
+const abrir=(n,t)=>window.open('https://wa.me/'+n+'?text='+encodeURIComponent(t),'_blank');
+const zap=t=>abrir(NUM,t);
 document.querySelectorAll('[data-zap]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();zap(a.dataset.zap)}));
 if(window.lucide) lucide.createIcons();
 

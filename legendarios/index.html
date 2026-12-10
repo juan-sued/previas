@@ -1,218 +1,367 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Prévia do site com agendamento online da Legendários Barbearia, feita por Juan Sued.">
-<meta property="og:title" content="Legendários Barbearia · prévia do site">
-<meta property="og:description" content="Agendamento em 3 toques, nota 5,0 no Google e tudo no WhatsApp.">
-<meta property="og:image" content="https://juan-sued.github.io/previas/legendarios/desktop.png">
-<meta property="og:type" content="website">
 <title>Legendários Barbearia · Nova Iguaçu</title>
+<meta name="description" content="Barbearia no Centro de Nova Iguaçu, nota 5,0 no Google. Escolha o serviço, o dia e o período e marque seu horário em 1 toque pelo WhatsApp.">
+<meta property="og:title" content="Legendários Barbearia · prévia do site">
+<meta property="og:description" content="Achou a Legendários no Google? Marque seu corte em 1 toque. Prévia feita por Juan Sued.">
+<meta property="og:image" content="https://juan-sued.github.io/previas/legendarios/card.jpg">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    fontFamily: { display: ['Oswald','sans-serif'], sans: ['Inter','system-ui','sans-serif'] },
+    colors: { ink:'#0E0E10', panel:'#17171B', line:'#2A2A30', gold:{DEFAULT:'#C9A45C',light:'#E6C987',dark:'#A8853F'}, bone:'#F2EFE9', mute:'#A7A39B' }
+  } }
+}
+</script>
 <style>
-  :root{--bg:#0d0d0f;--card:#17171b;--line:#2a2a30;--ouro:#c9a45c;--ouro2:#e6c987;--txt:#f2efe9;--sub:#a7a39b;--zap:#128c4a}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.5}
-  a{color:inherit;text-decoration:none}
-  .faixa{background:var(--ouro);color:#111;text-align:center;font-size:13px;font-weight:600;padding:7px 12px}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-  header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-  .marca{display:flex;align-items:center;gap:10px;font-family:Oswald;font-weight:700;letter-spacing:.08em;font-size:20px}
-  .marca small{display:block;font-size:10px;letter-spacing:.35em;color:var(--ouro)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:600;padding:14px 26px;font-size:15px;border:0;cursor:pointer;transition:transform .15s}
-  .btn:hover{transform:translateY(-1px)}
-  .ouro{background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:#111}
-  .linha{border:1.5px solid var(--line);color:var(--txt)}
-  .peq{padding:10px 18px;font-size:14px}
-  .hero{position:relative;padding:70px 0 90px;overflow:hidden}
-  .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 380px at 85% 20%,rgba(201,164,92,.22),transparent 70%),radial-gradient(500px 300px at 0% 100%,rgba(201,164,92,.08),transparent 70%)}
-  .hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-  .selo{display:inline-flex;align-items:center;gap:8px;background:rgba(201,164,92,.12);border:1px solid rgba(201,164,92,.35);color:var(--ouro2);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600}
-  h1{font-family:Oswald;font-weight:700;font-size:clamp(40px,7vw,72px);line-height:1.02;margin:18px 0;text-transform:uppercase}
-  h1 span{color:var(--ouro)}
-  .lead{color:var(--sub);font-size:18px;max-width:520px}
-  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-  .escudo{aspect-ratio:1;border-radius:28px;background:linear-gradient(160deg,#1d1d22,#0f0f12);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-  .mono{width:46%;aspect-ratio:1;border-radius:50%;border:3px solid var(--ouro);display:flex;align-items:center;justify-content:center;font:700 110px/1 Oswald;color:var(--ouro2);box-shadow:inset 0 0 0 10px #0f0f12,inset 0 0 0 12px rgba(201,164,92,.4)}
-  .escudo b{font-family:Oswald;font-size:26px;letter-spacing:.12em}
-  .escudo i{font-style:normal;color:var(--ouro);font-size:12px;letter-spacing:.4em}
-  .nums{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .nums div{padding:26px 10px;text-align:center}
-  .nums div+div{border-left:1px solid var(--line)}
-  .nums strong{display:block;font-family:Oswald;font-size:34px;color:var(--ouro2)}
-  .nums span{color:var(--sub);font-size:14px}
-  section{padding:80px 0}
-  h2{font-family:Oswald;font-size:38px;text-transform:uppercase;letter-spacing:.02em}
-  .sub{color:var(--sub);margin-top:8px}
-  .servs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-  .serv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:6px;cursor:pointer;transition:border-color .2s}
-  .serv:hover,.serv.ativo{border-color:var(--ouro)}
-  .serv h3{font-family:Oswald;font-size:21px;font-weight:500}
-  .serv p{color:var(--sub);font-size:14px;flex:1}
-  .serv .rod{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:14px}
-  .serv .rod b{color:var(--ouro2)}
-  .nota{font-size:12px;color:#77736b;margin-top:14px}
-  .agenda{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:end}
-  .passo{font-size:12px;color:var(--ouro);font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 10px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{border:1.5px solid var(--line);background:transparent;color:var(--txt);border-radius:12px;padding:10px 14px;font:500 14px Inter;cursor:pointer}
-  .chip.ativo{border-color:var(--ouro);background:rgba(201,164,92,.14);color:var(--ouro2)}
-  .chip small{display:block;font-size:11px;color:var(--sub)}
-  .resumo{background:#0f0f12;border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:22px}
-  .resumo p{color:var(--sub);font-size:14px}
-  .resumo strong{color:var(--txt)}
-  .dep{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-  .dep div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
-  .estrelas{color:var(--ouro2);letter-spacing:3px}
-  .local{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}
-  .bloco{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
-  .bloco h3{font-family:Oswald;font-weight:500;font-size:20px;margin-bottom:12px}
-  .hor{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px}
-  .hor:last-child{border:0}
-  .hor.fecha span:last-child{color:#77736b}
-  .mapa{height:190px;border-radius:14px;margin-top:16px;background:linear-gradient(135deg,#1e1e24 25%,#19191e 25%,#19191e 50%,#1e1e24 50%,#1e1e24 75%,#19191e 75%);background-size:28px 28px;display:flex;align-items:center;justify-content:center;color:var(--ouro2);font-weight:600;border:1px solid var(--line)}
-  footer{border-top:1px solid var(--line);padding:30px 0;color:#77736b;font-size:13px;text-align:center}
-  .flutua{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--zap);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
-  @media (max-width:820px){
-    .hero{padding:40px 0 60px}.hero .wrap{grid-template-columns:1fr}.escudo{display:none}
-    .servs,.dep,.local{grid-template-columns:1fr}.agenda{grid-template-columns:1fr;padding:24px}
-    header .linha{display:none}.nums strong{font-size:26px}section{padding:60px 0}h2{font-size:30px}
-  }
+  html{scroll-behavior:smooth}
+  body{background:#0E0E10}
+  .js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+  .js .rv.in{opacity:1;transform:none}
+  .faq-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+  .faq-open .faq-body{grid-template-rows:1fr}
+  .faq-open .faq-icon{transform:rotate(45deg)}
+  .chip{border:1px solid #2A2A30;background:#17171B;border-radius:999px;padding:.6rem 1rem;font-size:.9rem;font-weight:600;color:#F2EFE9;transition:all .25s}
+  .chip:hover{border-color:#C9A45C;transform:translateY(-1px)}
+  .chip.on{background:#C9A45C;color:#0E0E10;border-color:#C9A45C}
+  .shine{background:linear-gradient(110deg,#C9A45C 30%,#F4DDA3 50%,#C9A45C 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+  @keyframes shine{to{background-position:-220% 0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
-<body>
-<div class="faixa">🔒 legendariosbarbershop.com.br · prévia feita por Juan Sued</div>
+<body class="font-sans text-bone antialiased">
 
-<div class="wrap">
-  <header>
-    <div class="marca"><img src="elmo.png" alt="" style="height:38px"><span>LEGENDÁRIOS<small>BARBEARIA</small></span></div>
-    <a class="btn ouro peq" href="#agendar">Agendar horário</a>
-  </header>
-</div>
+<div class="bg-gold px-4 py-2 text-center text-xs font-semibold text-ink sm:text-sm">Prévia feita por Juan Sued para a Legendários Barbearia · endereço sugerido: legendariosbarbershop.com.br</div>
 
-<div class="hero">
-  <div class="wrap">
-    <div>
-      <span class="selo">★ 5,0 no Google · 454 avaliações</span>
-      <h1>Corte de <span>lenda</span> no Centro de Nova Iguaçu</h1>
-      <p class="lead">Escolha o serviço, o dia e o horário em menos de 1 minuto. Sem esperar resposta no direct.</p>
-      <div class="ctas">
-        <a class="btn ouro" href="#agendar">Agendar agora</a>
-        <a class="btn linha" href="https://wa.me/5521988127523" target="_blank" rel="noopener">Falar no WhatsApp</a>
-      </div>
-    </div>
-    <div class="escudo" aria-hidden="true">
-      <img src="logo.png" alt="Legendários Barbearia" style="width:78%">
+<header class="sticky top-0 z-40 border-b border-line bg-ink/85 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+    <a href="#" class="flex items-center gap-3"><img src="logo.png" alt="Legendários Barbearia" class="h-10 w-10 rounded-full object-cover"><span class="font-display text-xl font-semibold uppercase tracking-wide">Legendários <span class="text-gold">Barbearia</span></span></a>
+    <nav class="hidden items-center gap-8 text-sm font-medium text-mute md:flex">
+      <a href="#servicos" class="transition-colors duration-300 hover:text-bone">Serviços</a>
+      <a href="#avaliacoes" class="transition-colors duration-300 hover:text-bone">Avaliações</a>
+      <a href="#duvidas" class="transition-colors duration-300 hover:text-bone">Dúvidas</a>
+      <a href="#mapa" class="transition-colors duration-300 hover:text-bone">Como chegar</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#" data-zap="Fala! Vim pelo site e quero agendar um horário." class="hidden rounded-full bg-gold px-5 py-2.5 text-sm font-bold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-light sm:inline-flex">Agendar horário</a>
+      <button id="menuBtn" aria-label="Abrir menu" class="grid h-10 w-10 place-items-center rounded-full border border-line md:hidden"><i data-lucide="menu" class="h-5 w-5"></i></button>
     </div>
   </div>
-</div>
-
-<div class="wrap">
-  <div class="nums">
-    <div><strong>5,0</strong><span>nota no Google</span></div>
-    <div><strong>454</strong><span>avaliações</span></div>
-    <div><strong>6 dias</strong><span>por semana</span></div>
+  <div id="menu" class="hidden border-t border-line bg-ink px-5 pb-5 md:hidden">
+    <a href="#servicos" class="block py-3 text-mute">Serviços</a>
+    <a href="#avaliacoes" class="block py-3 text-mute">Avaliações</a>
+    <a href="#duvidas" class="block py-3 text-mute">Dúvidas</a>
+    <a href="#mapa" class="block py-3 text-mute">Como chegar</a>
+    <a href="#" data-zap="Fala! Vim pelo site e quero agendar um horário." class="mt-2 flex justify-center rounded-full bg-gold px-5 py-3 text-sm font-bold text-ink">Agendar horário</a>
   </div>
-</div>
+</header>
 
-<section>
-  <div class="wrap">
-    <h2>Serviços</h2>
-    <p class="sub">Toque num serviço para já começar o agendamento.</p>
-    <div class="servs" id="servs"></div>
-    <p class="nota">Serviços e valores ilustrativos nesta prévia: no site final entram os de vocês.</p>
+<!-- HERO -->
+<section class="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-16 pt-12 md:grid-cols-12 md:pb-24 md:pt-20">
+  <div class="md:col-span-7">
+    <span class="rv inline-flex items-center gap-2 rounded-full border border-line bg-panel px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-gold"><i data-lucide="map-pin" class="h-3.5 w-3.5"></i> Centro de Nova Iguaçu</span>
+    <h1 class="rv mt-6 font-display text-5xl font-semibold uppercase leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">Achou a Legendários no Google? <span class="shine">Marque seu corte em 1 toque.</span></h1>
+    <p class="rv mt-6 max-w-xl text-lg leading-relaxed text-mute">Sem esperar resposta no direct. Você escolhe o serviço, o dia e o período, e a mensagem chega pronta no WhatsApp da barbearia.</p>
+    <div class="rv mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
+      <a href="#agendar" class="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-7 py-4 text-base font-bold text-ink transition-all duration-300 hover:-translate-y-1 hover:bg-gold-light">Montar meu horário <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+      <div class="flex items-center gap-3 text-sm text-mute">
+        <div class="flex text-gold"><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i></div>
+        <span><strong class="text-bone">Nota 5,0</strong> · 454 avaliações no Google</span>
+      </div>
+    </div>
   </div>
-</section>
-
-<section id="agendar" style="padding-top:0">
-  <div class="wrap">
-    <div class="agenda">
-      <div>
-        <h2 style="margin-bottom:6px">Agende em 3 toques</h2>
-        <div class="passo">1 · Serviço</div><div class="chips" id="cServ"></div>
-        <div class="passo">2 · Dia</div><div class="chips" id="cDia"></div>
-        <div class="passo">3 · Horário</div><div class="chips" id="cHora"></div>
-      </div>
-      <div>
-                <p class="sub">O cliente escolhe sozinho e a mensagem já chega pronta no WhatsApp da barbearia. No site final dá para ligar numa agenda online com confirmação automática.</p>
-        <div class="resumo" id="resumo"></div>
-        <button class="btn ouro" style="width:100%;margin-top:16px" id="confirmar">Confirmar pelo WhatsApp</button>
-      </div>
+  <div class="rv relative md:col-span-5">
+    <div class="aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-3xl border border-line">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=75" alt="Barbeiro fazendo corte de cabelo" class="h-full w-full object-cover transition-transform duration-[1200ms] hover:scale-105">
+    </div>
+    <div class="absolute -left-4 bottom-10 flex items-center gap-3 rounded-2xl border border-line bg-panel px-4 py-3 sm:-left-10">
+      <span class="grid h-10 w-10 place-items-center rounded-full bg-gold/15 text-gold"><i data-lucide="calendar-check" class="h-5 w-5"></i></span>
+      <div><p id="statusTxt" class="text-sm font-semibold leading-tight">Aberto hoje</p><p class="text-xs text-mute">Seg–sex 9h–19h · sáb 9h–17h</p></div>
+    </div>
+    <div class="absolute -right-2 top-8 rounded-2xl border border-line bg-panel px-4 py-3 sm:-right-6">
+      <p class="font-display text-3xl leading-none text-gold">5,0</p>
+      <p class="mt-1 text-xs text-mute">454 avaliações</p>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>Quem passou, aprovou</h2>
-    <p class="sub">454 avaliações, média 5,0 no Google.</p>
-    <div class="dep">
-      <div><div class="estrelas">★★★★★</div><p class="sub">Aqui entram avaliações reais do Google de vocês, puxadas da ficha da barbearia.</p></div>
-      <div><div class="estrelas">★★★★★</div><p class="sub">Cliente lê, confia e já agenda na mesma página, sem sair para outro app.</p></div>
-      <div><div class="estrelas">★★★★★</div><p class="sub">Atualiza sozinho conforme novas avaliações chegam.</p></div>
+<!-- NÚMEROS -->
+<section class="border-y border-line bg-panel">
+  <div class="mx-auto grid max-w-6xl grid-cols-2 gap-px bg-line md:grid-cols-4">
+    <div class="bg-panel px-5 py-8 text-center"><p class="font-display text-4xl text-gold">5,0</p><p class="mt-1 text-sm text-mute">nota no Google</p></div>
+    <div class="bg-panel px-5 py-8 text-center"><p class="font-display text-4xl text-gold" data-count="454">454</p><p class="mt-1 text-sm text-mute">avaliações de clientes</p></div>
+    <div class="bg-panel px-5 py-8 text-center"><p class="font-display text-4xl text-gold" data-count="6">6</p><p class="mt-1 text-sm text-mute">dias por semana</p></div>
+    <div class="bg-panel px-5 py-8 text-center"><p class="font-display text-4xl text-gold" data-count="1">1</p><p class="mt-1 text-sm text-mute">toque até chamar</p></div>
+  </div>
+</section>
+
+<!-- PROBLEMA x SOLUÇÃO -->
+<section class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="rv max-w-2xl">
+    <p class="text-xs font-semibold uppercase tracking-wider text-gold">O caminho até o horário</p>
+    <h2 class="mt-3 font-display text-4xl font-semibold uppercase leading-tight tracking-tight md:text-5xl">Cliente com pressa não espera <span class="text-gold">resposta no direct</span></h2>
+  </div>
+  <div class="mt-12 grid gap-5 md:grid-cols-2">
+    <div class="rv rounded-3xl border border-line bg-panel p-8">
+      <p class="text-xs font-semibold uppercase tracking-wider text-mute">Como costuma ser</p>
+      <ul class="mt-5 space-y-4">
+        <li class="flex gap-3 text-mute"><i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-gold"></i>Pesquisa “barbearia em Nova Iguaçu” e o link leva só para o Instagram</li>
+        <li class="flex gap-3 text-mute"><i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-gold"></i>Procura preço e horário no meio das postagens</li>
+        <li class="flex gap-3 text-mute"><i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-gold"></i>Manda mensagem e espera para saber se tem vaga</li>
+        <li class="flex gap-3 text-mute"><i data-lucide="x" class="mt-1 h-4 w-4 shrink-0 text-gold"></i>Quem tem pressa pode desistir no meio do caminho e chamar outra barbearia</li>
+      </ul>
+    </div>
+    <div class="rv rounded-3xl bg-gold p-8 text-ink">
+      <p class="text-xs font-bold uppercase tracking-wider text-ink/70">Com o site da Legendários</p>
+      <ul class="mt-5 space-y-4 font-medium">
+        <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0"></i>A nota 5,0 com 454 avaliações aparece logo na primeira tela</li>
+        <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0"></i>Serviços e horários à vista, sem sair da página</li>
+        <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0"></i>Um toque abre o WhatsApp com serviço, dia e período escolhidos</li>
+        <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0"></i>A barbearia recebe quem já sabe o que quer</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>Onde estamos</h2>
-    <div class="local">
-      <div class="bloco">
-        <h3>Endereço</h3>
-        <p class="sub">R. Antônio Teixeira, 132 · Centro<br>Nova Iguaçu · RJ · 26215-400</p>
-        <a class="mapa" href="https://maps.google.com/?cid=5526582784592281614" target="_blank" rel="noopener">📍 Abrir no Google Maps</a>
+<!-- BENTO: SERVIÇOS -->
+<section id="servicos" class="border-y border-line bg-panel py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="rv max-w-2xl">
+      <p class="text-xs font-semibold uppercase tracking-wider text-gold">Serviços</p>
+      <h2 class="mt-3 font-display text-4xl font-semibold uppercase leading-tight tracking-tight md:text-5xl">Corte de <span class="text-gold">lenda</span>, do começo ao acabamento</h2>
+      <p class="mt-4 text-mute">Lista e valores de exemplo: no site final entram os serviços e preços reais da Legendários.</p>
+    </div>
+    <div class="mt-12 grid auto-rows-[220px] gap-4 md:grid-cols-6">
+      <article class="rv group relative overflow-hidden rounded-3xl border border-line md:col-span-4 md:row-span-2">
+        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1100&q=75" alt="Corte na barbearia" class="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent"></div>
+        <div class="absolute bottom-0 p-7">
+          <span class="rounded-full bg-gold px-3 py-1 text-xs font-bold text-ink">Mais pedido</span>
+          <h3 class="mt-3 font-display text-3xl font-semibold uppercase">Corte + Barba</h3>
+          <p class="mt-2 max-w-md text-sm text-bone/85">O combo completo: corte com acabamento na navalha e barba com toalha quente.</p>
+        </div>
+      </article>
+      <article class="rv group rounded-3xl border border-line bg-ink p-6 transition-all duration-300 hover:-translate-y-1 md:col-span-2">
+        <span class="grid h-11 w-11 place-items-center rounded-full bg-gold/15 text-gold"><i data-lucide="scissors" class="h-5 w-5"></i></span>
+        <h3 class="mt-4 font-display text-2xl font-semibold uppercase">Corte</h3>
+        <p class="mt-2 text-sm text-mute">Tesoura ou máquina, com acabamento na navalha.</p>
+      </article>
+      <article class="rv group relative overflow-hidden rounded-3xl border border-line md:col-span-2">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=75" alt="Barba" class="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-ink/85 to-transparent"></div>
+        <div class="absolute bottom-0 p-6"><h3 class="font-display text-2xl font-semibold uppercase">Barba</h3><p class="text-sm text-bone/85">Toalha quente, navalha e hidratação.</p></div>
+      </article>
+      <article class="rv group rounded-3xl bg-gold p-6 text-ink transition-all duration-300 hover:-translate-y-1 md:col-span-2">
+        <span class="grid h-11 w-11 place-items-center rounded-full bg-ink/10"><i data-lucide="paintbrush" class="h-5 w-5"></i></span>
+        <h3 class="mt-4 font-display text-2xl font-semibold uppercase">Pigmentação</h3>
+        <p class="mt-2 text-sm font-medium text-ink/75">Disfarça falhas no cabelo ou na barba.</p>
+      </article>
+      <article class="rv group rounded-3xl border border-line bg-ink p-6 transition-all duration-300 hover:-translate-y-1 md:col-span-2">
+        <span class="grid h-11 w-11 place-items-center rounded-full bg-gold/15 text-gold"><i data-lucide="sparkles" class="h-5 w-5"></i></span>
+        <h3 class="mt-4 font-display text-2xl font-semibold uppercase">Sobrancelha</h3>
+        <p class="mt-2 text-sm text-mute">Alinhamento na navalha.</p>
+      </article>
+      <article class="rv group relative overflow-hidden rounded-3xl border border-line md:col-span-4">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1100&q=75" alt="Ambiente da barbearia" class="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/50 to-transparent"></div>
+        <div class="absolute inset-y-0 left-0 flex max-w-sm flex-col justify-center p-7"><h3 class="font-display text-3xl font-semibold uppercase">Platinado e luzes</h3><p class="mt-2 text-sm text-bone/85">Descoloração com tratamento, para quem quer mudar o visual.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MONTADOR -->
+<section id="agendar" class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="grid items-start gap-10 md:grid-cols-12">
+    <div class="rv md:col-span-6">
+      <p class="text-xs font-semibold uppercase tracking-wider text-gold">Experimente agora</p>
+      <h2 class="mt-3 font-display text-4xl font-semibold uppercase leading-tight tracking-tight md:text-5xl">Monte seu horário em <span class="text-gold">3 toques</span></h2>
+      <div class="mt-8 space-y-7">
+        <div><p class="mb-3 text-sm font-semibold">1. Serviço</p><div class="flex flex-wrap gap-2" data-k="servico"><button class="chip">Corte</button><button class="chip">Barba</button><button class="chip">Corte + Barba</button><button class="chip">Pigmentação</button><button class="chip">Sobrancelha</button><button class="chip">Platinado / Luzes</button></div></div>
+        <div><p class="mb-3 text-sm font-semibold">2. Melhor dia</p><div class="flex flex-wrap gap-2" data-k="dia"><button class="chip">Segunda a sexta</button><button class="chip">Sábado</button></div></div>
+        <div><p class="mb-3 text-sm font-semibold">3. Período</p><div class="flex flex-wrap gap-2" data-k="periodo"><button class="chip">Manhã</button><button class="chip">Tarde</button></div></div>
       </div>
-      <div class="bloco">
-        <h3>Horários</h3>
-        <div class="hor"><span>Segunda a sexta</span><span>9h às 19h</span></div>
-        <div class="hor"><span>Sábado</span><span>9h às 17h</span></div>
-        <div class="hor fecha"><span>Domingo</span><span>Fechado</span></div>
-        <a class="btn linha" style="width:100%;margin-top:20px" href="https://instagram.com/legendariosbarbearia" target="_blank" rel="noopener">@legendariosbarbearia</a>
+      <button id="enviar" class="mt-9 inline-flex items-center gap-2 rounded-full bg-gold px-7 py-4 font-bold text-ink transition-all duration-300 hover:-translate-y-1 hover:bg-gold-light"><i data-lucide="message-circle" class="h-5 w-5"></i> Enviar no WhatsApp</button>
+    </div>
+    <div class="rv md:col-span-6">
+      <div class="overflow-hidden rounded-3xl border border-line bg-panel">
+        <div class="flex items-center gap-3 border-b border-line px-5 py-4">
+          <img src="logo.png" alt="" class="h-10 w-10 rounded-full object-cover">
+          <div><p class="text-sm font-semibold leading-tight">Legendários Barbearia</p><p class="text-xs text-gold">responde pelo WhatsApp</p></div>
+        </div>
+        <div class="min-h-[230px] bg-ink/60 p-5">
+          <div id="bolha" class="ml-auto max-w-[88%] rounded-2xl rounded-br-sm bg-[#005C4B] px-4 py-3 text-[15px] leading-relaxed text-bone"></div>
+          <p class="mt-4 text-center text-xs text-mute">A mensagem vai pronta. É só tocar em enviar.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<footer>Legendários Barbearia · Nova Iguaçu · (21) 98812-7523<br>Prévia desenvolvida por Juan Sued · juansuedservicos.cobraploy.online</footer>
+<!-- AVALIAÇÕES -->
+<section id="avaliacoes" class="border-y border-line bg-panel py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="rv grid items-center gap-10 md:grid-cols-12">
+      <div class="md:col-span-7">
+        <p class="text-xs font-semibold uppercase tracking-wider text-gold">Avaliações</p>
+        <h2 class="mt-3 font-display text-4xl font-semibold uppercase leading-tight tracking-tight md:text-5xl">454 clientes, <span class="text-gold">5 estrelas</span></h2>
+        <p class="mt-4 max-w-xl text-mute">Nota máxima com esse volume de avaliações é raro. No site, essa prova aparece logo na primeira tela, quando o cliente decide se chama. No site final, avaliações reais do Google de vocês entram aqui, puxadas da ficha da barbearia.</p>
+        <a href="https://maps.google.com/?cid=5526582784592281614" target="_blank" rel="noopener" class="mt-7 inline-flex items-center gap-2 rounded-full border border-gold/50 px-6 py-3 text-sm font-semibold text-gold transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold hover:text-ink">Ver no Google <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+      </div>
+      <div class="md:col-span-5">
+        <div class="rounded-3xl border border-gold/40 bg-ink p-8 text-center">
+          <p class="font-display text-8xl leading-none text-gold">5,0</p>
+          <div class="mt-3 flex justify-center text-gold"><i data-lucide="star" class="h-6 w-6 fill-current"></i><i data-lucide="star" class="h-6 w-6 fill-current"></i><i data-lucide="star" class="h-6 w-6 fill-current"></i><i data-lucide="star" class="h-6 w-6 fill-current"></i><i data-lucide="star" class="h-6 w-6 fill-current"></i></div>
+          <p class="mt-3 text-sm text-mute">média em 454 avaliações no Google</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<a class="flutua" href="https://wa.me/5521988127523" target="_blank" rel="noopener" aria-label="WhatsApp">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .2-3.4-.7a12 12 0 0 1-4.6-4.1c-.4-.5-1.1-1.6-1.1-3s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6a8 8 0 0 0 1.5 1.9 7 7 0 0 0 2.2 1.3c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4s0 .8-.2 1.3Z"/></svg>
-</a>
+<!-- FAQ -->
+<section id="duvidas" class="mx-auto max-w-3xl px-5 py-20 md:py-28">
+  <div class="rv text-center">
+    <p class="text-xs font-semibold uppercase tracking-wider text-gold">Dúvidas</p>
+    <h2 class="mt-3 font-display text-4xl font-semibold uppercase leading-tight tracking-tight md:text-5xl">Antes de marcar</h2>
+  </div>
+  <div class="rv mt-10 divide-y divide-line border-y border-line">
+    <div class="faq-item py-5"><button class="flex w-full items-center justify-between gap-4 text-left font-display text-xl font-medium uppercase"><span>Como eu marco meu horário?</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-gold transition-transform duration-300"></i></button><div class="faq-body"><div class="overflow-hidden"><p class="pt-3 text-mute">Você escolhe o serviço, o dia e o período aqui no site e toca em enviar. O WhatsApp abre com a mensagem pronta e a barbearia confirma o horário com você.</p></div></div></div>
+    <div class="faq-item py-5"><button class="flex w-full items-center justify-between gap-4 text-left font-display text-xl font-medium uppercase"><span>Que horas vocês abrem?</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-gold transition-transform duration-300"></i></button><div class="faq-body"><div class="overflow-hidden"><p class="pt-3 text-mute">Segunda a sexta, das 9h às 19h. Sábado, das 9h às 17h. Domingo fechado. Confirme a vaga pelo WhatsApp para o dia que você quer.</p></div></div></div>
+    <div class="faq-item py-5"><button class="flex w-full items-center justify-between gap-4 text-left font-display text-xl font-medium uppercase"><span>Posso ver o preço antes de ir?</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-gold transition-transform duration-300"></i></button><div class="faq-body"><div class="overflow-hidden"><p class="pt-3 text-mute">Pode. No site final a lista de serviços mostra o valor de cada um, e você ainda confirma tudo pelo WhatsApp antes de ir.</p></div></div></div>
+    <div class="faq-item py-5"><button class="flex w-full items-center justify-between gap-4 text-left font-display text-xl font-medium uppercase"><span>Onde fica a barbearia?</span><i data-lucide="plus" class="faq-icon h-5 w-5 shrink-0 text-gold transition-transform duration-300"></i></button><div class="faq-body"><div class="overflow-hidden"><p class="pt-3 text-mute">Na R. Antônio Teixeira, 132, no Centro de Nova Iguaçu. Tem o mapa logo abaixo, e dá para traçar a rota com um toque.</p></div></div></div>
+  </div>
+</section>
 
+<!-- MAPA -->
+<section id="mapa" class="border-y border-line bg-panel py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="grid items-stretch gap-6 md:grid-cols-12">
+      <div class="rv flex flex-col justify-between rounded-3xl border border-line bg-ink p-8 md:col-span-4">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-gold">Como chegar</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold uppercase leading-tight tracking-tight md:text-4xl">No coração de <span class="text-gold">Nova Iguaçu</span></h2>
+          <ul class="mt-6 space-y-4 text-sm">
+            <li class="flex gap-3"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-gold"></i><span>R. Antônio Teixeira, 132 · Centro<br>Nova Iguaçu · RJ · 26215-400</span></li>
+            <li class="flex gap-3"><i data-lucide="clock" class="mt-0.5 h-4 w-4 shrink-0 text-gold"></i><span>Seg a sex, 9h às 19h<br>Sábado, 9h às 17h · Domingo fechado</span></li>
+            <li class="flex gap-3"><i data-lucide="phone" class="mt-0.5 h-4 w-4 shrink-0 text-gold"></i><span>(21) 98812-7523</span></li>
+          </ul>
+        </div>
+        <div class="mt-8 flex flex-col gap-3">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Legend%C3%A1rios+Barbearia%2C+R.+Ant%C3%B4nio+Teixeira%2C+132%2C+Nova+Igua%C3%A7u+-+RJ" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 text-sm font-bold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-light"><i data-lucide="navigation" class="h-4 w-4"></i> Traçar rota</a>
+          <a href="https://maps.google.com/?cid=5526582784592281614" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-full border border-line px-6 py-3.5 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:text-gold"><i data-lucide="external-link" class="h-4 w-4"></i> Abrir no Google Maps</a>
+        </div>
+      </div>
+      <div class="rv relative min-h-[380px] overflow-hidden rounded-3xl border border-line md:col-span-8">
+        <iframe title="Mapa: Legendários Barbearia" class="absolute inset-0 h-full w-full" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+          src="https://maps.google.com/maps?q=Legend%C3%A1rios%20Barbearia%2C%20R.%20Ant%C3%B4nio%20Teixeira%2C%20132%2C%20Nova%20Igua%C3%A7u&z=16&hl=pt-BR&output=embed"></iframe>
+      </div>
+    </div>
+    <p class="mt-3 text-xs text-mute">Arraste o mapa e use o zoom para ver os arredores.</p>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="px-5 py-20">
+  <div class="rv mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-gold px-7 py-16 text-center text-ink md:py-20">
+    <h2 class="mx-auto max-w-2xl font-display text-4xl font-semibold uppercase leading-tight tracking-tight md:text-5xl">Seu próximo corte já pode estar marcado</h2>
+    <p class="mx-auto mt-4 max-w-lg font-medium text-ink/75">Um toque e você já está falando com a barbearia.</p>
+    <a href="#" data-zap="Fala! Vim pelo site e quero agendar um horário." class="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-8 py-4 font-bold text-gold transition-all duration-300 hover:-translate-y-1"><i data-lucide="message-circle" class="h-5 w-5"></i> Agendar no WhatsApp</a>
+  </div>
+</section>
+
+<!-- PROPOSTA -->
+<section id="proposta" class="border-t-2 border-gold bg-panel py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-5">
+    <p class="text-xs font-semibold uppercase tracking-wider text-gold">Para a equipe da Legendários · não aparece no site final</p>
+    <h2 class="mt-3 font-display text-4xl font-semibold uppercase leading-tight tracking-tight md:text-5xl">A <span class="text-gold">proposta</span></h2>
+    <div class="mt-10 grid gap-5 md:grid-cols-12">
+      <div class="rounded-3xl border-2 border-gold bg-ink p-8 md:col-span-5">
+        <span class="rounded-full bg-gold px-3 py-1 text-xs font-bold text-ink">PACOTE LEGENDÁRIOS</span>
+        <ul class="mt-5 space-y-3 text-[15px]">
+          <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-gold"></i>Site como este, com agendamento no WhatsApp, em legendariosbarbershop.com.br</li>
+          <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-gold"></i>Google Meu Negócio ajustado para aparecer melhor no Maps</li>
+          <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-gold"></i>5 posts para o Instagram divulgando o agendamento</li>
+          <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-4 w-4 shrink-0 text-gold"></i>1º mês de manutenção grátis</li>
+        </ul>
+        <p class="mt-6 text-sm text-mute">Separado: <s>R$ 1.000</s></p>
+        <p class="font-display text-6xl leading-none text-gold">R$ 700</p>
+        <p class="mt-1 text-sm text-mute">preço de lançamento, até 31/12 (depois R$ 800)</p>
+        <p class="mt-5 text-sm text-mute"><strong class="text-bone">Só o site com agendamento:</strong> R$ 500 no lançamento (depois R$ 600), pagamento único.<br><strong class="text-bone">Depois do 1º mês:</strong> manutenção de R$ 50/mês, com domínio, hospedagem, segurança e atualizações.</p>
+        <button class="mt-6 rounded-full bg-gold px-6 py-3.5 text-sm font-bold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-light" onclick="abrir('5521984980723','Oi Juan, vi a prévia da Legendários Barbearia e quero fechar o Pacote Legendários.')">Quero esse pacote</button>
+      </div>
+      <div class="rounded-3xl border border-line bg-ink p-6 md:col-span-7 md:p-8">
+        <h3 class="font-display text-2xl font-semibold uppercase">Quanto fica em cada forma de pagar</h3>
+        <p class="mt-2 text-sm text-mute">No Pix, o valor é o do pacote. No cartão, parcelado pela InfinitePay, entram os juros da maquininha.</p>
+        <div class="mt-4 overflow-x-auto"><table class="w-full min-w-[480px] text-left text-sm">
+          <thead><tr class="border-b border-line text-xs uppercase tracking-wider text-mute"><th class="py-2.5">Forma</th><th class="py-2.5">Pacote R$ 700</th><th class="py-2.5">Só o site R$ 500</th></tr></thead>
+          <tbody class="divide-y divide-line"><tr class="bg-gold/10"><td class="py-2.5 font-semibold">Pix</td><td class="py-2.5">R$ 700,00</td><td class="py-2.5">R$ 500,00</td></tr><tr><td class="py-2.5 font-semibold">1x</td><td class="py-2.5">R$ 722,77<span class="block text-xs text-mute sm:inline"> · total R$ 722,77</span></td><td class="py-2.5">R$ 516,26<span class="block text-xs text-mute sm:inline"> · total R$ 516,26</span></td></tr><tr><td class="py-2.5 font-semibold">2x</td><td class="py-2.5">R$ 369,94<span class="block text-xs text-mute sm:inline"> · total R$ 739,88</span></td><td class="py-2.5">R$ 264,24<span class="block text-xs text-mute sm:inline"> · total R$ 528,49</span></td></tr><tr><td class="py-2.5 font-semibold">3x</td><td class="py-2.5">R$ 248,54<span class="block text-xs text-mute sm:inline"> · total R$ 745,63</span></td><td class="py-2.5">R$ 177,53<span class="block text-xs text-mute sm:inline"> · total R$ 532,59</span></td></tr><tr><td class="py-2.5 font-semibold">4x</td><td class="py-2.5">R$ 187,87<span class="block text-xs text-mute sm:inline"> · total R$ 751,48</span></td><td class="py-2.5">R$ 134,19<span class="block text-xs text-mute sm:inline"> · total R$ 536,77</span></td></tr><tr><td class="py-2.5 font-semibold">5x</td><td class="py-2.5">R$ 151,47<span class="block text-xs text-mute sm:inline"> · total R$ 757,33</span></td><td class="py-2.5">R$ 108,19<span class="block text-xs text-mute sm:inline"> · total R$ 540,95</span></td></tr><tr><td class="py-2.5 font-semibold">6x</td><td class="py-2.5">R$ 127,20<span class="block text-xs text-mute sm:inline"> · total R$ 763,19</span></td><td class="py-2.5">R$ 90,86<span class="block text-xs text-mute sm:inline"> · total R$ 545,14</span></td></tr><tr><td class="py-2.5 font-semibold">7x</td><td class="py-2.5">R$ 109,88<span class="block text-xs text-mute sm:inline"> · total R$ 769,15</span></td><td class="py-2.5">R$ 78,48<span class="block text-xs text-mute sm:inline"> · total R$ 549,39</span></td></tr><tr><td class="py-2.5 font-semibold">8x</td><td class="py-2.5">R$ 96,89<span class="block text-xs text-mute sm:inline"> · total R$ 775,11</span></td><td class="py-2.5">R$ 69,21<span class="block text-xs text-mute sm:inline"> · total R$ 553,65</span></td></tr><tr><td class="py-2.5 font-semibold">9x</td><td class="py-2.5">R$ 86,79<span class="block text-xs text-mute sm:inline"> · total R$ 781,08</span></td><td class="py-2.5">R$ 61,99<span class="block text-xs text-mute sm:inline"> · total R$ 557,91</span></td></tr><tr><td class="py-2.5 font-semibold">10x</td><td class="py-2.5">R$ 78,70<span class="block text-xs text-mute sm:inline"> · total R$ 787,05</span></td><td class="py-2.5">R$ 56,22<span class="block text-xs text-mute sm:inline"> · total R$ 562,18</span></td></tr><tr><td class="py-2.5 font-semibold">11x</td><td class="py-2.5">R$ 72,10<span class="block text-xs text-mute sm:inline"> · total R$ 793,11</span></td><td class="py-2.5">R$ 51,50<span class="block text-xs text-mute sm:inline"> · total R$ 566,51</span></td></tr><tr><td class="py-2.5 font-semibold">12x</td><td class="py-2.5">R$ 66,59<span class="block text-xs text-mute sm:inline"> · total R$ 799,09</span></td><td class="py-2.5">R$ 47,56<span class="block text-xs text-mute sm:inline"> · total R$ 570,78</span></td></tr></tbody>
+        </table></div>
+        <p class="mt-4 text-xs text-mute">Pix: metade no início e metade na entrega. Valores do cartão calculados com as taxas da InfinitePay para Visa e Mastercard; o valor exato aparece na hora de pagar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-line bg-ink">
+  <div class="mx-auto grid max-w-6xl gap-8 px-5 py-12 md:grid-cols-3">
+    <div><p class="font-display text-2xl font-semibold uppercase">Legendários <span class="text-gold">Barbearia</span></p><p class="mt-2 text-sm text-mute">Barbearia no Centro de Nova Iguaçu.</p><a class="mt-3 inline-block text-sm text-gold underline" target="_blank" rel="noopener" href="https://www.instagram.com/legendariosbarbearia/">@legendariosbarbearia</a></div>
+    <div class="text-sm text-mute"><p class="font-semibold text-bone">Onde estamos</p><p class="mt-2">R. Antônio Teixeira, 132 · Centro<br>Nova Iguaçu · RJ · 26215-400</p><a class="mt-2 inline-block underline" target="_blank" rel="noopener" href="https://maps.google.com/?cid=5526582784592281614">Abrir no Maps</a></div>
+    <div class="text-sm text-mute"><p class="font-semibold text-bone">Horário</p><p class="mt-2">Seg a sex, 9h às 19h<br>Sábado, 9h às 17h<br>Domingo fechado</p><p class="mt-3 font-semibold text-bone">WhatsApp</p><p class="mt-1">(21) 98812-7523</p></div>
+  </div>
+  <p class="border-t border-line px-5 py-5 text-center text-xs text-mute">Prévia de demonstração por Juan Sued. Nota, avaliações, endereço e horários vêm do perfil público do Google e precisam ser confirmados. Serviços e valores dos serviços são exemplos. Fotos ilustrativas do Unsplash.</p>
+</footer>
+
+<a href="#" data-zap="Fala! Vim pelo site e quero agendar um horário." aria-label="WhatsApp" class="fixed bottom-4 right-4 z-50 grid h-14 w-14 place-items-center rounded-full bg-[#128c4a] text-white transition-all duration-300 hover:-translate-y-1"><i data-lucide="message-circle" class="h-6 w-6"></i></a>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
 <script>
-const servicos=[
-  {n:"Corte",d:"Na tesoura ou máquina, com acabamento na navalha.",p:"R$ 40",t:"40 min"},
-  {n:"Barba",d:"Toalha quente, navalha e hidratação.",p:"R$ 35",t:"30 min"},
-  {n:"Corte + Barba",d:"O combo completo de quem é lenda.",p:"R$ 70",t:"1h10"},
-  {n:"Pigmentação",d:"Disfarça falhas no cabelo ou na barba.",p:"R$ 30",t:"20 min"},
-  {n:"Sobrancelha",d:"Alinhamento na navalha.",p:"R$ 15",t:"10 min"},
-  {n:"Platinado / Luzes",d:"Descoloração com tratamento.",p:"R$ 120",t:"2h"}
-];
-const sel={s:2,d:0,h:null};
-const dias=[];const hoje=new Date();
-for(let i=0;dias.length<6;i++){const x=new Date(hoje);x.setDate(hoje.getDate()+i);if(x.getDay()!==0)dias.push(x)}
-const nomeDia=x=>x.toLocaleDateString("pt-BR",{weekday:"short"}).replace(".","");
-const horas=x=>{const fim=x.getDay()===6?17:19,a=[];for(let h=9;h<fim;h++)a.push(h+":00");return a};
-const ocupado=(d,h)=>((d*7+parseInt(h))%4)===0;
-function render(){
-  document.getElementById("servs").innerHTML=servicos.map((s,i)=>`<div class="serv ${i===sel.s?"ativo":""}" onclick="sel.s=${i};render();document.getElementById('agendar').scrollIntoView({behavior:'smooth'})"><h3>${s.n}</h3><p>${s.d}</p><div class="rod"><span class="sub">${s.t}</span><b>${s.p}</b></div></div>`).join("");
-  document.getElementById("cServ").innerHTML=servicos.map((s,i)=>`<button class="chip ${i===sel.s?"ativo":""}" onclick="sel.s=${i};render()">${s.n}<small>${s.p}</small></button>`).join("");
-  document.getElementById("cDia").innerHTML=dias.map((x,i)=>`<button class="chip ${i===sel.d?"ativo":""}" onclick="sel.d=${i};sel.h=null;render()">${nomeDia(x)}<small>${x.getDate()}/${x.getMonth()+1}</small></button>`).join("");
-  document.getElementById("cHora").innerHTML=horas(dias[sel.d]).map(h=>ocupado(sel.d,h)?`<button class="chip" disabled style="opacity:.3;text-decoration:line-through">${h}</button>`:`<button class="chip ${h===sel.h?"ativo":""}" onclick="sel.h='${h}';render()">${h}</button>`).join("");
-  const s=servicos[sel.s],x=dias[sel.d];
-  document.getElementById("resumo").innerHTML=`<p>Serviço: <strong>${s.n}</strong> · ${s.p}</p><p>Dia: <strong>${nomeDia(x)}, ${x.getDate()}/${x.getMonth()+1}</strong></p><p>Horário: <strong>${sel.h||"escolha um horário"}</strong></p>`;
-}
-document.getElementById("confirmar").onclick=()=>{
-  const s=servicos[sel.s],x=dias[sel.d];
-  if(!sel.h){document.getElementById("cHora").scrollIntoView({behavior:"smooth",block:"center"});return}
-  const msg=`Olá! Quero agendar ${s.n} na ${nomeDia(x)}, ${x.getDate()}/${x.getMonth()+1}, às ${sel.h}.`;
-  window.open("https://wa.me/5521988127523?text="+encodeURIComponent(msg),"_blank");
-};
-render();
+document.documentElement.classList.add('js');
+const NUM='5521988127523';
+const abrir=(n,t)=>window.open('https://wa.me/'+n+'?text='+encodeURIComponent(t),'_blank');
+const zap=t=>abrir(NUM,t);
+document.querySelectorAll('[data-zap]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();zap(a.dataset.zap)}));
+if(window.lucide) lucide.createIcons();
+
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('menu');
+mb.addEventListener('click',()=>mn.classList.toggle('hidden'));
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mn.classList.add('hidden')));
+
+document.querySelectorAll('.faq-item button').forEach(b=>b.addEventListener('click',()=>{
+  const it=b.closest('.faq-item'),abre=!it.classList.contains('faq-open');
+  document.querySelectorAll('.faq-item').forEach(x=>x.classList.remove('faq-open'));
+  if(abre) it.classList.add('faq-open');
+}));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const esc={};
+const msg=()=>{const s=esc.servico,d=esc.dia,t=esc.periodo;
+  return 'Fala! Vim pelo site e quero agendar '+(s?s.toLowerCase():'um horário')+(d?'. Melhor dia: '+d.toLowerCase():'')+(t?', pela '+t.toLowerCase():'')+'. Tem vaga?'};
+const bolha=document.getElementById('bolha');
+const pinta=()=>{bolha.textContent=msg()};pinta();
+document.querySelectorAll('[data-k]').forEach(g=>g.addEventListener('click',e=>{
+  if(e.target.tagName!=='BUTTON')return;
+  [...g.children].forEach(b=>b.classList.toggle('on',b===e.target));
+  esc[g.dataset.k]=e.target.textContent;pinta();
+}));
+document.getElementById('enviar').addEventListener('click',()=>zap(msg()));
+
+// status (Google: seg-sex 9-19, sáb 9-17, dom fechado)
+const ag=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const hh=ag.getHours()+ag.getMinutes()/60,dw=ag.getDay();
+const fecha=dw===0?null:(dw===6?17:19);
+document.getElementById('statusTxt').textContent=(fecha&&hh>=9&&hh<fecha)?'Aberto agora · até '+fecha+'h':'Fechado agora · abre às 9h';
 </script>
 </body>
 </html>
