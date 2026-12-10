@@ -50,6 +50,9 @@ SERVICOS_PADRAO = {
     "barbearia": [("Corte", 40, 40, "Na tesoura ou na máquina, com acabamento."), ("Barba", 30, 30, "Toalha quente e navalha."),
                   ("Corte e barba", 65, 70, "O combo completo."), ("Pigmentação", 30, 20, "Disfarça falhas no cabelo ou na barba."),
                   ("Sobrancelha", 15, 10, "Alinhamento na navalha."), ("Platinado", 120, 90, "Descoloração com tratamento.")],
+    "estetica": [("Limpeza de pele", 120, 60, "Limpeza profunda com hidratação."), ("Design de sobrancelha", 40, 30, "Desenho que valoriza o seu rosto."),
+                 ("Massagem relaxante", 110, 60, "Alivia a tensão e relaxa."), ("Depilação", 60, 45, "Com cuidado e acabamento."),
+                 ("Drenagem linfática", 130, 60, "Ajuda a reduzir o inchaço."), ("Peeling", 150, 45, "Renova a pele, com avaliação antes.")],
     "salao": [("Escova", 50, 45, "Escova modelada."), ("Corte feminino", 60, 45, "Corte com finalização."),
               ("Hidratação", 70, 60, "Tratamento para os fios."), ("Coloração", 120, 90, "Cor e retoque."),
               ("Progressiva", 180, 150, "Alisamento com tratamento."), ("Manicure e pedicure", 45, 60, "Mãos e pés.")],
@@ -170,7 +173,7 @@ def montar(lead: dict, g: dict, extra: dict, tem_logo: bool) -> tuple[dict, str]
     hs = horarios(g) or {d: [9, 19] for d in range(1, 7)}
     servs_extra = extra.get("servicos")
     servicos = [{"id": f"s{i}", "nome": s["nome"], "preco": s["preco"], "min": s.get("min", 30), "desc": s.get("desc", "")} for i, s in enumerate(servs_extra)] if servs_extra else \
-        [{"id": f"s{i}", "nome": n, "preco": p, "min": m, "desc": d} for i, (n, p, m, d) in enumerate(SERVICOS_PADRAO[tema])]
+        [{"id": f"s{i}", "nome": n, "preco": p, "min": m, "desc": d} for i, (n, p, m, d) in enumerate(SERVICOS_PADRAO[extra.get("padrao") or tema])]
     destaque = extra.get("destaque")
     agenda = extra.get("agendaExterna")
     nota, n_av = g.get("rating") or lead.get("nota"), g.get("userRatingCount") or lead.get("avaliacoes") or 0
@@ -219,7 +222,7 @@ def montar(lead: dict, g: dict, extra: dict, tem_logo: bool) -> tuple[dict, str]
         "bairroCidade": ", ".join(dict.fromkeys(x for x in [bairro, lead.get("cidade")] if x)),
         "situacao": situacao, "ganhos": ganhos,
         "simulador": {"ticket": ticket, "assinatura": destaque.get("valor") if destaque and destaque.get("tipo") == "assinatura" else None},
-        "oferta": {"preco": extra.get("preco", 500), "de": extra.get("de", 600), "manutencao": 80,
+        "oferta": {"preco": extra.get("preco", 500), "de": extra.get("de", 600), "manutencao": 50,
                    "promo": "Preço de lançamento · 5 primeiros clientes de dezembro", "inclui": inclui},
         "faq": faq,
     }
