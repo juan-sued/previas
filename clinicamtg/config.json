@@ -1,0 +1,55 @@
+{
+  "texto": {
+    "NOME": "Clínica Médica MTG",
+    "LEMA": "Saúde com preço popular, perto de você.",
+    "DOMINIO": "clinicamtg.com.br",
+    "AZUL": "#1d3f8f",
+    "VERMELHO": "#d6202e",
+    "VERMELHO2": "#ef4452",
+    "NOTA": "4,9",
+    "AVALIACOES": "286",
+    "H1A": "Cuidar da saúde",
+    "H1B": "com preço popular",
+    "H1C": "em Nova Iguaçu.",
+    "SUB": "Consultas, exames e acompanhamento médico na Cerâmica. Chame pelo WhatsApp e agende sem complicação.",
+    "FLOAT2A": "Preços populares",
+    "FLOAT2B": "Consultas e exames",
+    "MANI_ROTULO": "A clínica",
+    "MANIFESTO": "Saúde de qualidade não deveria pesar no bolso. Na Clínica Médica MTG você encontra consultas, exames e acompanhamento médico com preço popular, para cuidar de quem importa.",
+    "SERV_TITULO": "Tudo para cuidar de você <em>em um só lugar</em>.",
+    "SERV_SUB": "Role para ver o que a clínica oferece. Toque no que você precisa e já peça o horário.",
+    "NOTA_SERV": "<b>Exemplo:</b> estes atendimentos seguem o que a clínica divulga no Instagram. No site final entram as especialidades e os exames completos, com a lista real da clínica.",
+    "INSTA": "clinicamtg",
+    "LOCAL_TITULO": "Cerâmica, <em>Nova Iguaçu</em>.",
+    "END1": "R. Carolina Dias, 143",
+    "END2": "Cerâmica, Nova Iguaçu · RJ · CEP 26030-780",
+    "MAPS": "https://maps.google.com/?cid=11749989107521838519",
+    "TELEFONE": "(21) 96424-5755",
+    "PAGAMENTO": "PIX, dinheiro e cartões",
+    "SITUACAO": "Hoje o único endereço de vocês na internet é o Instagram. A ficha do Google tem nota 4,9 com 286 avaliações, mas não leva a um site próprio.",
+    "FIM_A": "Cuide da sua saúde",
+    "FIM_B": "hoje mesmo."
+  },
+  "dados": {
+    "nome": "Clínica Médica MTG",
+    "zap": "5521964245755",
+    "juan": "5521984980723",
+    "insta": "clinicamtg",
+    "faixa": ["Consultas", "Exames especializados", "Exames laboratoriais", "Diversas especialidades", "Acompanhamento médico", "Preços populares"],
+    "opcoes": ["Consulta", "Exame especializado", "Exame laboratorial", "Acompanhamento médico", "Outra dúvida"],
+    "cards": [
+      {"n": "Consultas", "ico": "cons", "d": "Atendimento médico com preço popular, sem complicação para marcar."},
+      {"n": "Exames especializados", "ico": "exame", "d": "Os exames que o seu médico pediu, no mesmo lugar da consulta."},
+      {"n": "Exames laboratoriais", "ico": "lab", "d": "Glicemia, rotina e acompanhamento, com orientação para cuidar melhor de você."},
+      {"n": "Diversas especialidades", "ico": "espec", "d": "Pergunte pelo WhatsApp qual especialista atende o que você precisa."},
+      {"n": "Acompanhamento médico", "ico": "acomp", "d": "Cuidado contínuo e lembretes para você não perder o seu retorno."}
+    ],
+    "numeros": [
+      {"v": 4.9, "d": 1, "t": "nota no Google"},
+      {"v": 286, "t": "avaliações no Google"},
+      {"v": 2.9, "d": 1, "s": " mil", "t": "seguidores no Instagram"},
+      {"v": 744, "t": "publicações no Instagram"}
+    ],
+    "fotos": ["img/p1.jpg", "img/p2.jpg", "img/p3.jpg", "img/p4.jpg"]
+  }
+}
