@@ -42,7 +42,7 @@ em{font-style:italic;color:var(--rose2)}
 .cursor.big{width:76px;height:76px;margin:-38px 0 0 -38px;background:rgba(243,196,186,.18)}
 @media (hover:none){.cursor{display:none}}
 
-.faixa{background:linear-gradient(90deg,var(--champ),var(--rose));color:#1a0b0e;text-align:center;font-size:13px;font-weight:700;padding:9px 14px;position:relative;z-index:80}
+.faixa{background:linear-gradient(90deg,var(--champ),var(--rose));color:#1a0b0e;text-align:center;font-size:13px;font-weight:700;padding:0 14px;height:34px;line-height:34px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:fixed;top:0;left:0;right:0;z-index:80}
 
 #pre{position:fixed;inset:0;z-index:100;background:var(--wine);display:grid;place-items:center;color:var(--ink)}
 #pre .box{text-align:center}
@@ -53,7 +53,7 @@ em{font-style:italic;color:var(--rose2)}
 #pre .nm span{display:inline-block;overflow:hidden}
 #pre .nm i{display:inline-block;font-style:normal}
 
-nav.top{position:fixed;left:0;right:0;top:0;z-index:70;transition:background .4s,backdrop-filter .4s}
+nav.top{position:fixed;left:0;right:0;top:34px;z-index:70;transition:background .4s,backdrop-filter .4s}
 nav.top.sc{background:rgba(15,8,9,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav.top .in{display:flex;align-items:center;justify-content:space-between;height:76px}
 .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:19px;letter-spacing:.02em}
@@ -72,7 +72,7 @@ nav.top .in{display:flex;align-items:center;justify-content:space-between;height
 .zap-i{width:18px;height:18px;fill:currentColor}
 @media(max-width:860px){.links{display:none}}
 
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 90px;overflow:hidden;isolation:isolate}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden;isolation:isolate}
 .hero .glow{position:absolute;width:680px;height:680px;border-radius:50%;background:radial-gradient(circle,rgba(224,160,149,.30),transparent 62%);left:0;top:0;z-index:-2;pointer-events:none;filter:blur(10px)}
 .hero .glow.b{background:radial-gradient(circle,rgba(90,23,38,.9),transparent 65%);right:-200px;left:auto;top:-160px;width:900px;height:900px}
 .strands{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
@@ -151,7 +151,7 @@ nav.top .in{display:flex;align-items:center;justify-content:space-between;height
 .chip.on{background:linear-gradient(120deg,var(--rose2),var(--rose));color:#1d0d10;border-color:transparent;font-weight:700}
 .chip[disabled]{opacity:.32;cursor:not-allowed;text-decoration:line-through}
 .chip small{display:block;font-size:11px;opacity:.75;letter-spacing:.04em}
-.resumo{position:sticky;top:104px;border-radius:30px;padding:34px;background:linear-gradient(160deg,rgba(32,18,21,.95),rgba(20,11,13,.95));border:1px solid var(--line);overflow:hidden}
+.resumo{position:sticky;top:130px;border-radius:30px;padding:34px;background:linear-gradient(160deg,rgba(32,18,21,.95),rgba(20,11,13,.95));border:1px solid var(--line);overflow:hidden}
 .resumo::before{content:"";position:absolute;inset:-1px;border-radius:30px;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 0 70%,var(--rose) 85%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:borda 6s linear infinite;pointer-events:none}
 @property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
 @keyframes borda{to{--a:360deg}}
@@ -560,7 +560,7 @@ function iniciar(){
     const px = gsap.quickTo("#strandsG","x",{duration:1.4,ease:"power3"}), py = gsap.quickTo("#strandsG","y",{duration:1.4,ease:"power3"});
     addEventListener("pointermove", e => {
       cur.classList.add("on"); cx(e.clientX); cy(e.clientY);
-      gx(e.clientX - 340); gy(e.clientY - 340 + scrollY - $(".faixa").offsetHeight);
+      gx(e.clientX - 340); gy(e.clientY - 340 + scrollY);
       px((e.clientX/innerWidth - .5) * -40); py((e.clientY/innerHeight - .5) * -26);
     });
     $$("a,button,.chip,summary").forEach(el => { el.addEventListener("pointerenter", () => cur.classList.add("big")); el.addEventListener("pointerleave", () => cur.classList.remove("big")); });
