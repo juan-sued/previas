@@ -1,0 +1,59 @@
+{
+  "texto": {
+    "NOME": "Fisiomed Caxias",
+    "LEMA": "Fisioterapia que devolve movimento, confiança e autonomia.",
+    "DOMINIO": "fisiomedcaxias.com.br",
+    "AZUL": "#0d3b2c",
+    "VERMELHO": "#b8790f",
+    "VERMELHO2": "#d99a1f",
+    "NAVY": "#0d3b2c", "NAVY2": "#145a43", "NAVYRGB": "13,59,44", "ICE": "#f3f8f5", "ICE2": "#e1eee7",
+    "SUBCOR": "#4d675c", "REDRGB": "184,121,15", "LIGHT": "#f0c36a", "LIGHT2": "#e8c77a", "LIGHT3": "#f6e3b0",
+    "MUTED": "#b5cfc3", "MUTED2": "#9bb8aa",
+    "HERO1": "img/p3.jpg", "HERO2": "img/p6.jpg", "HERO3": "img/p5.jpg",
+    "NOTA": "4,0",
+    "AVALIACOES": "464",
+    "H1A": "Fisioterapia que",
+    "H1B": "devolve movimento",
+    "H1C": "e autonomia.",
+    "SUB": "Fisioterapia, reabilitação e especialidades médicas em Duque de Caxias. Chame pelo WhatsApp e agende a sua avaliação.",
+    "FLOAT2A": "Aceitamos Unimed Seguros",
+    "FLOAT2B": "Especialidades médicas",
+    "MANI_ROTULO": "O centro",
+    "MANIFESTO": "Recuperar o movimento é recuperar a vida. Na Fisiomed, cada atendimento é pensado para escutar, avaliar e cuidar de você com atenção e acompanhamento.",
+    "SERV_TITULO": "Reabilitação e saúde <em>no mesmo lugar</em>.",
+    "SERV_SUB": "Role para ver o que o centro oferece. Toque no que você precisa e já peça a sua avaliação.",
+    "NOTA_SERV": "<b>Exemplo:</b> os atendimentos seguem o que a Fisiomed divulga no Instagram. No site final entram todas as especialidades e exames, com a lista real do centro.",
+    "INSTA": "redefisiomed",
+    "LOCAL_TITULO": "Parque Duque, <em>Duque de Caxias</em>.",
+    "END1": "R. Silva Fernandes, 71",
+    "END2": "Parque Duque, Duque de Caxias · RJ · CEP 25085-015",
+    "MAPS": "https://maps.google.com/?cid=8895218735784068921",
+    "TELEFONE": "(21) 98333-1504",
+    "PAGAMENTO": "Particular e Unimed Seguros",
+    "SITUACAO": "Hoje a ficha da Fisiomed no Google tem nota 4,0 com 464 avaliações, mas não leva a um site próprio. Quem pesquisa depende só do Maps e do Instagram.",
+    "FIM_A": "Volte a se mover",
+    "FIM_B": "com cuidado."
+  },
+  "dados": {
+    "nome": "Fisiomed Caxias",
+    "zap": "5521983331504",
+    "juan": "5521984980723",
+    "insta": "redefisiomed",
+    "faixa": ["Fisioterapia", "Reabilitação", "Doppler vascular", "Avaliação médica", "Especialidades médicas", "Unimed Seguros"],
+    "opcoes": ["Fisioterapia", "Avaliação médica", "Exame (Doppler vascular)", "Especialidade médica", "Outra dúvida"],
+    "cards": [
+      {"n": "Fisioterapia", "ico": "acomp", "d": "Atendimento para recuperar movimento, confiança e autonomia, com agilidade e atenção exclusiva."},
+      {"n": "Reabilitação", "ico": "geral", "d": "Acompanhamento para você voltar às atividades que ama com mais qualidade de vida."},
+      {"n": "Doppler vascular", "ico": "exame", "d": "Exame que ajuda a avaliar a circulação sanguínea e identificar alterações nas veias e artérias."},
+      {"n": "Avaliação médica", "ico": "cons", "d": "Nem todo sintoma precisa ser grave para merecer atenção. Uma avaliação clínica ajuda a entender."},
+      {"n": "Especialidades médicas", "ico": "espec", "d": "Aceitamos Unimed Seguros nas especialidades médicas. Pergunte pelo WhatsApp a sua."}
+    ],
+    "numeros": [
+      {"v": 4.0, "d": 1, "t": "nota no Google"},
+      {"v": 464, "t": "avaliações no Google"},
+      {"v": 14, "s": " mil", "t": "seguidores no Instagram"},
+      {"v": 1.5, "d": 1, "s": " mil", "t": "publicações no Instagram"}
+    ],
+    "fotos": ["img/p3.jpg", "img/p2.jpg", "img/p4.jpg", "img/p5.jpg"]
+  }
+}

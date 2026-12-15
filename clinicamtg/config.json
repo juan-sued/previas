@@ -28,28 +28,96 @@
     "PAGAMENTO": "PIX, dinheiro e cartões",
     "SITUACAO": "Hoje o único endereço de vocês na internet é o Instagram. A ficha do Google tem nota 4,9 com 286 avaliações, mas não leva a um site próprio.",
     "FIM_A": "Cuide da sua saúde",
-    "FIM_B": "hoje mesmo."
+    "FIM_B": "hoje mesmo.",
+    "NAVY": "#0c1f4a",
+    "NAVY2": "#13306e",
+    "NAVYRGB": "12,31,74",
+    "ICE": "#f2f6fc",
+    "ICE2": "#e4ecf8",
+    "SUBCOR": "#53648a",
+    "REDRGB": "217,45,58",
+    "LIGHT": "#ff7b86",
+    "LIGHT2": "#ff9aa2",
+    "LIGHT3": "#ffd9dc",
+    "MUTED": "#b9c6e6",
+    "MUTED2": "#9fb0d6",
+    "HERO1": "img/p1.jpg",
+    "HERO2": "img/p3.jpg",
+    "HERO3": "img/p4.jpg"
   },
   "dados": {
     "nome": "Clínica Médica MTG",
     "zap": "5521964245755",
     "juan": "5521984980723",
     "insta": "clinicamtg",
-    "faixa": ["Consultas", "Exames especializados", "Exames laboratoriais", "Diversas especialidades", "Acompanhamento médico", "Preços populares"],
-    "opcoes": ["Consulta", "Exame especializado", "Exame laboratorial", "Acompanhamento médico", "Outra dúvida"],
+    "faixa": [
+      "Consultas",
+      "Exames especializados",
+      "Exames laboratoriais",
+      "Diversas especialidades",
+      "Acompanhamento médico",
+      "Preços populares"
+    ],
+    "opcoes": [
+      "Consulta",
+      "Exame especializado",
+      "Exame laboratorial",
+      "Acompanhamento médico",
+      "Outra dúvida"
+    ],
     "cards": [
-      {"n": "Consultas", "ico": "cons", "d": "Atendimento médico com preço popular, sem complicação para marcar."},
-      {"n": "Exames especializados", "ico": "exame", "d": "Os exames que o seu médico pediu, no mesmo lugar da consulta."},
-      {"n": "Exames laboratoriais", "ico": "lab", "d": "Glicemia, rotina e acompanhamento, com orientação para cuidar melhor de você."},
-      {"n": "Diversas especialidades", "ico": "espec", "d": "Pergunte pelo WhatsApp qual especialista atende o que você precisa."},
-      {"n": "Acompanhamento médico", "ico": "acomp", "d": "Cuidado contínuo e lembretes para você não perder o seu retorno."}
+      {
+        "n": "Consultas",
+        "ico": "cons",
+        "d": "Atendimento médico com preço popular, sem complicação para marcar."
+      },
+      {
+        "n": "Exames especializados",
+        "ico": "exame",
+        "d": "Os exames que o seu médico pediu, no mesmo lugar da consulta."
+      },
+      {
+        "n": "Exames laboratoriais",
+        "ico": "lab",
+        "d": "Glicemia, rotina e acompanhamento, com orientação para cuidar melhor de você."
+      },
+      {
+        "n": "Diversas especialidades",
+        "ico": "espec",
+        "d": "Pergunte pelo WhatsApp qual especialista atende o que você precisa."
+      },
+      {
+        "n": "Acompanhamento médico",
+        "ico": "acomp",
+        "d": "Cuidado contínuo e lembretes para você não perder o seu retorno."
+      }
     ],
     "numeros": [
-      {"v": 4.9, "d": 1, "t": "nota no Google"},
-      {"v": 286, "t": "avaliações no Google"},
-      {"v": 2.9, "d": 1, "s": " mil", "t": "seguidores no Instagram"},
-      {"v": 744, "t": "publicações no Instagram"}
+      {
+        "v": 4.9,
+        "d": 1,
+        "t": "nota no Google"
+      },
+      {
+        "v": 286,
+        "t": "avaliações no Google"
+      },
+      {
+        "v": 2.9,
+        "d": 1,
+        "s": " mil",
+        "t": "seguidores no Instagram"
+      },
+      {
+        "v": 744,
+        "t": "publicações no Instagram"
+      }
     ],
-    "fotos": ["img/p1.jpg", "img/p2.jpg", "img/p3.jpg", "img/p4.jpg"]
+    "fotos": [
+      "img/p1.jpg",
+      "img/p2.jpg",
+      "img/p3.jpg",
+      "img/p4.jpg"
+    ]
   }
 }
