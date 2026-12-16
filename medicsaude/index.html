@@ -98,12 +98,29 @@ details{border-top:1px solid #dcebec;padding:14px 0}
 summary{font-weight:800;cursor:pointer}
 footer{padding:30px 0 110px;font-size:13px;color:var(--mut);text-align:center}
 .fab{position:fixed;right:16px;bottom:16px;z-index:55;background:#1fbf6b;box-shadow:0 12px 26px -10px rgba(0,0,0,.45)}
+.barra{position:fixed;left:0;top:32px;height:4px;width:100%;background:linear-gradient(90deg,var(--teal),var(--or));transform:scaleX(0);transform-origin:left;z-index:65}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}.hero h1 .w i{display:inline-block;font-style:normal}
+.manifesto p{font:800 clamp(30px,5vw,64px)/1.12 'Bricolage Grotesque';color:var(--deep);letter-spacing:-.02em}
+.manifesto span{display:inline-block}
+.hz{background:var(--deep);color:#fff;min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:32px;overflow:hidden;padding:110px 0 60px}
+.hz h2{color:#fff}
+.trilho{display:flex;gap:18px;width:max-content;padding-inline:max(16px,calc((100% - 1180px)/2))}
+.hzc{width:min(380px,78vw);min-height:360px;border-radius:32px;padding:30px;background:#fff;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.hzc:nth-child(2){background:var(--teal);color:#fff}.hzc:nth-child(4){background:var(--or);color:#fff}
+.hzc b{font:800 76px 'Bricolage Grotesque';opacity:.28}.hzc h3{font-size:32px;margin-bottom:10px}
+.passos{position:relative;display:grid;gap:40px;margin-top:44px;max-width:720px}
+.passos svg{position:absolute;left:0;top:0;width:56px;height:100%}
+.passos line{stroke-width:4;stroke-linecap:round}
+.ps{display:grid;grid-template-columns:56px 1fr;gap:20px;position:relative}
+.ps i{width:56px;height:56px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font:800 22px 'Bricolage Grotesque';font-style:normal;border:5px solid var(--bg)}
+.ps h3{font-size:26px;color:var(--mid);margin-bottom:6px}
 @media(max-width:960px){nav ul{display:none}.hero,.mas{grid-column:span 12}.nota{grid-column:span 5}.plano{grid-column:span 7}.ag{grid-template-columns:1fr}.posts{grid-template-columns:repeat(2,1fr)}.un{grid-template-columns:1fr 1fr}.cont .c,.cont .c.big{grid-column:span 6}}
 @media(max-width:600px){.hero{padding:28px 22px}.pulso{width:90%;top:0}.un{grid-template-columns:1fr}.c{padding:20px}.mas{padding:0;min-height:380px}.num{font-size:32px}nav .btn{padding:10px 16px;font-size:13px}nav img{height:26px}.prop{padding:24px}.faixa{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pulso path{stroke-dashoffset:0}}
 </style>
 </head>
 <body>
+<div class="barra" aria-hidden="true"></div>
 <div class="faixa">Prévia feita pelo Juan para a Medic+ Saúde. Não é o site oficial.</div>
 <nav><img src="img/logo.png" alt="Medic+ Saúde"><ul><li><a href="#agendar">Agendar</a></li><li><a href="#agenda">Vagas da semana</a></li><li><a href="#unidades">Unidades</a></li></ul><a class="btn" href="#agendar">Agendar agora</a></nav>
 
@@ -121,6 +138,31 @@ footer{padding:30px 0 110px;font-size:13px;color:var(--mut);text-align:center}
 </header>
 
 <div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="wrap manifesto">
+  <p id="mani">Há mais de 15 anos a Medic+ cuida de famílias em Nova Iguaçu. Médico, exame e dentista perto de casa, com o agendamento a um toque.</p>
+</section>
+
+<div class="hz">
+  <div class="wrap"><h2>Tudo para a família, num lugar só</h2></div>
+  <div class="trilho">
+    <article class="hzc"><b>01</b><div><h3>Consultas</h3><p>Mais de 25 especialidades: clínico geral, pediatria, ginecologia, cardiologia, ortopedia, oftalmologia e outras.</p></div></article>
+    <article class="hzc"><b>02</b><div><h3>Laboratório</h3><p>Mais de 300 tipos de exames laboratoriais, com resultados consultados pelo portal.</p></div></article>
+    <article class="hzc"><b>03</b><div><h3>Exames</h3><p>Ultrassonografia, raio-X, eletrocardiograma, teste ergométrico e mamografia. Confirme o preparo antes.</p></div></article>
+    <article class="hzc"><b>04</b><div><h3>Dentista</h3><p>Limpeza, clareamento, implante, canal e aparelho. Em Vila de Cava, Santa Rita e Nova Iguaçu.</p></div></article>
+    <article class="hzc"><b>05</b><div><h3>Plano Família</h3><p>A partir de R$ 34 por pessoa/mês, no plano com 6 membros.</p></div></article>
+  </div>
+</div>
+
+<section class="wrap">
+  <h2>Como funciona</h2>
+  <div class="passos">
+    <svg preserveAspectRatio="none" viewBox="0 0 56 100" aria-hidden="true"><line x1="28" y1="4" x2="28" y2="90" stroke="#48babf" vector-effect="non-scaling-stroke"/></svg>
+    <div class="ps"><i>1</i><div><h3>Escolha o atendimento</h3><p>Consulta, exame ou dentista.</p></div></div>
+    <div class="ps"><i>2</i><div><h3>Escolha a unidade e o período</h3><p>A mais perto de casa, no horário que couber no dia.</p></div></div>
+    <div class="ps"><i>3</i><div><h3>Envie pelo WhatsApp</h3><p>A recepção recebe o pedido completo e confirma a vaga.</p></div></div>
+  </div>
+</section>
 
 <section class="wrap" id="agendar">
   <h2>Do que você precisa hoje?</h2>
@@ -194,6 +236,7 @@ footer{padding:30px 0 110px;font-size:13px;color:var(--mut);text-align:center}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
 const $=s=>document.querySelector(s);
 const U=[
@@ -243,13 +286,46 @@ if(!ab)$('#dot').classList.add('off');
 document.querySelectorAll('.c').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
 if(window.gsap&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
   gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    const lenis=new Lenis({lerp:.1});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:-80})}}));
+  }
+  gsap.to('.barra',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+  // título sobe palavra por palavra
+  const h1=$('#h1');
+  h1.querySelectorAll('em').forEach(e=>e.style.display='inline');
+  const partir=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t.trim()){f.append(t);return}const w=document.createElement('span');w.className='w';const i=document.createElement('i');i.textContent=t;w.append(i);f.append(w)});c.replaceWith(f)}else partir(c)});
+  partir(h1);
+  gsap.from('#h1 .w i',{yPercent:110,duration:.9,stagger:.09,delay:.25,ease:'power4.out'});
+  // topo recua enquanto a página sobe
+  gsap.to('.hero',{scale:.9,rotate:-2,borderRadius:56,ease:'none',immediateRender:false,scrollTrigger:{trigger:'.bento',start:'bottom 75%',end:'bottom top',scrub:true}});
+  // frase que acende conforme a rolagem
+  const mani=$('#mani');mani.innerHTML=mani.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');
+  gsap.fromTo('#mani span',{opacity:.12,y:14},{opacity:1,y:0,stagger:.1,ease:'none',scrollTrigger:{trigger:mani,start:'top 85%',end:'bottom 45%',scrub:true}});
+  // trilho horizontal preso na tela
+  const tr=$('.trilho'),dist=()=>Math.max(0,tr.scrollWidth-innerWidth);
+  const rolar=gsap.to(tr,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.hz',start:'top top',end:()=>'+='+dist(),pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1}});
+  gsap.utils.toArray('.hzc').slice(1).forEach(c=>gsap.from(c,{rotate:7,y:70,scale:.9,ease:'none',scrollTrigger:{trigger:c,containerAnimation:rolar,start:'left 100%',end:'left 55%',scrub:true}}));
+  // linha do "como funciona" se desenha
+  const ln=$('.passos line');
+  gsap.fromTo('.passos svg',{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',ease:'none',scrollTrigger:{trigger:'.passos',start:'top 75%',end:'bottom 60%',scrub:true}});
+  gsap.utils.toArray('.ps').forEach(el=>gsap.from(el,{x:60,opacity:0,duration:.7,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 82%'}}));
+  // faixa de especialidades acompanha a rolagem
+  gsap.fromTo('.mq',{rotate:-3},{rotate:2,ease:'none',scrollTrigger:{trigger:'.mq',start:'top bottom',end:'bottom top',scrub:true}});
+  // campanhas em velocidades diferentes
+  gsap.utils.toArray('.posts img').forEach((el,i)=>gsap.fromTo(el.closest('a'),{display:'block',y:i%2?90:30},{y:i%2?-40:0,ease:'none',scrollTrigger:{trigger:'.posts',start:'top bottom',end:'bottom top',scrub:true}}));
+  gsap.from('.fim',{clipPath:'inset(18% 14% 18% 14% round 80px)',ease:'none',scrollTrigger:{trigger:'.fim',start:'top 95%',end:'top 35%',scrub:true}});
+  gsap.set('.cont .c,.un .c',{transition:'none'});
   gsap.set('.bento .c',{transition:'none'});gsap.from('.bento .c',{y:60,scale:.94,opacity:0,duration:.7,stagger:.08,ease:'back.out(1.4)',clearProps:'all'});
   gsap.to('.mas img',{yPercent:6,ease:'none',scrollTrigger:{trigger:'.mas',start:'top top',end:'bottom top',scrub:true}});
-  gsap.utils.toArray('section h2,.sub,.fim,.prop').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:.8,scrollTrigger:{trigger:el,start:'top 90%'}}));
+  gsap.utils.toArray('section h2,.sub,.prop').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:.8,scrollTrigger:{trigger:el,start:'top 90%'}}));
   for(const g of ['.posts figure','.cont .c','.un .c'])ScrollTrigger.batch(g,{start:'top 92%',once:true,onEnter:els=>gsap.fromTo(els,{y:50,opacity:0},{y:0,opacity:1,stagger:.08,duration:.7,clearProps:'all'})});
   gsap.from('.posts figure',{rotate:i=>[-6,4,-3,6][i],duration:1,ease:'power3.out',scrollTrigger:{trigger:'.posts',start:'top 85%'}});
   gsap.utils.toArray('[data-n]').forEach(el=>{const n=+el.dataset.n,dc=+(el.dataset.d||0),o={v:0};
     gsap.to(o,{v:n,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 95%'},onUpdate:()=>el.textContent=(el.dataset.pre||'')+o.v.toFixed(dc).replace('.',',')+(el.dataset.suf||'')})});
+  addEventListener('load',()=>{ScrollTrigger.sort();ScrollTrigger.refresh()});
 }
 </script>
 </body>
