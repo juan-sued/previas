@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Medic+ Saúde | Consulta, exames e dentista em Nova Iguaçu (prévia)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#48babf;--deep:#063f45;--mid:#0c6b72;--or:#ed8550;--orx:#d96a33;--bg:#eef7f6;--card:#fff;--ink:#0f2b2f;--mut:#55767b}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+h1,h2,h3,.num{font-family:'Bricolage Grotesque',sans-serif;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.faixa{position:fixed;top:0;left:0;right:0;height:32px;background:var(--deep);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;z-index:60;text-align:center;padding:0 8px;white-space:nowrap;overflow:hidden}
+nav{position:fixed;top:40px;left:50%;transform:translateX(-50%);width:min(1180px,100% - 20px);background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-radius:100px;padding:8px 8px 8px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:50;box-shadow:0 10px 34px -18px rgba(6,63,69,.5)}
+nav img{height:32px;width:auto}
+nav ul{display:flex;gap:22px;list-style:none;font-size:14px;font-weight:700;color:var(--mid)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:100px;padding:14px 24px;font:800 15px 'Plus Jakarta Sans';cursor:pointer;background:var(--or);color:#fff;min-height:48px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{background:var(--orx);transform:translateY(-2px);box-shadow:0 14px 24px -12px var(--orx)}
+.btn.g{background:var(--deep)}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(96px,auto);gap:14px;padding-top:118px}
+.c{background:var(--card);border-radius:28px;padding:24px;position:relative;overflow:hidden;box-shadow:0 18px 40px -30px rgba(6,63,69,.55);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.c:hover{transform:translateY(-4px)}
+.c::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(260px circle at var(--x,-300px) var(--y,-300px),rgba(72,186,191,.16),transparent 70%)}
+.hero{grid-column:span 7;grid-row:span 4;background:linear-gradient(145deg,var(--deep),var(--mid) 70%,var(--teal));color:#fff;padding:44px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.hero h1{font-size:clamp(40px,5.6vw,78px);font-weight:800}
+.hero h1 em{font-style:normal;color:#ffb68d;display:inline-block}
+.hero p{max-width:44ch;color:#d7f0f1;font-size:17px}
+.acoes{display:flex;gap:10px;flex-wrap:wrap}
+.acoes .o{background:rgba(255,255,255,.14)}
+.pulso{position:absolute;right:-20px;top:26px;width:62%;opacity:.35}
+.pulso path{fill:none;stroke:#fff;stroke-width:2.5;stroke-dasharray:900;stroke-dashoffset:900;animation:p 3.4s ease-in-out infinite}
+@keyframes p{55%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-900}}
+.mas{grid-column:span 5;grid-row:span 3;padding:0;background:#dff2f2;min-height:300px}
+.mas img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 25%}
+.mas .tag{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:100px;padding:10px 16px;font-weight:800;font-size:13px;display:flex;gap:8px;align-items:center}
+.dot{width:9px;height:9px;border-radius:9px;background:#1fbf6b;box-shadow:0 0 0 0 rgba(31,191,107,.6);animation:d 1.8s infinite}
+.dot.off{background:var(--or);animation:none}
+@keyframes d{100%{box-shadow:0 0 0 10px rgba(31,191,107,0)}}
+.nota{grid-column:span 2;grid-row:span 1;display:flex;flex-direction:column;justify-content:center}
+.num{font-size:40px;font-weight:800;color:var(--mid)}
+.c small{color:var(--mut);font-size:13px;display:block}
+.plano{grid-column:span 3;background:var(--or);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.plano .num{color:#fff}.plano small{color:#fff}
+.mq{margin:28px 0;background:var(--deep);color:#fff;overflow:hidden;padding:18px 0;transform:rotate(-1.2deg) scale(1.02)}
+.mq div{display:flex;gap:34px;width:max-content;animation:m 34s linear infinite;font:800 26px 'Bricolage Grotesque';white-space:nowrap}
+.mq span::after{content:"+";color:var(--or);margin-left:34px}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding:72px 0}
+h2{font-size:clamp(32px,4.6vw,58px);font-weight:800;color:var(--deep);max-width:18ch}
+.sub{color:var(--mut);max-width:52ch;margin-top:12px}
+/* agendador */
+.ag{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-top:34px}
+.passo{font-weight:800;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{border:2px solid #d5ebec;background:#fff;border-radius:100px;padding:10px 16px;font:700 14px 'Plus Jakarta Sans';color:var(--ink);cursor:pointer;min-height:44px;transition:.2s}
+.chip[aria-pressed=true]{background:var(--mid);border-color:var(--mid);color:#fff}
+.balao{background:var(--deep);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.msg{background:#d9fdd3;color:#10251d;border-radius:18px 18px 4px 18px;padding:14px 16px;font-size:15px}
+/* agenda */
+.dias{display:flex;gap:8px;overflow-x:auto;margin:30px 0 14px;padding-bottom:4px}
+.dias .chip{white-space:nowrap}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.vaga{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;background:#fff;border-radius:20px;padding:16px 18px;border:2px solid transparent;transition:.2s}
+.vaga:hover{border-color:var(--teal);transform:translateY(-3px)}
+.vaga b{font:800 22px 'Bricolage Grotesque';color:var(--or)}
+.vaga strong{display:block;line-height:1.25}
+/* posts */
+.posts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.posts figure{border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 20px 40px -28px rgba(6,63,69,.6)}
+.posts img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
+.posts figure:hover img{transform:scale(1.05)}
+.cont{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.cont .c{grid-column:span 4}
+.cont .c.big{grid-column:span 6;background:var(--deep);color:#fff}
+.cont .big .num{color:#fff;font-size:clamp(40px,6vw,76px)}
+.cont .big small{color:#bfe3e5}
+.cont .c.t{background:var(--teal);color:#fff}.cont .t .num,.cont .t small{color:#fff}
+.un{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.un h3{font-size:24px;margin-bottom:8px;color:var(--mid)}
+.un p{font-size:14px;color:var(--mut)}
+.un .l{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.un .btn{padding:10px 16px;font-size:13px;min-height:44px}
+.un .btn.s{background:#e3f3f3;color:var(--deep)}
+.fim{background:linear-gradient(140deg,var(--or),#f4a06f);border-radius:36px;color:#fff;text-align:center;padding:72px 22px}
+.fim h2{color:#fff;margin:0 auto 26px}
+.prop{background:#fff;border-radius:36px;padding:40px;border:2px dashed #bfe0e2}
+.prop h2{font-size:clamp(28px,3.4vw,42px)}
+.prop ul{margin:22px 0;padding-left:20px;display:grid;gap:8px}
+.preco{display:flex;gap:30px;flex-wrap:wrap;margin:10px 0 24px}
+.preco s{color:var(--mut)}
+details{border-top:1px solid #dcebec;padding:14px 0}
+summary{font-weight:800;cursor:pointer}
+footer{padding:30px 0 110px;font-size:13px;color:var(--mut);text-align:center}
+.fab{position:fixed;right:16px;bottom:16px;z-index:55;background:#1fbf6b;box-shadow:0 12px 26px -10px rgba(0,0,0,.45)}
+@media(max-width:960px){nav ul{display:none}.hero,.mas{grid-column:span 12}.nota{grid-column:span 5}.plano{grid-column:span 7}.ag{grid-template-columns:1fr}.posts{grid-template-columns:repeat(2,1fr)}.un{grid-template-columns:1fr 1fr}.cont .c,.cont .c.big{grid-column:span 6}}
+@media(max-width:600px){.hero{padding:28px 22px}.pulso{width:90%;top:0}.un{grid-template-columns:1fr}.c{padding:20px}.mas{padding:0;min-height:380px}.num{font-size:32px}nav .btn{padding:10px 16px;font-size:13px}nav img{height:26px}.prop{padding:24px}.faixa{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pulso path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="faixa">Prévia feita pelo Juan para a Medic+ Saúde. Não é o site oficial.</div>
+<nav><img src="img/logo.png" alt="Medic+ Saúde"><ul><li><a href="#agendar">Agendar</a></li><li><a href="#agenda">Vagas da semana</a></li><li><a href="#unidades">Unidades</a></li></ul><a class="btn" href="#agendar">Agendar agora</a></nav>
+
+<header class="wrap bento">
+  <div class="c hero">
+    <svg class="pulso" viewBox="0 0 500 120" aria-hidden="true"><path d="M0 70H120l18-34 24 70 30-96 26 82 16-22H330l14-20 18 34 14-14H500"/></svg>
+    <span style="font-weight:800;color:#ffb68d;font-size:14px">Há mais de 15 anos em Nova Iguaçu</span>
+    <div><h1 id="h1">Sua consulta marcada <em>pelo WhatsApp</em></h1></div>
+    <div><p>Médico, exames e dentista em 6 unidades. Escolha o que precisa, a unidade mais perto e o período.</p>
+    <div class="acoes" style="margin-top:20px"><a class="btn" href="#agendar">Agendar atendimento</a><a class="btn o" href="#agenda">Ver vagas da semana</a></div></div>
+  </div>
+  <div class="c mas"><img src="img/mascote.jpg" alt="Mascote da Medic+ na recepção"><span class="tag"><i class="dot" id="dot"></i><span id="aberto">Seg a sex, a partir das 7h</span></span></div>
+  <div class="c nota"><span class="num" data-n="4.8" data-d="1">4,8</span><small>no Google, unidade Santa Rita (429 avaliações)</small></div>
+  <div class="c plano"><small>Plano Família</small><span class="num">R$ 34</span><small>a partir de, por pessoa/mês (6 membros)</small></div>
+</header>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="wrap" id="agendar">
+  <h2>Do que você precisa hoje?</h2>
+  <p class="sub">Três toques e a mensagem já vai pronta para a recepção da unidade certa.</p>
+  <div class="ag">
+    <div class="c">
+      <p class="passo">1. Atendimento</p><div class="chips" data-k="s"></div>
+      <p class="passo">2. Unidade</p><div class="chips" data-k="u"></div>
+      <p class="passo">3. Período</p><div class="chips" data-k="p" style="margin:0"></div>
+    </div>
+    <div class="c balao"><div><small style="color:#bfe3e5;margin-bottom:12px">Sua mensagem</small><div class="msg" id="msg"></div></div><a class="btn" id="envia" target="_blank" rel="noopener">Enviar pelo WhatsApp</a></div>
+  </div>
+</section>
+
+<section class="wrap" id="agenda">
+  <h2>Vagas da semana, direto na página</h2>
+  <p class="sub">Agenda publicada pela unidade Vila de Cava para 14 a 19/12. Toque em um horário para pedir a vaga. Exames laboratoriais e raio-X todos os dias.</p>
+  <div class="dias" id="dias"></div>
+  <div class="lista" id="lista"></div>
+</section>
+
+<section class="wrap">
+  <h2>O que vocês já publicam, trabalhando para vender</h2>
+  <p class="sub">Campanhas e conteúdos da Medic+ no Instagram, cada um levando direto para o agendamento.</p>
+  <div class="posts">
+    <figure><a href="#agendar"><img src="img/promo.jpg" alt="Especial de fim de ano Medic+" loading="lazy"></a></figure>
+    <figure><a href="#agendar"><img src="img/dentista.jpg" alt="Dentista na Medic+ Vila de Cava" loading="lazy"></a></figure>
+    <figure><a href="#agendar"><img src="img/dente.jpg" alt="Avaliação odontológica" loading="lazy"></a></figure>
+    <figure><a href="#agendar"><img src="img/plano.jpg" alt="Plano Família a partir de R$ 34" loading="lazy"></a></figure>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="cont">
+    <div class="c big"><span class="num" data-n="124" data-pre="+" data-suf=" mil">+124 mil</span><small>atendimentos realizados</small></div>
+    <div class="c big" style="background:var(--mid)"><span class="num" data-n="300" data-pre="+">+300</span><small>tipos de exames laboratoriais</small></div>
+    <div class="c"><span class="num" data-n="25" data-pre="+">+25</span><small>especialidades</small></div>
+    <div class="c t"><span class="num" data-n="6">6</span><small>unidades em Nova Iguaçu</small></div>
+    <div class="c"><span class="num" data-n="15" data-pre="+">+15</span><small>anos cuidando de famílias</small></div>
+  </div>
+</section>
+
+<section class="wrap" id="unidades">
+  <h2>A unidade mais perto de você</h2>
+  <div class="un" id="un"></div>
+</section>
+
+<div class="wrap fim"><h2>Cuide da família sem ficar esperando resposta</h2><a class="btn g" href="#agendar">Agendar atendimento</a></div>
+
+<section class="wrap">
+  <div class="prop">
+    <h2>Para o Robson: como essa página traz mais pacientes</h2>
+    <ul>
+      <li>Anúncio para quem já está procurando consulta, exame ou dentista na região cai aqui</li>
+      <li>O paciente escolhe atendimento e unidade, e a recepção certa recebe o pedido completo</li>
+      <li>A campanha do mês e as vagas da semana ficam à vista, ajudando a preencher a agenda</li>
+      <li>Dá para medir de onde vem cada pedido de agendamento</li>
+    </ul>
+    <div class="preco"><div><s>R$ 600</s><br><span class="num">R$ 500</span><small>criação da página, uma vez</small></div><div><br><span class="num">R$ 50</span><small>por mês: hospedagem e ajustes</small></div></div>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/5521984980723?text=Juan%2C%20vi%20a%20pr%C3%A9via%20da%20Medic%2B%20e%20quero%20conversar">Falar com o Juan</a>
+    <div style="margin-top:28px">
+      <details><summary>Substitui o site atual?</summary><p>Não precisa. Pode funcionar como página de campanha, ao lado do medicsaude.com.</p></details>
+      <details><summary>Os anúncios estão inclusos?</summary><p>Não. O valor acima é da página. Anúncio é combinado à parte, e a verba é paga direto à plataforma.</p></details>
+      <details><summary>Dá para atualizar as vagas?</summary><p>Sim, os ajustes entram na manutenção mensal.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">Prévia de demonstração. Fotos, marca e informações retiradas do site e do Instagram da Medic+ Saúde. Confirmar horários, agenda e condições antes de publicar.</footer>
+<a class="btn fab" href="#agendar">Agendar</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const U=[
+ ["Santa Rita","Rua Macapá, 332","Do lado da Pizzaria Lacerda","5521999570725","(21) 99957-0725","Seg a sex 7h às 17h · Sáb 7h30 às 12h"],
+ ["Vila de Cava","Rua Álvaro Gonçalves, 150","Em frente à Clínica da Família","5521971462042","(21) 97146-2042","Seg a sex 7h às 17h · Sáb 7h às 12h"],
+ ["Nova Iguaçu","Travessa Quaresma, 71","No beco do Bob's do Calçadão","5521981879765","(21) 98187-9765","Seg a sex 7h às 17h · Sáb 8h às 12h"],
+ ["Comendador Soares","R. Ministro Lafaiete de Andrade, 971","A menos de 300 m da Via Light","5521985098263","(21) 98509-8263","Horário: confirmar na unidade"],
+ ["Bairro Botafogo","Estrada de Adrianópolis, 329B","A menos de 200 m da UPA","5521971262756","(21) 97126-2756","Horário: confirmar na unidade"],
+ ["Tinguá","Rua Principal, 64","A menos de 100 m do Centro","5521967250772","(21) 96725-0772","Seg a sex 7h às 15h"]];
+const S=["Clínico geral","Pediatria","Ginecologia","Cardiologia","Ortopedia","Oftalmologia","Exames","Dentista"];
+const P=["de manhã","à tarde","no sábado"];
+const sel={s:"Clínico geral",u:"Santa Rita",p:"de manhã"};
+const zap=(n,t)=>`https://wa.me/${n}?text=${encodeURIComponent(t)}`;
+function msg(){
+  const u=U.find(x=>x[0]===sel.u);
+  const t=`Olá! Quero agendar ${sel.s==="Exames"?"exames":sel.s==="Dentista"?"avaliação com dentista":"consulta em "+sel.s} na unidade ${sel.u}, ${sel.p}.`;
+  $('#msg').textContent=t;$('#envia').href=zap(u[3],t);
+}
+for(const [k,l] of [['s',S],['u',U.map(u=>u[0])],['p',P]]){
+  const box=document.querySelector(`[data-k=${k}]`);
+  l.forEach(v=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=v;b.setAttribute('aria-pressed',sel[k]===v);
+    b.onclick=()=>{sel[k]=v;box.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));msg()};box.append(b)});
+}
+msg();
+const A=[
+ ["Seg 14",[["09:30","Ultrassonografia","Dr. Edwin Figueroa"],["13:00","Ortopedia","Dr. Sebastian"]]],
+ ["Ter 15",[["08:00","Ecocardiograma","Dra. Adriana Domingues"],["08:00","Endoscopia digestiva","Dra. Patricia"],["08:00","Raio-X digital",""],["08:30","Geriatria e Clínico geral","Dr. Thales Carian"],["09:00","Dentista","Dra. Manoelle"]]],
+ ["Qua 16",[["07:30","Fisioterapia","Dra. Dayana"],["08:30","Pediatria","Dr. Eduardo"],["08:30","Ultrassonografia","Dra. Margareth"],["09:00","Dermatologia","Dr. Wil"],["09:00","Psicanálise","Dra. Mires"]]],
+ ["Qui 17",[["09:00","Cardiologia e Clínico geral","Dr. Rômulo"],["12:30","Cardiologia e Clínico geral","Dr. Gustavo Borges"],["13:00","Clínico geral","Dra. Michele"]]],
+ ["Sex 18",[["07:30","Fisioterapia","Dra. Dayana"],["10:00","Neurologia e Neuropediatria","Dr. Júlio Goes"]]],
+ ["Sáb 19",[["09:00","Psicólogo infantil e adulto","Dr. Uelder Vilar"]]]];
+const hoje=new Date(), ini=(hoje.getFullYear()===2026&&hoje.getMonth()===11&&hoje.getDate()>=14&&hoje.getDate()<=19)?hoje.getDate()-14:2;
+function dia(i){
+  $('#dias').querySelectorAll('.chip').forEach((c,j)=>c.setAttribute('aria-pressed',i===j));
+  $('#lista').innerHTML=A[i][1].map(v=>`<a class="vaga" target="_blank" rel="noopener" href="${zap('5521971462042',`Olá! Quero a vaga de ${v[1]} (${A[i][0]}, ${v[0]}) na Vila de Cava.`)}"><b>${v[0]}</b><span><strong>${v[1]}</strong><small>${v[2]||'Exame'}</small></span></a>`).join('');
+  if(window.gsap)gsap.from('.vaga',{y:22,opacity:0,stagger:.05,duration:.45,clearProps:'all'});
+}
+A.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=d[0];b.onclick=()=>dia(i);$('#dias').append(b)});
+dia(ini);
+$('#un').innerHTML=U.map(u=>`<article class="c"><h3>${u[0]}</h3><p>${u[1]}<br>${u[2]}<br>${u[5]}</p><div class="l"><a class="btn" target="_blank" rel="noopener" href="${zap(u[3],'Olá! Quero agendar um atendimento.')}">${u[4]}</a><a class="btn s" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Medic+ Saúde '+u[1]+' Nova Iguaçu')}">Como chegar</a></div></article>`).join('');
+const nomes=["Clínico geral","Pediatria","Ginecologia","Cardiologia","Ortopedia","Oftalmologia","Ultrassonografia","Raio-X","Dentista","Fisioterapia"];
+$('#mq').innerHTML=[...nomes,...nomes].map(n=>`<span>${n}</span>`).join('');
+const d=hoje.getDay(),h=hoje.getHours()+hoje.getMinutes()/60;
+const ab=(d>0&&d<6&&h>=7&&h<17)||(d===6&&h>=7.5&&h<12);
+$('#aberto').textContent=ab?'Santa Rita aberta agora':'Santa Rita fechada agora, agende pelo WhatsApp';
+if(!ab)$('#dot').classList.add('off');
+document.querySelectorAll('.c').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
+if(window.gsap&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.from('.bento .c',{y:60,scale:.94,opacity:0,duration:.9,stagger:.09,ease:'back.out(1.4)',clearProps:'all'});
+  gsap.to('.mas img',{yPercent:6,ease:'none',scrollTrigger:{trigger:'.mas',start:'top top',end:'bottom top',scrub:true}});
+  gsap.utils.toArray('section h2,.sub,.fim,.prop').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:.8,scrollTrigger:{trigger:el,start:'top 90%'}}));
+  for(const g of ['.posts figure','.cont .c','.un .c'])ScrollTrigger.batch(g,{start:'top 92%',once:true,onEnter:els=>gsap.fromTo(els,{y:50,opacity:0},{y:0,opacity:1,stagger:.08,duration:.7,clearProps:'all'})});
+  gsap.from('.posts figure',{rotate:i=>[-6,4,-3,6][i],duration:1,ease:'power3.out',scrollTrigger:{trigger:'.posts',start:'top 85%'}});
+  gsap.utils.toArray('[data-n]').forEach(el=>{const n=+el.dataset.n,dc=+(el.dataset.d||0),o={v:0};
+    gsap.to(o,{v:n,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 95%'},onUpdate:()=>el.textContent=(el.dataset.pre||'')+o.v.toFixed(dc).replace('.',',')+(el.dataset.suf||'')})});
+}
+</script>
+</body>
+</html>
