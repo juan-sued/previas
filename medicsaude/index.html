@@ -243,7 +243,7 @@ if(!ab)$('#dot').classList.add('off');
 document.querySelectorAll('.c').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
 if(window.gsap&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
   gsap.registerPlugin(ScrollTrigger);
-  gsap.from('.bento .c',{y:60,scale:.94,opacity:0,duration:.9,stagger:.09,ease:'back.out(1.4)',clearProps:'all'});
+  gsap.set('.bento .c',{transition:'none'});gsap.from('.bento .c',{y:60,scale:.94,opacity:0,duration:.7,stagger:.08,ease:'back.out(1.4)',clearProps:'all'});
   gsap.to('.mas img',{yPercent:6,ease:'none',scrollTrigger:{trigger:'.mas',start:'top top',end:'bottom top',scrub:true}});
   gsap.utils.toArray('section h2,.sub,.fim,.prop').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:.8,scrollTrigger:{trigger:el,start:'top 90%'}}));
   for(const g of ['.posts figure','.cont .c','.un .c'])ScrollTrigger.batch(g,{start:'top 92%',once:true,onEnter:els=>gsap.fromTo(els,{y:50,opacity:0},{y:0,opacity:1,stagger:.08,duration:.7,clearProps:'all'})});

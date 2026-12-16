@@ -71,6 +71,8 @@ const ic = {
   agenda:`<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>`,
   zap:`<svg width="38" height="38" viewBox="0 0 24 24" fill="#0b2c30"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .2-3.4-.7a12 12 0 0 1-4.6-4.1c-.4-.5-1.1-1.6-1.1-3s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6a8 8 0 0 0 1.5 1.9 7 7 0 0 0 2.2 1.3c.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4s0 .8-.2 1.3Z"/></svg>`,
   cerebro:`<svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.1"><path d="M9 3a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 1 5 3 3 0 0 0 4 4 2 2 0 0 0 3-1V5a2 2 0 0 0-3-2Z"/><path d="M15 3a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-1 5 3 3 0 0 1-4 4 2 2 0 0 1-3-1V5a2 2 0 0 1 3-2Z"/><path d="M8 8.5c1 0 2 .5 2.5 1.5M16 8.5c-1 0-2 .5-2.5 1.5M8 14c1 0 2-.5 2.5-1.5M16 14c-1 0-2-.5-2.5-1.5"/></svg>`,
+  mulher:`<svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.1"><circle cx="12" cy="8.5" r="5.5"/><path d="M12 14v8M8.5 18.5h7"/><path d="M9.5 8.2c.6-1.2 1.5-1.8 2.5-1.8s1.9.6 2.5 1.8"/></svg>`,
+  coracao:`<svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.1"><path d="M12 20.5s-8.5-5-8.5-11A4.6 4.6 0 0 1 12 6.8a4.6 4.6 0 0 1 8.5 2.7c0 6-8.5 11-8.5 11Z"/><path d="M4.5 12.5h4l1.5-3 2.5 6 1.8-3.5h5.2"/></svg>`,
   pulmao:`<svg width="140" height="140" viewBox="0 0 24 24" fill="none" stroke="#e2b65c" stroke-width="1.1"><path d="M12 3v8M12 11l-3 2M12 11l3 2"/><path d="M9 6C6 6 3 11 3 16c0 3 1.5 4 3.5 4S10 19 10 16v-5"/><path d="M15 6c3 0 6 5 6 10 0 3-1.5 4-3.5 4S14 19 14 16v-5"/></svg>`
 };
 const arco = (h) => `<svg class="arco" viewBox="0 0 1080 ${h}" preserveAspectRatio="none"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#b07d2c" stop-opacity="0"/><stop offset=".5" stop-color="#fbe7a8"/><stop offset="1" stop-color="#b07d2c" stop-opacity="0"/></linearGradient></defs>
@@ -112,11 +114,37 @@ const artes = {
     <div class="preco"><span class="de">de R$ 250</span><div class="por"><small>POR APENAS</small><b class="ouro">R$ 100</b></div></div>
     <div class="lista"><div>Asma e bronquite</div><div>Falta de ar</div><div>Tosse persistente</div><div>Rinite e alergias</div><div>Apneia do sono</div><div>Espirometria no local</div></div>
     ${cta("Agende sua consulta<br>pelo WhatsApp")}
+    <p class="end">Centro de Nova Iguaçu · Av. Gov. Roberto Silveira, 470</p>`,
+  "pneumologia-sem-valor": (h) => `${arco(h)}${logo}
+    <span class="k">Consulta com</span>
+    <h1 class="ouro">Pneumologista</h1>
+    <p class="sub">Respire melhor: avaliação completa<br>de pulmões e vias respiratórias.</p>
+    <div class="icone" style="margin-top:56px">${ic.pulmao}</div>
+    <div class="lista" style="margin-top:64px"><div>Asma e bronquite</div><div>Falta de ar</div><div>Tosse persistente</div><div>Rinite e alergias</div><div>Apneia do sono</div><div>Espirometria no local</div></div>
+    ${cta("Agende sua consulta<br>pelo WhatsApp")}
+    <p class="end">Centro de Nova Iguaçu · Av. Gov. Roberto Silveira, 470</p>`,
+  ginecologia: (h) => `${arco(h)}${logo}
+    <span class="k">Consulta com</span>
+    <h1 class="ouro">Ginecologista</h1>
+    <p class="sub">Cuidado integral com a saúde da mulher<br>em todas as fases da vida.</p>
+    <div class="icone">${ic.mulher}</div>
+    <div class="preco"><span class="de">de R$ 250</span><div class="por"><small>POR APENAS</small><b class="ouro">R$ 60</b></div></div>
+    <div class="lista"><div>Consulta preventiva</div><div>Acompanhamento</div><div>Saúde hormonal</div><div>Planejamento familiar</div><div>Endometriose</div><div>Outras demandas</div></div>
+    ${cta("Agende sua consulta<br>pelo WhatsApp")}
+    <p class="end">Centro de Nova Iguaçu · Av. Gov. Roberto Silveira, 470</p>`,
+  cardiologia: (h) => `${arco(h)}${logo}
+    <span class="k">Consulta com</span>
+    <h1 class="ouro">Cardiologista</h1>
+    <p class="sub">Cuidado completo com a<br>saúde do seu coração.</p>
+    <div class="icone">${ic.coracao}</div>
+    <div class="preco"><span class="de">de R$ 250</span><div class="por"><small>POR APENAS</small><b class="ouro">R$ 60</b></div></div>
+    <div class="lista"><div>Prevenção e check-up</div><div>Risco cardíaco</div><div>Pressão alta</div><div>Colesterol</div><div>Arritmias</div><div>Eletro no local</div></div>
+    ${cta("Agende sua consulta<br>pelo WhatsApp")}
     <p class="end">Centro de Nova Iguaçu · Av. Gov. Roberto Silveira, 470</p>`
 };
 const q = new URLSearchParams(location.search);
 const f = q.get("formato") || "feed", h = f === "story" ? 1920 : 1350;
-const rt = `<p class="rt">Resp. técnico: Dr(a). ____________ · CRM-RJ ________</p>`;
+const rt = "";
 document.getElementById("raiz").innerHTML = `<div class="arte ${f}">${artes[q.get("arte") || "topmais"](h)}${rt}</div>`;
 </script>
 </body>
