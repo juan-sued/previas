@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ortodontia em São João de Meriti | Dr. Estevão Odontologia (prévia)</title>
+<meta name="description" content="Aparelho convencional e alinhadores estéticos no Centro de São João de Meriti.">
+<link rel="icon" href="img/marca.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1a2d5a;--deep:#0f1b38;--gold:#b8a06a;--gold2:#d9c79c;--cream:#f6f2ea;--ink:#23252b;--muted:#6c6860}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:Manrope,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:300;line-height:1.05;letter-spacing:-.015em;color:var(--navy);overflow-wrap:anywhere}
+h2{font-size:clamp(34px,5.4vw,72px)}
+em{color:var(--gold);font-style:italic}
+.k{font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:#8a7340;display:block;margin-bottom:16px}
+.aviso{position:fixed;inset:0 0 auto;height:34px;background:var(--deep);color:var(--gold2);font-size:12px;display:flex;align-items:center;justify-content:center;z-index:30;white-space:nowrap;overflow:hidden;padding:0 10px}
+.barra{position:fixed;top:34px;left:0;height:3px;width:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);z-index:31}
+nav{position:fixed;top:34px;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px clamp(18px,4vw,48px);background:rgba(246,242,234,.86);backdrop-filter:blur(10px);border-bottom:1px solid rgba(26,45,90,.1)}
+.marca{display:flex;gap:10px;align-items:center;font-family:Fraunces,serif;color:var(--navy);font-size:17px}
+.marca img{height:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 24px;border-radius:99px;background:var(--navy);color:#fff;font-weight:800;font-size:14px;text-decoration:none;border:1px solid var(--navy);cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{box-shadow:0 14px 30px rgba(26,45,90,.25)}
+.btn.o{background:transparent;color:var(--navy)}
+.btn.g{background:var(--gold2);border-color:var(--gold2);color:var(--deep)}
+.pre{position:fixed;inset:0;background:var(--cream);z-index:50;display:grid;place-items:center}
+.pre img{width:110px}
+/* hero split sticky */
+.split{display:grid;grid-template-columns:1fr 1fr;padding-top:98px}
+.esq{position:sticky;top:98px;height:calc(100vh - 98px);height:calc(100svh - 98px);display:flex;flex-direction:column;justify-content:center;padding:24px clamp(20px,5vw,80px)}
+.selo{align-self:flex-start;border:1px solid rgba(26,45,90,.18);border-radius:99px;padding:6px 16px;font-size:13px;margin-bottom:22px;background:#fff}
+.selo b{color:var(--gold);letter-spacing:2px}
+h1{font-size:clamp(44px,5.6vw,92px)}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}.ln>span{display:block}
+.esq p{max-width:44ch;margin:22px 0 28px;color:var(--muted);font-size:17px}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.fio{position:absolute;right:-20px;bottom:30px;width:240px;opacity:.6;pointer-events:none}
+.fio path{fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:0}
+.dir{padding:24px 24px 60px 0;display:flex;flex-direction:column;gap:24px}
+.foto{position:relative;border-radius:30px;overflow:hidden;box-shadow:0 30px 60px rgba(26,45,90,.16);height:min(72vh,640px)}
+.foto img{width:100%;height:100%;object-fit:cover;scale:1.1}
+.foto.dr img{object-position:50% 20%}
+.foto figcaption{position:absolute;left:18px;bottom:18px;background:rgba(15,27,56,.85);color:#fff;border-radius:14px;padding:10px 16px;font-size:13px;font-weight:600}
+.faixa{background:var(--navy);padding:22px 0;overflow:hidden}
+.faixa div{white-space:nowrap;font-family:Fraunces,serif;font-size:clamp(34px,6vw,76px);color:var(--cream);line-height:1.2}
+.faixa div+div{color:transparent;-webkit-text-stroke:1px var(--gold2)}
+section.s{padding:clamp(80px,11vw,150px) max(20px,calc((100vw - 1180px)/2))}
+.frase{font-family:Fraunces,serif;font-weight:300;color:var(--navy);font-size:clamp(30px,4.6vw,60px);line-height:1.22;max-width:20em}
+/* comparador */
+.comp{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/3;max-width:900px;margin:40px auto 0;box-shadow:0 30px 70px rgba(15,27,56,.25);user-select:none}
+.comp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.comp .topo{clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
+.comp .risco{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:#fff}
+.comp .risco::after{content:"‹ ›";position:absolute;top:50%;left:50%;translate:-50% -50%;width:52px;height:52px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:800}
+.comp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+.comp input:focus-visible~.risco::after{outline:3px solid var(--gold)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:28px auto 0}
+.card{background:#fff;border:1px solid rgba(26,45,90,.1);border-radius:24px;padding:28px}
+.card h3{font-size:26px;margin-bottom:8px}
+/* jornada */
+.jor{background:var(--deep);color:var(--cream);overflow:hidden}
+.jor .cab{padding:100px max(20px,calc((100vw - 1180px)/2)) 30px}
+.jor h2,.jor h3{color:var(--cream)}
+.linha{height:2px;background:rgba(255,255,255,.14);margin:0 max(20px,calc((100vw - 1180px)/2))}
+.linha i{display:block;height:100%;background:var(--gold);transform-origin:0 50%}
+.trilho{display:flex;gap:22px;padding:34px max(20px,calc((100vw - 1180px)/2)) 100px;width:max-content}
+.passo{width:min(380px,80vw);min-height:290px;border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:30px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02))}
+.passo b{font-family:Fraunces,serif;font-size:64px;font-weight:300;color:var(--gold2);display:block;line-height:1;margin-bottom:26px}
+.passo h3{font-size:28px;margin-bottom:10px}
+.passo p{color:#c9cfdd}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px;text-align:center}
+.nums b{font-family:Fraunces,serif;font-weight:300;font-size:clamp(44px,8vw,100px);color:var(--navy);display:block;line-height:1}
+.nums span{font-size:13px;color:var(--muted)}
+/* agenda */
+.ag{background:#fff}
+.ag .g2{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;margin-top:36px}
+.grupo{margin-bottom:24px}.grupo p{font-weight:800;font-size:13px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 18px;border-radius:99px;border:1px solid rgba(26,45,90,.2);background:#fff;font:600 14px Manrope,sans-serif;color:var(--navy);cursor:pointer;transition:transform .15s}
+.chip:hover{transform:translateY(-2px);border-color:var(--gold)}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff}
+.resumo{background:var(--deep);color:var(--cream);border-radius:28px;padding:32px;align-self:start;position:sticky;top:120px}
+.resumo dl div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.14);padding:12px 0}
+.resumo dd{text-align:right;color:var(--gold2)}
+.resumo .btn{width:100%;margin-top:22px}
+.resumo .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.dr{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.dr img{border-radius:200px 200px 26px 26px}
+details{border-bottom:1px solid rgba(26,45,90,.16);padding:18px 0}
+summary{cursor:pointer;font-family:Fraunces,serif;font-size:21px;color:var(--navy)}
+details p{color:var(--muted);margin-top:10px}
+.local{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.local iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:26px}
+.status{display:inline-flex;gap:8px;align-items:center;font-weight:800;font-size:13px}
+.status i{width:10px;height:10px;border-radius:50%;background:#b4544a}.status.on i{background:#2f9d62;box-shadow:0 0 0 5px rgba(47,157,98,.18)}
+.hor div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(26,45,90,.12)}
+.final{text-align:center;background:var(--navy);color:var(--cream)}
+.final h2{color:var(--cream);margin-bottom:30px}
+.corte{background:var(--deep);color:var(--gold2);text-align:center;padding:16px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+.prop{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:36px 0}
+.zap{position:fixed;right:18px;bottom:18px;z-index:25;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.zap::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:onda 2s infinite}
+@keyframes onda{to{transform:scale(1.7);opacity:0}}
+footer{padding:30px 20px 100px;text-align:center;font-size:12px;color:var(--muted)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:860px){
+ .aviso{font-size:10px}
+ .marca{font-size:14px}.marca img{height:30px}nav .btn{padding:8px 16px}
+ .split,.ag .g2,.dr,.local,.duas,.prop{grid-template-columns:1fr}
+ .esq{position:relative;top:0;height:auto;padding:36px 20px}
+ h1{font-size:clamp(42px,13vw,62px)}
+ .fio{width:130px;bottom:auto;top:0;right:-30px;opacity:.35}
+ .dir{padding:0 20px 40px}.foto{height:380px}
+ .resumo{position:static}
+ .trilho{width:auto;overflow-x:auto;scroll-snap-type:x mandatory}.passo{flex:none;scroll-snap-align:start}
+ .nums{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){.pre{display:none}.zap::before{animation:none}}
+</style>
+</head>
+<body>
+<div class="aviso">Prévia feita por Juan Sued para o Dr. Estevão</div>
+<div class="barra"></div>
+<div class="pre"><img src="img/marca.png" alt=""></div>
+<nav>
+ <a class="marca" href="#topo"><img src="img/marca.png" alt="">Dr. Estevão</a>
+ <a class="btn" href="#agendar">Agendar</a>
+</nav>
+
+<header class="split" id="topo">
+ <div class="esq">
+  <div class="selo"><b>★★★★★</b> 5,0 em 17 avaliações no Google</div>
+  <h1><span class="ln"><span>Seu sorriso</span></span><span class="ln"><span><em>alinhado,</em></span></span><span class="ln"><span>no seu tempo</span></span></h1>
+  <p>Aparelho convencional e alinhadores estéticos no Centro de São João de Meriti, com o Dr. Eurides Estevão.</p>
+  <div class="acoes"><a class="btn" href="#agendar">Agendar minha avaliação</a><a class="btn o" href="#opcoes">Comparar aparelhos</a></div>
+  <svg class="fio" viewBox="0 0 240 90" aria-hidden="true"><path pathLength="1" d="M4 20C50 100 190 100 236 20"/><path pathLength="1" d="M24 34v18M58 55v18M96 66v18M144 66v18M182 55v18M216 34v18"/></svg>
+ </div>
+ <div class="dir">
+  <figure class="foto"><img src="img/aparelho.jpg" alt="Modelo de aparelho convencional com a marca do Dr. Estevão"><figcaption>Aparelho convencional</figcaption></figure>
+  <figure class="foto"><img src="img/alinhador.jpg" alt="Alinhador estético transparente"><figcaption>Alinhador estético</figcaption></figure>
+  <figure class="foto dr"><img src="img/dr.jpg" alt="Dr. Eurides Estevão no consultório"><figcaption>Dr. Eurides Estevão · CRO-RJ CD 49714</figcaption></figure>
+ </div>
+</header>
+
+<div class="faixa" aria-hidden="true">
+ <div class="m1">Aparelho fixo · Alinhadores · Avaliação · Manutenção · Aparelho fixo · Alinhadores · Avaliação ·</div>
+ <div class="m2">Centro de Meriti · Terça · Quinta · Sábado · Centro de Meriti · Terça · Quinta · Sábado ·</div>
+</div>
+
+<section class="s"><p class="frase">Alinhar os dentes é um caminho acompanhado de perto. Você entende cada etapa, as opções e o porquê de cada escolha.</p></section>
+
+<section class="s" id="opcoes" style="padding-top:0">
+ <span class="k">Arraste para comparar</span>
+ <h2>Qual combina <em>com você?</em></h2>
+ <div class="comp">
+  <img src="img/alinhador.jpg" alt="Alinhador estético">
+  <img class="topo" src="img/aparelho.jpg" alt="Aparelho convencional">
+  <input type="range" min="0" max="100" value="50" aria-label="Comparar aparelho convencional e alinhador">
+  <div class="risco"></div>
+ </div>
+ <div class="duas">
+  <div class="card"><h3>Convencional</h3><p>Aparelho fixo para correção do posicionamento dos dentes e da mordida, com manutenção periódica.</p></div>
+  <div class="card"><h3>Alinhador estético</h3><p>Placas transparentes e removíveis para alinhar o sorriso com discrição e conforto no dia a dia.</p></div>
+ </div>
+</section>
+
+<div class="jor">
+ <div class="cab"><span class="k">Como costuma ser</span><h2>Do primeiro oi <em>ao sorriso</em></h2></div>
+ <div class="linha"><i></i></div>
+ <div class="trilho">
+  <div class="passo"><b>1</b><h3>Mensagem</h3><p>Você chama no WhatsApp e escolhe o melhor dia.</p></div>
+  <div class="passo"><b>2</b><h3>Avaliação</h3><p>Explicação clara do que precisa ser feito e das opções de tratamento.</p></div>
+  <div class="passo"><b>3</b><h3>Planejamento</h3><p>A escolha entre aparelho convencional e alinhador, de acordo com o seu caso.</p></div>
+  <div class="passo"><b>4</b><h3>Acompanhamento</h3><p>Retornos periódicos para ajustar e acompanhar cada etapa.</p></div>
+ </div>
+</div>
+
+<section class="s">
+ <div class="dr">
+  <img src="img/dr.jpg" alt="Dr. Eurides Estevão" loading="lazy">
+  <div><span class="k">Quem cuida de você</span><h2>Dr. Eurides <em>Estevão</em></h2><p style="margin-top:20px;font-size:18px;color:var(--muted)">Cirurgião-dentista com atuação em clínica geral e tratamentos ortodônticos, unindo planejamento responsável, escuta atenta e atendimento claro para cada paciente.</p></div>
+ </div>
+ <div class="nums">
+  <div><b data-n="5" data-d="1">5,0</b><span>nota no Google</span></div>
+  <div><b data-n="17" data-d="0">17</b><span>avaliações</span></div>
+  <div><b data-n="3" data-d="0">3</b><span>dias de atendimento por semana</span></div>
+ </div>
+</section>
+
+<section class="s ag" id="agendar">
+ <span class="k">Agendamento</span><h2>Escolha e <em>mande pronto</em></h2>
+ <div class="g2">
+  <div>
+   <div class="grupo"><p>O que você quer ver</p><div class="chips" data-k="tipo"><button class="chip">Aparelho convencional</button><button class="chip">Alinhador estético</button><button class="chip">Ainda não sei</button></div></div>
+   <div class="grupo"><p>Dia</p><div class="chips" data-k="dia" id="dias"></div></div>
+   <div class="grupo"><p>Horário preferido</p><div class="chips" data-k="hora" id="horas"></div></div>
+  </div>
+  <div class="resumo">
+   <span class="k" style="color:var(--gold2)">Seu pedido</span>
+   <dl><div><dt>Interesse</dt><dd id="r-tipo">escolha</dd></div><div><dt>Dia</dt><dd id="r-dia">escolha</dd></div><div><dt>Horário</dt><dd id="r-hora">escolha</dd></div></dl>
+   <a class="btn g" id="enviar" aria-disabled="true" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+   <p style="font-size:12px;margin-top:12px;color:#c9cfdd">O consultório confirma o horário pela conversa.</p>
+  </div>
+ </div>
+</section>
+
+<section class="s">
+ <span class="k">Dúvidas</span><h2 style="margin-bottom:30px">Antes de <em>começar</em></h2>
+ <details><summary>Quanto tempo dura o tratamento?</summary><p>Depende de cada caso. A estimativa é explicada na avaliação.</p></details>
+ <details><summary>Alinhador serve para todo mundo?</summary><p>Nem sempre. A avaliação mostra qual opção é indicada para você.</p></details>
+ <details><summary>Quais são os dias de atendimento?</summary><p>Terça e quinta das 9h às 17h, sábado das 9h às 12h.</p></details>
+ <details><summary>Atendem crianças?</summary><p>Sim, há atendimento infantil com cuidado e paciência.</p></details>
+</section>
+
+<section class="s ag">
+ <div class="local">
+  <div>
+   <span class="status" id="status"><i></i><span></span></span>
+   <h2 style="margin:18px 0">Centro de <em>Meriti</em></h2>
+   <p>Av. Nossa Senhora das Graças, 258, sala 105<br>São João de Meriti, RJ</p>
+   <div class="hor" style="margin:22px 0"><div><span>Terça</span><span>9h às 17h</span></div><div><span>Quinta</span><span>9h às 17h</span></div><div><span>Sábado</span><span>9h às 12h</span></div></div>
+   <a class="btn" href="https://wa.me/5521973767467?text=Oi%2C%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20ortodontia" target="_blank" rel="noopener">(21) 97376-7467</a>
+  </div>
+  <iframe title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=Av.%20Nossa%20Senhora%20das%20Gra%C3%A7as%20258%20S%C3%A3o%20Jo%C3%A3o%20de%20Meriti%20RJ&z=16&output=embed"></iframe>
+ </div>
+</section>
+
+<section class="s final"><h2>Vamos ver o seu <em>sorriso?</em></h2><a class="btn g" href="#agendar">Agendar minha avaliação</a></section>
+
+<div class="corte">Daqui para baixo não faz parte do site</div>
+<section class="s">
+ <span class="k">Para o Dr. Estevão</span><h2>Como essa página <em>traz paciente</em></h2>
+ <div class="prop">
+  <div class="card"><h3>Anúncio certo</h3><p>Google e Instagram mostrando ortodontia para quem está perto do consultório.</p></div>
+  <div class="card"><h3>Página focada</h3><p>Quem clica cai direto no assunto, sem se perder entre outros serviços.</p></div>
+  <div class="card"><h3>WhatsApp pronto</h3><p>O paciente já chega dizendo o que quer, o dia e o horário.</p></div>
+ </div>
+ <p style="margin-bottom:24px;color:var(--muted)">A página completa o site que você já tem. Valores e prazos eu explico na conversa.</p>
+ <a class="btn" href="https://wa.me/5521984980723?text=Juan%2C%20vi%20a%20pr%C3%A9via%20de%20ortodontia" target="_blank" rel="noopener">Falar com o Juan</a>
+</section>
+<footer>Responsável técnico: Dr. Eurides Estevão Silva, CRO-RJ CD 49714</footer>
+<a class="zap" href="https://wa.me/5521973767467?text=Oi%2C%20quero%20saber%20sobre%20aparelho" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.600A8.4 8.4 0 1 1 21 11.500z"/></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const pre=$('.pre'),fim=()=>pre.style.display='none';setTimeout(fim,2500);
+// comparador
+$('.comp input').addEventListener('input',e=>$('.comp').style.setProperty('--p',e.target.value+'%'));
+// agendamento
+const sel={},nomes=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const hoje=new Date();
+for(let i=1;i<=21&&$('#dias').children.length<6;i++){
+ const d=new Date(hoje);d.setDate(d.getDate()+i);
+ const md=(d.getMonth()+1)+'-'+d.getDate();
+ if(![2,4,6].includes(d.getDay())||md==='12-24'||md==='12-31'||md==='12-25'||md==='1-1')continue;
+ const b=document.createElement('button');b.className='chip';b.dataset.w=d.getDay();
+ b.textContent=nomes[d.getDay()]+', '+d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});$('#dias').append(b);
+}
+function horas(w){$('#horas').innerHTML=(w==6?['9h','10h','11h']:['9h','10h','11h','13h','14h','15h','16h']).map(h=>'<button class="chip">'+h+'</button>').join('')}
+horas(2);
+document.addEventListener('click',e=>{
+ const c=e.target.closest('.chip');if(!c)return;const g=c.parentElement,k=g.dataset.k;
+ [...g.children].forEach(x=>x.setAttribute('aria-pressed',x===c));sel[k]=c.textContent;$('#r-'+k).textContent=c.textContent;
+ if(k==='dia'){horas(c.dataset.w);delete sel.hora;$('#r-hora').textContent='escolha'}
+ const ok=sel.tipo&&sel.dia&&sel.hora,a=$('#enviar');a.setAttribute('aria-disabled',!ok);
+ if(ok)a.href='https://wa.me/5521973767467?text='+encodeURIComponent('Oi, quero uma avaliação de ortodontia. Interesse: '+sel.tipo+'. Dia: '+sel.dia+' às '+sel.hora);else a.removeAttribute('href');
+});
+// aberto agora
+(()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const h=+p.hour,on=(['Tue','Thu'].includes(p.weekday)&&h>=9&&h<17)||(p.weekday==='Sat'&&h>=9&&h<12);
+$('#status').classList.toggle('on',on);$('#status span').textContent=on?'Aberto agora':'Fechado agora'})();
+// movimento
+if(window.gsap&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ gsap.registerPlugin(ScrollTrigger);
+ if(window.Lenis){const l=new Lenis();l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();l.scrollTo(a.getAttribute('href'),{offset:-90})}))}
+ gsap.timeline().from('.pre img',{scale:.6,opacity:0,duration:.6,ease:'back.out(2)'}).to('.pre',{yPercent:-100,duration:.8,ease:'expo.inOut',onComplete:fim},'+=.25')
+  .from('.ln>span',{yPercent:112,duration:1.2,stagger:.12,ease:'expo.out'},'-=.35').from('.fio path',{strokeDashoffset:1,duration:1.4,stagger:.3},'-=.8');
+ gsap.to('.barra',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+ $$('.foto img').forEach(i=>gsap.fromTo(i,{yPercent:-4},{yPercent:4,ease:'none',scrollTrigger:{trigger:i.parentElement,scrub:true}}));
+ gsap.to('.m1',{xPercent:-25,ease:'none',scrollTrigger:{trigger:'.faixa',scrub:.6}});
+ gsap.fromTo('.m2',{xPercent:-25},{xPercent:0,ease:'none',scrollTrigger:{trigger:'.faixa',scrub:.6}});
+ const f=$('.frase');f.innerHTML=f.textContent.split(' ').map(w=>'<span>'+w+'</span>').join(' ');
+ gsap.fromTo('.frase span',{opacity:.14},{opacity:1,stagger:.1,scrollTrigger:{trigger:f,start:'top 80%',end:'bottom 50%',scrub:true}});
+ const o={v:50};gsap.to(o,{keyframes:[{v:80},{v:25},{v:50}],duration:2.4,ease:'none',scrollTrigger:{trigger:'.comp',start:'top 70%',once:true},onUpdate:()=>$('.comp').style.setProperty('--p',o.v+'%')});
+ gsap.matchMedia().add('(min-width:861px)',()=>{
+  const t=$('.trilho'),d=()=>Math.max(0,t.scrollWidth-innerWidth)+200;
+  const tl=gsap.timeline({scrollTrigger:{trigger:'.jor',start:'top 34px',end:()=>'+='+Math.max(600,d()*1.6),pin:true,scrub:.8,invalidateOnRefresh:true}});
+  tl.to(t,{x:()=>-Math.max(0,t.scrollWidth-innerWidth),ease:'none'},0).fromTo('.linha i',{scaleX:0},{scaleX:1,ease:'none'},0);
+ });
+ $$('.nums b').forEach(b=>{const n={v:0},d=+b.dataset.d;gsap.to(n,{v:+b.dataset.n,duration:1.6,scrollTrigger:{trigger:b,once:true,start:'top 90%'},onUpdate:()=>b.textContent=n.v.toFixed(d).replace('.',',')})});
+ gsap.utils.toArray('.card,.passo,details,.dr img').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:.9,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
+}else fim();
+</script>
+</body>
+</html>
