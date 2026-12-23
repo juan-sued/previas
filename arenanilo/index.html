@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Arena Nilo | Beach tênis, futevôlei, vôlei e funcional em Nilópolis (prévia)</title>
+<meta name="description" content="Beach tênis, futevôlei, vôlei, funcional e funcional kids em Nilópolis.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#0b1f2a;--areia:#f2dcae;--sol:#ff6a2b;--mar:#12b5a5;--off:#fbf6ea}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:Manrope,sans-serif;background:var(--noite);color:var(--off);line-height:1.6}
+h1,h2,h3,.big{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;overflow-wrap:anywhere}
+h2{font-size:clamp(44px,9vw,130px)}
+a{color:inherit}
+.aviso{position:fixed;inset:0 0 auto;height:34px;background:var(--areia);color:var(--noite);font:800 12px/34px Manrope,sans-serif;text-align:center;z-index:30;white-space:nowrap;overflow:hidden}
+.barra{position:fixed;top:34px;left:0;height:4px;width:100%;background:var(--sol);transform:scaleX(0);transform-origin:0 50%;z-index:31}
+nav{position:fixed;top:34px;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px clamp(18px,4vw,48px);background:rgba(11,31,42,.82);backdrop-filter:blur(10px)}
+.marca{font:400 24px Anton,sans-serif;text-transform:uppercase;text-decoration:none}.marca b{color:var(--sol);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:99px;background:var(--sol);color:var(--noite);font:800 14px Manrope,sans-serif;text-decoration:none;border:2px solid var(--sol);cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.o{background:transparent;color:var(--off);border-color:var(--off)}
+.btn[aria-disabled=true]{opacity:.4;pointer-events:none}
+.pre{position:fixed;inset:0;z-index:50;background:var(--sol);display:grid;place-items:center;color:var(--noite);font:400 clamp(60px,16vw,180px) Anton,sans-serif;text-transform:uppercase}
+.hero{min-height:100svh;padding:140px clamp(18px,4vw,60px) 60px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.quadra{position:absolute;right:-8%;top:14%;width:min(620px,80vw);opacity:.28;pointer-events:none}
+.quadra path{fill:none;stroke:var(--areia);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
+.bola{position:absolute;right:14%;top:30%;width:clamp(56px,9vw,120px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffd27a,var(--sol) 60%,#c4441a)}
+h1{font-size:clamp(64px,16vw,240px);position:relative}
+.ln{display:block;overflow:hidden;padding-bottom:.05em}.ln>span{display:block}
+.ln:nth-child(2){color:transparent;-webkit-text-stroke:2px var(--areia)}
+.hero p{max-width:46ch;margin:26px 0;font-size:18px;position:relative}
+.acoes{display:flex;gap:12px;flex-wrap:wrap;position:relative}
+.selo{align-self:flex-start;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 16px;font-size:13px;margin-bottom:22px;position:relative}.selo b{color:var(--areia)}
+.faixa{background:var(--sol);color:var(--noite);padding:18px 0;overflow:hidden;rotate:-1.5deg;scale:1.04}
+.faixa div{white-space:nowrap;font:400 clamp(36px,7vw,90px)/1.15 Anton,sans-serif;text-transform:uppercase}
+.faixa div+div{color:var(--off)}
+section{padding:clamp(80px,11vw,150px) max(20px,calc((100vw - 1180px)/2))}
+.k{font:800 11px Manrope,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--mar);display:block;margin-bottom:14px}
+.frase{font:400 clamp(34px,6vw,82px)/1.12 Anton,sans-serif;text-transform:uppercase}
+.mod{padding-left:0;padding-right:0;overflow:hidden;background:var(--areia);color:var(--noite)}
+.mod .cab{padding:0 max(20px,calc((100vw - 1180px)/2))}
+.trilho{display:flex;gap:22px;padding:40px max(20px,calc((100vw - 1180px)/2)) 0;width:max-content}
+.cartao{width:min(360px,80vw);height:440px;perspective:1000px;cursor:pointer;background:none;border:0;text-align:left;color:inherit;font:inherit}
+.gira{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.cartao[aria-pressed=true] .gira{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:28px;padding:30px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between;background:var(--noite);color:var(--off)}
+.face h3{font-size:52px}.face svg{width:100%;height:170px}
+.face svg *{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.verso{transform:rotateY(180deg);background:var(--sol);color:var(--noite)}
+.verso p{font-size:18px;font-weight:600}
+.cartao:nth-child(2n) .face:not(.verso){background:var(--mar);color:var(--noite)}
+.dica{font:800 12px Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center}
+.nums b{font:400 clamp(60px,14vw,190px)/1 Anton,sans-serif;display:block;color:var(--areia)}
+.monta{background:var(--off);color:var(--noite)}
+.g2{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;margin-top:30px}
+.grupo{margin-bottom:24px}.grupo p{font-weight:800;font-size:13px;margin-bottom:10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:46px;padding:8px 20px;border-radius:99px;border:2px solid var(--noite);background:transparent;font:800 14px Manrope,sans-serif;color:var(--noite);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--noite);color:var(--off)}
+.resumo{background:var(--noite);color:var(--off);border-radius:28px;padding:30px;align-self:start}
+.resumo div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.resumo .btn{width:100%;margin-top:20px}
+.local{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.local iframe{width:100%;min-height:380px;height:100%;border:0;border-radius:28px}
+.hor{margin:24px 0}.hor div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.18);padding:9px 0}
+.hor .hoje{color:var(--areia);font-weight:800}
+.status{display:inline-flex;gap:8px;align-items:center;font-weight:800;margin-bottom:14px}.status i{width:10px;height:10px;border-radius:50%;background:#e06b5a}.status.on i{background:#4bd68a;box-shadow:0 0 0 5px rgba(75,214,138,.2)}
+.final{background:var(--sol);color:var(--noite);text-align:center}.final .btn{background:var(--noite);border-color:var(--noite);color:var(--off);margin-top:30px}
+.corte{background:var(--areia);color:var(--noite);text-align:center;padding:16px;font:800 12px Manrope,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.prop{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:36px 0}
+.prop div{border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:26px}.prop h3{font-size:30px;margin-bottom:10px;color:var(--areia)}
+.zap{position:fixed;right:18px;bottom:18px;z-index:25;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.zap::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:onda 2s infinite}
+@keyframes onda{to{transform:scale(1.7);opacity:0}}
+footer{padding:30px 20px 100px;text-align:center;font-size:12px;opacity:.6}
+:focus-visible{outline:3px solid var(--mar);outline-offset:3px}
+@media(max-width:860px){
+ .aviso{font-size:10px}nav .btn{padding:8px 18px;min-height:40px}
+ .g2,.local,.prop{grid-template-columns:1fr}
+ .trilho{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.cartao{flex:none;scroll-snap-align:center}
+ .quadra{right:-30%;opacity:.18}.bola{right:6%;top:18%}
+ .nums{gap:6px}.nums span{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.pre{display:none}.zap::before{animation:none}.gira{transition:none}}
+</style>
+</head>
+<body>
+<div class="aviso">Prévia feita por Juan Sued para a Arena Nilo</div>
+<div class="barra"></div>
+<div class="pre"><span>Arena Nilo</span></div>
+<nav><a class="marca" href="#topo">Arena <b>Nilo</b></a><a class="btn" href="#monta">Quero treinar</a></nav>
+
+<header class="hero" id="topo">
+ <svg class="quadra" viewBox="0 0 400 520" aria-hidden="true"><path pathLength="1" d="M20 20H380V500H20Z"/><path pathLength="1" d="M20 260H380"/><path pathLength="1" d="M200 20V140M200 380V500"/><path pathLength="1" d="M20 140H380M20 380H380"/></svg>
+ <div class="bola" aria-hidden="true"></div>
+ <div class="selo"><b>★★★★★</b> nota 5,0 no Google</div>
+ <h1><span class="ln"><span>Bora pra</span></span><span class="ln"><span>areia e</span></span><span class="ln"><span>pro treino</span></span></h1>
+ <p>Beach tênis, futevôlei, vôlei, funcional e funcional kids na Estrada General Mena Barreto, em Nilópolis.</p>
+ <div class="acoes"><a class="btn" href="#monta">Escolher minha modalidade</a><a class="btn o" href="#mod">Ver modalidades</a></div>
+</header>
+
+<div class="faixa" aria-hidden="true">
+ <div class="m1">Beach tênis ● Futevôlei ● Vôlei ● Funcional ● Funcional kids ● Beach tênis ● Futevôlei ●</div>
+ <div class="m2">Nilópolis ● Arena Nilo ● Aberta todos os dias ● Nilópolis ● Arena Nilo ● Aberta todos os dias ●</div>
+</div>
+
+<section><p class="frase">Chega de treino parado. Aqui você joga, sua, faz amigo e volta amanhã.</p></section>
+
+<section class="mod" id="mod">
+ <div class="cab"><span class="k" style="color:var(--noite)">Modalidades</span><h2>Escolha o seu jogo</h2><p class="dica">Toque no cartão para virar</p></div>
+ <div class="trilho">
+  <button class="cartao" aria-pressed="false"><span class="gira"><span class="face"><h3>Beach tênis</h3><svg viewBox="0 0 200 160" aria-hidden="true"><ellipse cx="80" cy="60" rx="44" ry="50"/><path d="M105 102l40 46"/><circle cx="160" cy="44" r="14"/></svg><span class="dica">virar</span></span><span class="face verso"><h3>Beach tênis</h3><p>Raquete, areia e ponto rápido. Ótimo pra começar sem experiência em esporte de raquete.</p><span class="dica">voltar</span></span></span></button>
+  <button class="cartao" aria-pressed="false"><span class="gira"><span class="face"><h3>Futevôlei</h3><svg viewBox="0 0 200 160" aria-hidden="true"><circle cx="100" cy="80" r="56"/><path d="M100 24c-26 28-26 84 0 112M46 64c36 12 72 12 108 0M52 112c30-18 66-18 96 0"/></svg><span class="dica">virar</span></span><span class="face verso"><h3>Futevôlei</h3><p>O toque do futebol com a rede do vôlei. Coordenação, equilíbrio e muita resenha.</p><span class="dica">voltar</span></span></span></button>
+  <button class="cartao" aria-pressed="false"><span class="gira"><span class="face"><h3>Vôlei</h3><svg viewBox="0 0 200 160" aria-hidden="true"><path d="M20 30v110M180 30v110M20 40h160M20 90h160M60 40v50M100 40v50M140 40v50"/><circle cx="120" cy="20" r="12"/></svg><span class="dica">virar</span></span><span class="face verso"><h3>Vôlei</h3><p>Jogo em equipe pra quem quer se mexer e aprender junto.</p><span class="dica">voltar</span></span></span></button>
+  <button class="cartao" aria-pressed="false"><span class="gira"><span class="face"><h3>Funcional</h3><svg viewBox="0 0 200 160" aria-hidden="true"><path d="M40 80h120M40 50v60M24 62v36M160 50v60M176 62v36"/></svg><span class="dica">virar</span></span><span class="face verso"><h3>Funcional</h3><p>Força e fôlego com o corpo em movimento, no seu ritmo.</p><span class="dica">voltar</span></span></span></button>
+  <button class="cartao" aria-pressed="false"><span class="gira"><span class="face"><h3>Funcional kids</h3><svg viewBox="0 0 200 160" aria-hidden="true"><circle cx="100" cy="36" r="18"/><path d="M100 56v46M100 68l-36-22M100 68l36-22M100 102l-28 40M100 102l28 40"/></svg><span class="dica">virar</span></span><span class="face verso"><h3>Funcional kids</h3><p>Movimento e brincadeira pra criançada gastar energia com acompanhamento.</p><span class="dica">voltar</span></span></span></button>
+ </div>
+</section>
+
+<section>
+ <div class="nums">
+  <div><b data-n="5">5</b><span>modalidades</span></div>
+  <div><b data-n="7">7</b><span>dias aberta na semana</span></div>
+  <div><b data-n="6">6</b><span>da manhã já abre em dia útil</span></div>
+ </div>
+</section>
+
+<section class="monta" id="monta">
+ <span class="k">Monte o seu</span><h2>Chega junto</h2>
+ <div class="g2">
+  <div>
+   <div class="grupo"><p>Modalidade</p><div class="chips" data-k="mod"><button class="chip">Beach tênis</button><button class="chip">Futevôlei</button><button class="chip">Vôlei</button><button class="chip">Funcional</button><button class="chip">Funcional kids</button></div></div>
+   <div class="grupo"><p>Pra quem</p><div class="chips" data-k="quem"><button class="chip">Pra mim</button><button class="chip">Pra meu filho</button><button class="chip">Pra um grupo</button></div></div>
+   <div class="grupo"><p>Melhor período</p><div class="chips" data-k="per"><button class="chip">Manhã</button><button class="chip">Tarde</button><button class="chip">Noite</button><button class="chip">Fim de semana</button></div></div>
+  </div>
+  <div class="resumo">
+   <div><span>Modalidade</span><b id="r-mod">escolha</b></div><div><span>Pra quem</span><b id="r-quem">escolha</b></div><div><span>Período</span><b id="r-per">escolha</b></div>
+   <a class="btn" id="enviar" aria-disabled="true" target="_blank" rel="noopener">Mandar no WhatsApp</a>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="local">
+  <div>
+   <span class="status" id="status"><i></i><span></span></span>
+   <h2>Cola aqui</h2>
+   <p style="margin-top:16px">Estrada General Mena Barreto, 288<br>Nilópolis, RJ</p>
+   <div class="hor" id="hor">
+    <div data-d="1"><span>Segunda</span><span>6h às 22h30</span></div><div data-d="2"><span>Terça</span><span>6h às 23h</span></div><div data-d="3"><span>Quarta</span><span>6h às 23h</span></div><div data-d="4"><span>Quinta</span><span>6h às 23h</span></div><div data-d="5"><span>Sexta</span><span>6h às 23h</span></div><div data-d="6"><span>Sábado</span><span>10h às 15h</span></div><div data-d="0"><span>Domingo</span><span>10h às 14h</span></div>
+   </div>
+   <a class="btn" href="https://wa.me/5521996414683?text=Oi%2C%20quero%20conhecer%20a%20Arena%20Nilo" target="_blank" rel="noopener">Chamar a Arena</a>
+  </div>
+  <iframe title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=Estr.%20Gen.%20Mena%20Barreto%20288%20Nil%C3%B3polis%20RJ&z=16&output=embed"></iframe>
+ </div>
+</section>
+
+<section class="final"><h2>Seu próximo ponto é aqui</h2><a class="btn" href="#monta">Escolher minha modalidade</a></section>
+
+<div class="corte">Daqui para baixo não faz parte do site</div>
+<section>
+ <span class="k">Para a Arena Nilo</span><h2>Mais alunos no WhatsApp</h2>
+ <div class="prop">
+  <div><h3>Aluno decide na hora</h3><p>Vê modalidades, horários e endereço sem precisar perguntar.</p></div>
+  <div><h3>Mensagem pronta</h3><p>Ele já chega dizendo o que quer jogar e quando.</p></div>
+  <div><h3>Com a cara de vocês</h3><p>Entram a logo, as fotos das quadras, os valores e a grade de aulas.</p></div>
+ </div>
+ <p style="margin-bottom:24px">Os textos das modalidades são sugestão e mudam como vocês quiserem.</p>
+ <a class="btn" href="https://wa.me/5521984980723?text=Juan%2C%20vi%20a%20pr%C3%A9via%20da%20Arena%20Nilo" target="_blank" rel="noopener">Falar com o Juan</a>
+</section>
+<footer>Arena Nilo · Nilópolis</footer>
+<a class="zap" href="https://wa.me/5521996414683?text=Oi%2C%20quero%20conhecer%20a%20Arena%20Nilo" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const pre=$('.pre'),fim=()=>pre.style.display='none';setTimeout(fim,2500);
+$$('.cartao').forEach(c=>c.addEventListener('click',()=>c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true')));
+const sel={};
+$$('.chip').forEach(c=>c.addEventListener('click',()=>{const g=c.parentElement,k=g.dataset.k;[...g.children].forEach(x=>x.setAttribute('aria-pressed',x===c));sel[k]=c.textContent;$('#r-'+k).textContent=c.textContent;
+ if(sel.mod&&sel.quem&&sel.per){const a=$('#enviar');a.setAttribute('aria-disabled','false');a.href='https://wa.me/5521996414683?text='+encodeURIComponent('Oi, quero saber sobre '+sel.mod+'. '+sel.quem+', período: '+sel.per)}}));
+(()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),h=+p.hour+p.minute/60,[a,f]=[[10,14],[6,22.5],[6,23],[6,23],[6,23],[6,23],[10,15]][d],on=h>=a&&h<f;
+$('#status').classList.toggle('on',on);$('#status span').textContent=on?'Aberta agora':'Fechada agora';$('#hor [data-d="'+d+'"]').classList.add('hoje')})();
+if(window.gsap&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ gsap.registerPlugin(ScrollTrigger);
+ if(window.Lenis){const l=new Lenis();l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();l.scrollTo(a.getAttribute('href'),{offset:-90})}))}
+ gsap.timeline().from('.pre span',{scale:.5,opacity:0,duration:.6,ease:'back.out(2)'}).to('.pre',{yPercent:-100,duration:.8,ease:'expo.inOut',onComplete:fim},'+=.25')
+  .from('.ln>span',{yPercent:112,duration:1.1,stagger:.12,ease:'expo.out'},'-=.3').from('.quadra path',{strokeDashoffset:1,duration:1.4,stagger:.2},'-=.9')
+  .from('.bola',{y:-300,duration:1.4,ease:'bounce.out'},'-=1.2');
+ gsap.to('.bola',{y:40,rotate:200,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.to('.barra',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+ gsap.to('.m1',{xPercent:-22,ease:'none',scrollTrigger:{trigger:'.faixa',scrub:.6}});
+ gsap.fromTo('.m2',{xPercent:-22},{xPercent:0,ease:'none',scrollTrigger:{trigger:'.faixa',scrub:.6}});
+ const f=$('.frase');f.innerHTML=f.textContent.split(' ').map(w=>'<span>'+w+'</span>').join(' ');
+ gsap.fromTo('.frase span',{opacity:.14},{opacity:1,stagger:.1,scrollTrigger:{trigger:f,start:'top 80%',end:'bottom 50%',scrub:true}});
+ gsap.matchMedia().add('(min-width:861px)',()=>{const t=$('.trilho'),d=()=>Math.max(0,t.scrollWidth-innerWidth);
+  gsap.to(t,{x:()=>-d(),ease:'none',scrollTrigger:{trigger:'.mod',start:'top 34px',end:()=>'+='+Math.max(500,d()*1.5),pin:true,scrub:.8,invalidateOnRefresh:true}})});
+ $$('.nums b').forEach(b=>{const o={v:0};gsap.to(o,{v:+b.dataset.n,duration:1.4,scrollTrigger:{trigger:b,once:true,start:'top 90%'},onUpdate:()=>b.textContent=Math.round(o.v)})});
+ $$('.prop div,.resumo').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:.9,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
+}else fim();
+</script>
+</body>
+</html>
