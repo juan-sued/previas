@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Academia Thor Arena Fitness | Musculação, funcional, jump e step no Divino, Duque de Caxias</title>
+<meta name="description" content="Musculação, funcional, jump e step no Divino, Duque de Caxias. Fale pelo WhatsApp e marque sua visita.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--r:#ec2024;--r2:#ff5a4d;--bg:#0c0a0b;--bg2:#151112;--ink:#f6f2ef;--mut:#aca3a2;--ln:rgba(255,255,255,.11)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip;background:var(--bg);color:var(--ink);font:400 17px/1.55 Barlow,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.d{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:-.005em;overflow-wrap:anywhere}
+h2{font-size:clamp(44px,7.4vw,104px)}
+h2 em,h1 em{color:var(--r);font-style:italic}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:clamp(80px,10vw,140px) 0;position:relative}
+.lab{font:700 13px Barlow;letter-spacing:.28em;text-transform:uppercase;color:var(--r2);margin-bottom:18px}
+.sub{color:var(--mut);max-width:520px;margin-top:18px}
+.bar{position:fixed;inset:0 0 auto 0;height:34px;z-index:60;background:var(--r);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 10px;white-space:nowrap;overflow:hidden}
+.bar b{font-weight:700}
+.prog{position:fixed;top:34px;left:0;height:3px;width:100%;background:var(--ink);transform-origin:0 0;transform:scaleX(0);z-index:61}
+nav{position:fixed;top:37px;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;background:linear-gradient(rgba(12,10,11,.92),rgba(12,10,11,0))}
+.mark{display:flex;align-items:center;gap:12px}
+.mark img{width:48px;height:48px;border-radius:12px}
+.mark span{font:800 22px 'Barlow Condensed';text-transform:uppercase;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:4px;font-weight:700;background:var(--r);color:#fff;border:1px solid var(--r);position:relative;overflow:hidden;cursor:pointer;font-family:Barlow;font-size:16px}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.4),transparent 65%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover::before{transform:translateX(120%)}
+.btn.g{background:transparent;border-color:rgba(255,255,255,.4)}
+.btn[aria-disabled=true]{opacity:.4;pointer-events:none}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding:150px 0 64px;overflow:hidden}
+.hbg{position:absolute;inset:-6% 0;background:url(img/g1.jpg) center 62%/cover;filter:saturate(.75) contrast(1.12)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(12,10,11,.94) 18%,rgba(12,10,11,.55) 60%,rgba(236,32,36,.28)),linear-gradient(0deg,var(--bg),transparent 45%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.pill{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--ln);background:rgba(0,0,0,.45);padding:9px 16px;border-radius:99px;font-size:15px;margin-bottom:22px}
+.pill b{color:#ffc44d;letter-spacing:2px}
+h1{font-size:clamp(62px,12.5vw,178px)}
+.ln{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.1em}
+.ln>span{display:block}
+.hero p{max-width:470px;margin:22px 0 30px;font-size:19px}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.bolt{position:absolute;right:4%;top:14%;width:min(26vw,330px);z-index:1;pointer-events:none;opacity:.85}
+.bolt path{fill:none;stroke:var(--r);stroke-width:3;stroke-dasharray:1;stroke-linejoin:round}
+/* marquee */
+.mq{padding:34px 0;border-block:1px solid var(--ln);overflow:hidden}
+.mq div{display:flex;width:max-content;font:italic 800 clamp(48px,8vw,110px)/1.05 'Barlow Condensed';text-transform:uppercase;white-space:nowrap}
+.mq div span{padding-right:.5em}
+.mq .o{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.45)}
+.mq .f{color:var(--r)}
+.say{font:800 clamp(38px,6vw,84px)/1.02 'Barlow Condensed';text-transform:uppercase;max-width:1050px}
+.w{display:inline-block}
+/* track */
+.trk{padding:90px 0;overflow:hidden}
+.cards{display:flex;gap:20px;padding:40px max(24px,calc((100vw - 1192px)/2)) 6px;width:max-content}
+.card{width:min(74vw,400px);height:min(62vh,540px);border-radius:14px;border:1px solid var(--ln);position:relative;overflow:hidden;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;flex:none;background:var(--bg2)}
+.card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s}
+.card:hover>img{transform:scale(1.1)}
+.card.t{background:radial-gradient(120% 80% at 100% 0,rgba(236,32,36,.55),transparent 60%),var(--bg2)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,6,7,.95) 8%,transparent 68%)}
+.card>*:not(img){position:relative;z-index:1}
+.card .n{position:absolute;top:18px;left:24px;font:800 20px 'Barlow Condensed';color:#fff;z-index:2}
+.card h3{font-size:54px;margin-bottom:10px}
+.card a{margin-top:16px;font-weight:700;color:var(--r2)}
+/* nums */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ln);margin-top:50px}
+.num{padding:34px 8px 0}
+.num strong{display:block;font:800 clamp(58px,8vw,116px)/1 'Barlow Condensed';color:var(--r)}
+.num span{color:var(--mut)}
+/* journey */
+.path{position:relative;margin-top:60px;padding-left:64px}
+.path svg{position:absolute;left:12px;top:0;width:24px;height:100%}
+.path line{stroke:var(--r);stroke-width:3;stroke-dasharray:1}
+.step{padding:0 0 56px;position:relative}
+.step::before{content:"";position:absolute;left:-49px;top:10px;width:18px;height:18px;background:var(--bg);border:3px solid var(--r);transform:rotate(45deg)}
+.step h3{font-size:clamp(32px,4vw,50px);margin-bottom:8px}
+.step p{color:var(--mut);max-width:520px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.ph{border-radius:14px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.sticky{position:sticky;top:120px}
+/* agenda */
+.ag{display:grid;grid-template-columns:1.35fr 1fr;gap:30px;margin-top:44px}
+.ag h4{font:700 13px Barlow;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.chip{min-height:46px;padding:0 18px;border-radius:4px;border:1px solid var(--ln);background:var(--bg2);color:var(--ink);font:500 15px Barlow;cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.chip:hover{transform:translateY(-2px);border-color:var(--r)}
+.chip[aria-pressed=true]{background:var(--r);border-color:var(--r);font-weight:700}
+.chip:disabled{opacity:.3;text-decoration:line-through;cursor:default;transform:none}
+.sum{border:1px solid var(--r);border-radius:14px;padding:30px;background:linear-gradient(160deg,#241213,var(--bg2));align-self:start;position:sticky;top:110px}
+.sum .d{font-size:36px;margin-bottom:18px}
+.sum dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin-bottom:24px}
+.sum dt{color:var(--mut)}
+.sum dd{font-weight:700;text-align:right}
+.sum .btn{width:100%}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.ig a{aspect-ratio:4/5;overflow:hidden;border-radius:10px}
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s}
+.ig a:hover img{transform:scale(1.1)}
+.hrs{list-style:none;border-top:1px solid var(--ln)}
+.hrs li{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--ln);color:var(--mut)}
+.hrs li.today{color:var(--ink);font-weight:700}
+.st{display:inline-flex;gap:10px;align-items:center;margin:20px 0;font-weight:700}
+.st i{width:11px;height:11px;border-radius:50%;background:#3ddc75;animation:p 1.6s infinite}
+.st.off i{background:var(--r)}
+@keyframes p{50%{box-shadow:0 0 0 8px rgba(255,255,255,0);opacity:.5}}
+.end{text-align:center;background:var(--r);color:#fff}
+.end h2 em{color:#0c0a0b}
+.end .btn{background:#0c0a0b;border-color:#0c0a0b;margin-top:34px}
+footer{padding:30px 24px;text-align:center;color:var(--mut);font-size:14px}
+.cut{border-top:2px dashed var(--r);text-align:center;padding:22px;font:700 13px Barlow;letter-spacing:.2em;text-transform:uppercase;color:var(--r2)}
+.own{background:var(--bg2)}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:40px 0}
+.four div{border:1px solid var(--ln);border-radius:12px;padding:24px}
+.four b{display:block;font:800 26px 'Barlow Condensed';text-transform:uppercase;margin-bottom:8px}
+.four p,.price li,details p{color:var(--mut);font-size:15px}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:30px;border:1px solid var(--r);border-radius:14px;padding:34px}
+.price strong{font:800 clamp(64px,8vw,100px)/1 'Barlow Condensed';display:block}
+.price ul{padding-left:20px}
+details{border-bottom:1px solid var(--ln);padding:18px 0}
+summary{cursor:pointer;font-weight:700}
+details p{padding-top:10px}
+.float{position:fixed;right:18px;bottom:18px;z-index:55;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;animation:wp 2s infinite}
+@keyframes wp{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+.pre{position:fixed;inset:0;z-index:90;background:var(--bg);display:grid;place-items:center}
+.pre img{width:150px;border-radius:24px}
+.pre i{display:block;height:4px;background:var(--r);margin-top:18px;transform-origin:0 0}
+@media(max-width:860px){
+.hero{padding-bottom:96px}.hbg{background-position:60% 50%}
+.bolt{opacity:.3;right:-4%;width:52vw}
+nav .btn{min-height:44px;padding:0 16px}.mark span{font-size:18px}
+.bar span{display:none}
+.row .btn{width:100%}
+.cards{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 24px}
+.card{scroll-snap-align:start;width:80vw;height:440px}
+.nums,.four{grid-template-columns:1fr 1fr}
+.split,.ag,.price{grid-template-columns:1fr}
+.sticky,.sum{position:static}
+.ig{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bar"><b>thorarenafitness.com.br</b> <span>· prévia feita por Juan Sued, role até a proposta no final</span></div>
+<div class="prog"></div>
+<div class="pre"><div><img src="img/logo.jpg" alt=""><i></i></div></div>
+<nav>
+ <a class="mark" href="#topo"><img src="img/logo.jpg" alt="Logo Academia Thor Arena Fitness"><span>Thor Arena<br>Fitness</span></a>
+ <a class="btn" href="#agenda">Marcar visita</a>
+</nav>
+
+<header class="hero" id="topo">
+ <div class="hbg" role="img" aria-label="Salão de musculação da Thor Arena"></div>
+ <svg class="bolt" viewBox="0 0 200 360" aria-hidden="true">
+  <path pathLength="1" d="M130 8 L30 196 L96 196 L62 352 L178 138 L108 138 Z"/>
+  <path pathLength="1" d="M150 34 L66 188 M168 160 L96 292" style="opacity:.45"/>
+ </svg>
+ <div class="wrap">
+  <div class="pill"><b>★★★★★</b> 4,5 no Google · 231 avaliações</div>
+  <h1><span class="ln"><span>Sua força</span></span><span class="ln"><span>começa <em>aqui</em></span></span></h1>
+  <p>Musculação, funcional, jump e step no Divino, em Duque de Caxias. De segunda a sexta das 6h às 22h.</p>
+  <div class="row">
+   <a class="btn" href="https://wa.me/5521983159611?text=Ol%C3%A1!%20Quero%20come%C3%A7ar%20a%20treinar%20na%20Thor%20Arena" target="_blank" rel="noopener">Quero começar a treinar</a>
+   <a class="btn g" href="#modalidades">Ver modalidades</a>
+  </div>
+ </div>
+</header>
+
+<div class="mq" aria-label="Musculação, funcional, jump, step e corrida">
+ <div class="m1 o"><span>Musculação · Funcional · Jump · Step · Corrida ·</span><span>Musculação · Funcional · Jump · Step · Corrida ·</span></div>
+ <div class="m2 f"><span>Divino · Duque de Caxias · Vem pra Thor ·</span><span>Divino · Duque de Caxias · Vem pra Thor ·</span></div>
+</div>
+
+<section><div class="wrap">
+ <p class="say" id="say">Aqui ninguém treina sozinho. Tem equipe perto, turma animada e um motivo pra voltar amanhã.</p>
+</div></section>
+
+<section class="trk" id="modalidades">
+ <div class="wrap"><p class="lab">Modalidades</p><h2>Escolha o seu <em>treino</em></h2></div>
+ <div class="cards">
+  <article class="card"><span class="n">01</span><img src="img/g1.jpg" alt="Aparelhos de musculação da academia"><h3>Musculação</h3><p>Salão amplo com aparelhos e pesos livres.</p><a href="https://wa.me/5521983159611?text=Quero%20saber%20sobre%20a%20muscula%C3%A7%C3%A3o" target="_blank" rel="noopener">Perguntar no WhatsApp →</a></article>
+  <article class="card"><span class="n">02</span><img src="img/f4.jpg" alt="Turma reunida depois da aula"><h3>Funcional</h3><p>Treino em grupo para ganhar fôlego e disposição.</p><a href="https://wa.me/5521983159611?text=Quero%20saber%20sobre%20o%20funcional" target="_blank" rel="noopener">Perguntar no WhatsApp →</a></article>
+  <article class="card t"><span class="n">03</span><h3>Jump</h3><p>Aula no mini trampolim, com música e muita energia.</p><a href="https://wa.me/5521983159611?text=Quero%20saber%20sobre%20o%20jump" target="_blank" rel="noopener">Ver horários das aulas →</a></article>
+  <article class="card t"><span class="n">04</span><h3>Step</h3><p>Ritmo, coordenação e pernas trabalhando.</p><a href="https://wa.me/5521983159611?text=Quero%20saber%20sobre%20o%20step" target="_blank" rel="noopener">Ver horários das aulas →</a></article>
+  <article class="card"><span class="n">05</span><img src="img/f3.jpg" alt="Camiseta da Linha Treino Thor"><h3>Linha treino</h3><p>A camisa da Thor para treinar vestindo o time.</p><a href="https://wa.me/5521983159611?text=Quero%20saber%20da%20Linha%20Treino" target="_blank" rel="noopener">Quero a minha →</a></article>
+ </div>
+</section>
+
+<section><div class="wrap">
+ <p class="lab">Quem treina aqui</p><h2>Uma academia que a <em>região</em> conhece</h2>
+ <div class="nums">
+  <div class="num"><strong data-n="4.5" data-d="1">4,5</strong><span>nota no Google</span></div>
+  <div class="num"><strong data-n="231">231</strong><span>avaliações</span></div>
+  <div class="num"><strong data-n="62" data-s=" mil">62 mil</strong><span>seguidores no Instagram</span></div>
+  <div class="num"><strong data-n="16" data-s="h">16h</strong><span>abertas por dia útil</span></div>
+ </div>
+</div></section>
+
+<section><div class="wrap split">
+ <div class="sticky"><div class="ph"><img class="px" src="img/f4.jpg" alt="Alunas e professor na sala de aula da Thor" loading="lazy"></div></div>
+ <div>
+  <p class="lab">Do primeiro dia em diante</p><h2>Como é <em>começar</em></h2>
+  <div class="path">
+   <svg preserveAspectRatio="none" viewBox="0 0 24 100" aria-hidden="true"><line x1="12" y1="0" x2="12" y2="100" pathLength="1" vector-effect="non-scaling-stroke"/></svg>
+   <div class="step"><h3>Chama no WhatsApp</h3><p>Tire a dúvida de horário, plano e modalidade sem sair de casa.</p></div>
+   <div class="step"><h3>Venha conhecer</h3><p>Veja o salão, os aparelhos e a sala de aula antes de decidir.</p></div>
+   <div class="step"><h3>Escolha o treino</h3><p>Musculação, funcional, jump ou step, do jeito que cabe no seu dia.</p></div>
+   <div class="step"><h3>Entre pro time</h3><p>Aulas, eventos e corridas com a turma da Thor.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="agenda"><div class="wrap">
+ <p class="lab">Leva 20 segundos</p><h2>Marque sua <em>visita</em></h2>
+ <p class="sub">Escolha e o pedido chega pronto no WhatsApp da academia.</p>
+ <div class="ag">
+  <div>
+   <h4>O que te interessa</h4><div class="chips" id="cm"></div>
+   <h4>Dia</h4><div class="chips" id="cd"></div>
+   <h4>Horário</h4><div class="chips" id="ch"><span class="sub" style="margin:0">Escolha o dia primeiro</span></div>
+  </div>
+  <aside class="sum">
+   <p class="d">Sua visita</p>
+   <dl><dt>Treino</dt><dd id="rm">–</dd><dt>Dia</dt><dd id="rd">–</dd><dt>Horário</dt><dd id="rh">–</dd></dl>
+   <a class="btn" id="go" aria-disabled="true" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </aside>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <p class="lab">Instagram</p><h2>Vem ver a <em>Thor</em></h2>
+ <div class="ig">
+  <a href="https://www.instagram.com/academiathorarenafitness/" target="_blank" rel="noopener"><img src="img/f4.jpg" alt="Turma da Thor" loading="lazy"></a>
+  <a href="https://www.instagram.com/academiathorarenafitness/" target="_blank" rel="noopener"><img src="img/f6.jpg" alt="Aluno no salão de musculação" loading="lazy"></a>
+  <a href="https://www.instagram.com/academiathorarenafitness/" target="_blank" rel="noopener"><img src="img/f3.jpg" alt="Linha Treino Thor" loading="lazy"></a>
+  <a href="https://www.instagram.com/academiathorarenafitness/" target="_blank" rel="noopener"><img src="img/g1.jpg" alt="Salão da academia" loading="lazy"></a>
+ </div>
+</div></section>
+
+<section><div class="wrap split">
+ <div>
+  <p class="lab">Onde estamos</p><h2>No coração do <em>Divino</em></h2>
+  <p class="sub">R. Nossa Senhora das Graças, lote 7, quadra 5, Divino, Duque de Caxias (RJ)</p>
+  <div class="st" id="st"><i></i><span></span></div>
+  <div class="row"><a class="btn" href="https://wa.me/5521983159611" target="_blank" rel="noopener">(21) 98315-9611</a><a class="btn g" href="https://maps.google.com/?cid=12407929942943272672" target="_blank" rel="noopener">Abrir no mapa</a></div>
+ </div>
+ <ul class="hrs" id="hrs">
+  <li data-d="1"><span>Segunda</span><span>6h às 22h</span></li><li data-d="2"><span>Terça</span><span>6h às 22h</span></li><li data-d="3"><span>Quarta</span><span>6h às 22h</span></li><li data-d="4"><span>Quinta</span><span>6h às 22h</span></li><li data-d="5"><span>Sexta</span><span>6h às 22h</span></li><li data-d="6"><span>Sábado</span><span>7h às 12h</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+ </ul>
+</div></section>
+
+<section class="end"><div class="wrap">
+ <h2>Amanhã você vai querer<br>ter começado <em>hoje</em></h2>
+ <a class="btn" href="https://wa.me/5521983159611?text=Quero%20come%C3%A7ar%20a%20treinar" target="_blank" rel="noopener">Falar com a Thor Arena</a>
+</div></section>
+<footer>Academia Thor Arena Fitness · Duque de Caxias</footer>
+
+<div class="cut">Daqui para baixo não faz parte do site. É a proposta para o responsável</div>
+<section class="own"><div class="wrap">
+ <p class="lab">Para a Thor Arena</p><h2>O que essa página <em>faz por você</em></h2>
+ <div class="four">
+  <div><b>Aparece</b><p>Um endereço próprio para colocar no perfil do Google e no Instagram.</p></div>
+  <div><b>Responde</b><p>Horários, endereço e modalidades sempre à mão, sem você repetir.</p></div>
+  <div><b>Traz conversa</b><p>Botão de WhatsApp em todas as telas, com a mensagem pronta.</p></div>
+  <div><b>Mostra o espaço</b><p>Suas fotos e sua marca, do jeito da Thor.</p></div>
+ </div>
+ <div class="price">
+  <div><p class="lab">Promoção de Natal, até 31/12</p><strong>R$ 197</strong><p>para colocar no ar, já com o 1º mês<br>depois R$ 79 por mês, mínimo de 6 meses</p>
+  <p style="margin-top:22px"><a class="btn" href="https://wa.me/5521984980723?text=Juan%2C%20quero%20a%20p%C3%A1gina%20da%20Thor" target="_blank" rel="noopener">Quero no ar</a></p></div>
+  <ul><li>Página com suas fotos e textos ajustados com você</li><li>Botão de WhatsApp e pedido de visita</li><li>Hospedagem e pequenos ajustes na mensalidade</li><li>Publicação no seu domínio, se tiver</li></ul>
+ </div>
+ <div style="margin-top:36px">
+  <details><summary>Como funciona o pedido de visita?</summary><p>A pessoa escolhe treino, dia e horário e a mensagem chega pronta no WhatsApp da academia. Vocês confirmam por lá.</p></details>
+  <details><summary>Posso trocar fotos, preços e horários?</summary><p>Sim, é só me mandar. Pequenos ajustes estão na mensalidade.</p></details>
+  <details><summary>Tem as fotos certas da academia?</summary><p>Usei o que está no Instagram e no Google. Fotos novas das aulas de jump e step deixam a página ainda melhor.</p></details>
+ </div>
+</div></section>
+
+<a class="float" href="https://wa.me/5521983159611?text=Ol%C3%A1!%20Vim%20pelo%20site" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.200z"/></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+/* agenda e horários */
+var DN=['dom','seg','ter','qua','qui','sex','sáb'],sel={};
+function faixa(d){return d===0?null:d===6?[7,12]:[6,22]}
+var now=new Date(),f=faixa(now.getDay()),ab=f&&now.getHours()>=f[0]&&now.getHours()<f[1];
+$('#st span').textContent=ab?'Aberto agora, fecha às '+f[1]+'h':'Fechado agora, chame no WhatsApp';
+if(!ab)$('#st').classList.add('off');
+var li=$('#hrs li[data-d="'+now.getDay()+'"]');if(li)li.classList.add('today');
+function chip(box,txt,fn,off){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=txt;b.disabled=!!off;b.setAttribute('aria-pressed','false');
+ b.onclick=function(){$$('#'+box+' .chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');fn();upd()};$('#'+box).appendChild(b)}
+function upd(){$('#rm').textContent=sel.m||'–';$('#rd').textContent=sel.d||'–';$('#rh').textContent=sel.h||'–';
+ var ok=sel.m&&sel.d&&sel.h;$('#go').setAttribute('aria-disabled',!ok);
+ if(ok)$('#go').href='https://wa.me/5521983159611?text='+encodeURIComponent('Olá! Quero conhecer a Thor Arena: '+sel.m+', '+sel.d+' às '+sel.h)}
+['Musculação','Funcional','Jump','Step'].forEach(function(m){chip('cm',m,function(){sel.m=m})});
+for(var i=0;i<8;i++){(function(i){var d=new Date();d.setDate(d.getDate()+i);var h=faixa(d.getDay()),
+ rot=DN[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0'),
+ feriado=(d.getMonth()===11&&d.getDate()===25)||(d.getMonth()===0&&d.getDate()===1),
+ slots=[];if(h&&!feriado)for(var x=h[0];x<h[1];x+=2)if(i>0||x>d.getHours())slots.push(x+'h');
+ chip('cd',rot,function(){sel.d=rot;sel.h=null;$('#ch').innerHTML='';slots.forEach(function(s){chip('ch',s,function(){sel.h=s})})},!slots.length)})(i)}
+
+var pre=$('.pre');
+if(!window.gsap){pre.remove();return}
+gsap.registerPlugin(ScrollTrigger);
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(calm){pre.remove();return}
+if(window.Lenis){var l=new Lenis();l.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){l.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+ $$('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();l.scrollTo(a.getAttribute('href'),{offset:-60})})})}
+gsap.timeline()
+ .from('.pre img',{scale:.6,opacity:0,duration:.6,ease:'back.out(1.6)'})
+ .from('.pre i',{scaleX:0,duration:.7,ease:'power2.inOut'},'-=.2')
+ .to(pre,{yPercent:-100,duration:.8,ease:'expo.inOut',onComplete:function(){pre.remove()}})
+ .from('.ln>span',{yPercent:112,duration:1.2,stagger:.12,ease:'expo.out'},'-=.35')
+ .from('.hero .pill,.hero p,.hero .row',{y:30,opacity:0,stagger:.1,duration:.8},'-=.9')
+ .from('.bolt path',{strokeDashoffset:1,duration:1.6,stagger:.2,ease:'power2.inOut'},'-=1');
+gsap.to('.prog',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+gsap.to('.hbg',{yPercent:9,scale:1.08,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.fromTo('.m1',{xPercent:0},{xPercent:-30,ease:'none',scrollTrigger:{trigger:'.mq',scrub:.6}});
+gsap.fromTo('.m2',{xPercent:-30},{xPercent:0,ease:'none',scrollTrigger:{trigger:'.mq',scrub:.6}});
+var say=$('#say');say.innerHTML=say.textContent.trim().split(' ').map(function(w){return '<span class="w">'+w+'</span>'}).join(' ');
+gsap.fromTo('#say .w',{opacity:.12},{opacity:1,stagger:.1,ease:'none',scrollTrigger:{trigger:say,start:'top 80%',end:'bottom 45%',scrub:true}});
+$$('h2').forEach(function(h){gsap.from(h,{y:60,opacity:0,duration:1,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 88%',once:true}})});
+gsap.matchMedia().add('(min-width:861px)',function(){var c=$('.cards'),dist=function(){return c.scrollWidth-innerWidth};
+ gsap.to(c,{x:function(){return -dist()},ease:'none',scrollTrigger:{trigger:'.trk',start:'center center',end:function(){return '+='+dist()},pin:true,scrub:.8,invalidateOnRefresh:true}})});
+$$('.num strong').forEach(function(el){var o={v:0},n=+el.dataset.n,d=+(el.dataset.d||0),s=el.dataset.s||'';
+ ScrollTrigger.create({trigger:el,start:'top 88%',once:true,onEnter:function(){gsap.to(o,{v:n,duration:1.8,ease:'power3.out',onUpdate:function(){el.textContent=o.v.toFixed(d).replace('.',',')+s}})}})});
+gsap.from('.path line',{strokeDashoffset:1,ease:'none',scrollTrigger:{trigger:'.path',start:'top 75%',end:'bottom 60%',scrub:true}});
+gsap.fromTo('.px',{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:'.ph',start:'top bottom',end:'bottom top',scrub:true}});
+gsap.from('.ig a,.four div',{y:60,opacity:0,stagger:.08,duration:.9,ease:'expo.out',scrollTrigger:{trigger:'.ig',start:'top 88%',once:true}});
+addEventListener('load',function(){ScrollTrigger.refresh()});
+})();
+</script>
+</body>
+</html>
