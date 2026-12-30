@@ -13,3 +13,5 @@ Toda prévia criada entra aqui mesmo que o lead não compre (decisão do Juan, 1
 | arenanilo | Arena Nilo (#1160) | arena de areia e funcional | https://juan-sued.github.io/previas/arenanilo/ | 23/12/2026 | prévia enviada (sem fotos deles ainda) | E (tipografia gigante + marquee + cartões que viram) |
 | thorarena | Academia Thor Arena Fitness (#744) | academia | https://juan-sued.github.io/previas/thorarena/ | 24/12/2026 | prévia enviada | C (foto em tela cheia); refs de direção: Equinox, F45, The Climbing Hangar (não abertas) |
 | ateliecosturart | Ateliê Costura'art Lomax (amigo do motoclube; só hospedagem e domínio) | ateliê de costura | https://juan-sued.github.io/previas/ateliecosturart/ | 30/12/2026 | prévia e print enviados em 30/12 ao (21) 96682-8326; aguardando resposta | G (jornada com linha que se desenha) + trilho e etiquetas; refs de direção não abertas |
+
+ateliecosturart/v2/ (30/12/2026): versão 2 com conceito próprio (tecido rasgado que se costura com o dedo, peças na arara, comanda, colcha). Não enviada ao cliente.

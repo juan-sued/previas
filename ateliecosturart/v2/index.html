@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rasgou? A gente costura | Ateliê Costura'art, Vila Isabel</title>
+<meta name="description" content="Bainha, zíper, ajustes e consertos no Boulevard 28 de Setembro, 226, Vila Isabel.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Rasgou? A gente costura.">
+<meta property="og:image" content="https://juan-sued.github.io/previas/ateliecosturart/img/og.jpg">
+<link rel="icon" href="../img/icone.png">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--jeans:#1f3f6e;--jeans2:#16304f;--rosa:#d8176b;--rosa2:#ffc4de;--fita:#ffcc33;--linha:#fff7ea;--tinta:#24101b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Bricolage Grotesque',system-ui,sans-serif;color:var(--tinta);
+ background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 2px,transparent 2px 6px),var(--jeans)}
+h1,h2,h3{font-weight:800;line-height:.98;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(40px,7vw,86px)}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--fita);outline-offset:3px}
+.script{font-family:'Dancing Script',cursive}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:10px;border:0;background:var(--rosa);color:#fff;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 #8d0b44;transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #8d0b44}
+.btn.am{background:var(--fita);color:var(--tinta);box-shadow:0 5px 0 #b98900}
+
+/* tecido */
+.pano{position:relative;height:100svh;min-height:600px;overflow:hidden}
+.pano canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
+.pano h1{position:absolute;left:0;right:0;top:15%;text-align:center;color:#fff;font-size:clamp(58px,13vw,190px);text-shadow:0 6px 0 #8d0b44;pointer-events:none;padding:0 14px}
+.base{position:absolute;left:0;right:0;bottom:6%;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:0 20px;pointer-events:none}
+.base p{color:#fff;font-weight:600;font-size:clamp(19px,2.3vw,28px);max-width:24em;background:var(--tinta);padding:10px 20px;border-radius:10px}
+.base div{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;pointer-events:auto}
+.remendo{position:absolute;top:14px;left:14px;width:clamp(78px,11vw,140px);height:auto;border-radius:50%;border:3px dashed #fff;padding:4px;transform:rotate(-9deg)}
+.previa{position:absolute;top:14px;right:14px;background:var(--tinta);color:#fff;font-size:12px;padding:6px 12px;border-radius:8px}
+
+/* roupas */
+.arara{padding:90px max(18px,calc((100vw - 1180px)/2)) 40px;color:#fff}
+.arara>p{font-size:20px;color:#cfe0fa;margin-top:14px;max-width:32em}
+.pecas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:70px;position:relative}
+.pecas::before{content:"";position:absolute;left:-30px;right:-30px;top:-20px;height:9px;border-radius:9px;background:linear-gradient(#f4f4f4,#8d96a5)}
+.peca{position:relative;transform-origin:50% -20px}
+.peca.balanca{animation:balanca 1.6s ease-out}
+@keyframes balanca{0%{transform:rotate(0)}15%{transform:rotate(5deg)}35%{transform:rotate(-4deg)}55%{transform:rotate(2.5deg)}75%{transform:rotate(-1.2deg)}100%{transform:rotate(0)}}
+.peca svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 18px 18px rgba(0,0,0,.35))}
+.pt{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;min-height:44px;padding:7px 14px 7px 8px;border-radius:999px;border:0;background:#fff;color:var(--tinta);font-weight:800;font-size:14px;cursor:pointer;white-space:nowrap;box-shadow:0 8px 18px rgba(0,0,0,.35)}
+.pt::before{content:"+";width:28px;height:28px;border-radius:50%;background:var(--rosa);color:#fff;display:grid;place-items:center;font-size:20px;line-height:1}
+.pt[aria-pressed=true]{background:var(--fita)}.pt[aria-pressed=true]::before{content:"✓";font-size:15px;background:var(--tinta)}
+.extras{display:flex;flex-wrap:wrap;gap:12px;margin-top:54px}
+.extras button{min-height:48px;padding:8px 18px;border-radius:8px;background:var(--jeans2);color:#fff;border:2px dashed #9db8e0;cursor:pointer;font-weight:600}
+.extras button[aria-pressed=true]{background:var(--fita);color:var(--tinta);border-color:var(--tinta)}
+
+/* comanda */
+.comanda-s{padding:60px 18px 100px;display:grid;justify-items:center}
+.comanda{width:min(520px,100%);background:#fffdf6;padding:34px 28px 40px;transform:rotate(-1.2deg);box-shadow:0 30px 50px -20px rgba(0,0,0,.6);
+ --d:12px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--d)) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--d)) 100%}
+.comanda h2{font-size:38px;text-align:center}
+.comanda h2+p{text-align:center;margin:6px 0 18px}
+.comanda ul{list-style:none;border-top:2px dashed #c9bfae}
+.comanda li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:2px dashed #c9bfae}
+.comanda li b{white-space:nowrap}
+.comanda li.vazio{justify-content:center;color:#6d6257}
+#total{font-size:22px;font-weight:800;margin:16px 0}
+.comanda label{display:block;font-weight:600;margin-bottom:12px}
+.comanda select{width:100%;min-height:48px;padding:8px 12px;border:2px solid var(--tinta);border-radius:8px;background:#fff;margin-top:6px}
+.comanda input{width:20px;height:20px;accent-color:var(--rosa);vertical-align:-4px;margin-right:8px}
+.comanda .btn{width:100%;margin-top:8px}
+.flut{position:fixed;left:50%;bottom:14px;transform:translate(-50%,140%);z-index:20;transition:transform .35s cubic-bezier(.2,.9,.3,1.3);white-space:nowrap}
+.flut.on{transform:translate(-50%,0)}
+
+/* colcha */
+.colcha{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-flow:dense;gap:0;padding:0 0 0}
+.ret{grid-column:span 2;min-height:300px;padding:36px 30px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;opacity:1}
+.ret::after{content:"";position:absolute;inset:12px;border:2.5px dashed currentColor;opacity:.55;pointer-events:none}
+.js .ret{opacity:0;transform:scale(.86) rotate(-2.5deg);transition:transform .6s cubic-bezier(.2,.9,.3,1.4),opacity .35s}
+.js .ret.on{opacity:1;transform:none}
+.ret h3{font-size:clamp(30px,3.4vw,46px)}
+.ret a{color:inherit;font-weight:800;position:relative;z-index:1}
+.g{grid-column:span 4}
+.p1{background:radial-gradient(rgba(255,255,255,.5) 6px,transparent 7px) 0 0/38px 38px,var(--rosa);color:#fff}
+.p2{background:repeating-linear-gradient(0deg,rgba(216,23,107,.22) 0 24px,transparent 24px 48px),repeating-linear-gradient(90deg,rgba(216,23,107,.22) 0 24px,transparent 24px 48px),#fff}
+.p3{background:var(--fita)}
+.p4{background:repeating-linear-gradient(-45deg,#fff7ea 0 16px,#ffe3f0 16px 32px)}
+.p5{background:radial-gradient(circle at 25% 30%,#ff8fc0 0 5px,transparent 6px) 0 0/54px 54px,radial-gradient(circle at 75% 70%,#7fb2ff 0 5px,transparent 6px) 0 0/54px 54px,var(--tinta);color:#fff}
+.p6{background:var(--rosa2)}
+.hist{font-size:clamp(18px,1.9vw,23px);max-width:34em}
+.st{font-weight:800}
+
+footer{padding:80px 18px 110px;display:grid;justify-items:center}
+.etiqueta{background:var(--linha);width:min(380px,100%);text-align:center;padding:34px 24px;border-radius:6px;border-top:10px double var(--rosa);border-bottom:10px double var(--rosa)}
+.etiqueta p.script{font-size:42px;color:var(--rosa);line-height:1.1}
+.etiqueta svg{width:200px;height:34px;margin:14px auto 8px;display:block;fill:none;stroke:var(--tinta);stroke-width:2}
+
+@media(max-width:860px){
+ .pecas{grid-template-columns:1fr;gap:56px;max-width:380px;margin-inline:auto}
+ .pecas::before{display:none}
+ .ret,.g{grid-column:span 6;min-height:250px}
+ .pano h1{top:19%;font-size:19vw}
+ .base{bottom:4%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="pano" id="pano">
+  <canvas id="cv" aria-label="Tecido rasgado. Arraste o dedo ou o mouse sobre o rasgo para costurar."></canvas>
+  <img class="remendo" src="../img/logo.webp" alt="Ateliê Costura'art, ponto a ponto" width="140" height="140">
+  <span class="previa">Versão 2 por Juan Sued</span>
+  <h1 id="titulo">Rasgou?</h1>
+  <div class="base">
+    <p id="dica">Passa o dedo no rasgo, da esquerda para a direita.</p>
+    <div>
+      <button class="btn am" id="auto" type="button">Costurar pra mim</button>
+      <a class="btn" href="#arara">Ver o que a gente ajusta</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="arara" id="arara">
+  <h2>Onde a roupa está pedindo ajuda?</h2>
+  <p>Toque nos pontos das peças. Cada toque entra na sua comanda, que vai pronta para o WhatsApp.</p>
+  <div class="pecas">
+    <div class="peca">
+      <svg viewBox="0 0 300 460" aria-hidden="true">
+        <path d="M150 0c14 0 14 18 0 20v14M62 68l88-34 88 34z" fill="none" stroke="#eef" stroke-width="5"/>
+        <path d="M70 62h160l26 370h-78l-28-240-28 240H44z" fill="#5d8fd0"/>
+        <path d="M70 62h160l2 30H68zM150 92v100M150 92c2 40-6 60-26 66M80 100c6 30 24 44 48 44M220 100c-6 30-24 44-48 44" fill="none" stroke="#ffcc33" stroke-width="3" stroke-dasharray="7 5"/>
+        <path d="M46 408h76M178 408h76" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>
+        <path d="M188 268l22 8-8 14 18 10" fill="none" stroke="#14294a" stroke-width="5"/>
+      </svg>
+      <button class="pt" style="left:50%;top:27%" data-i="Troca de zíper" data-v="40">Zíper</button>
+      <button class="pt" style="left:70%;top:62%" data-i="Conserto ou remendo">Rasgo</button>
+      <button class="pt" style="left:30%;top:89%" data-i="Bainha comum" data-v="40">Barra</button>
+      <button class="pt" style="left:70%;top:97%" data-i="Bainha original com detalhes" data-v="45">Barra original</button>
+    </div>
+    <div class="peca">
+      <svg viewBox="0 0 300 460" aria-hidden="true">
+        <path d="M150 0c14 0 14 18 0 20v14M82 66l68-32 68 32" fill="none" stroke="#eef" stroke-width="5"/>
+        <path d="M100 56l28 30h44l28-30 14 12-22 98c20 90 50 170 76 254H32c26-84 56-164 76-254L86 68z" fill="#d8176b"/>
+        <g fill="#ffc4de"><circle cx="120" cy="230" r="6"/><circle cx="172" cy="270" r="6"/><circle cx="96" cy="320" r="6"/><circle cx="208" cy="346" r="6"/><circle cx="140" cy="372" r="6"/><circle cx="66" cy="392" r="6"/><circle cx="234" cy="398" r="6"/><circle cx="150" cy="134" r="5"/></g>
+        <path d="M108 166c30 10 54 10 84 0" fill="none" stroke="#ffcc33" stroke-width="10"/>
+        <path d="M40 406h220" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>
+      </svg>
+      <button class="pt" style="left:50%;top:36%" data-i="Ajuste de tamanho">Cintura</button>
+      <button class="pt" style="left:50%;top:62%" data-i="Festa ou noiva">Festa e noiva</button>
+      <button class="pt" style="left:50%;top:89%" data-i="Bainha de vestido simples" data-v="48">Barra do vestido</button>
+    </div>
+    <div class="peca">
+      <svg viewBox="0 0 300 460" aria-hidden="true">
+        <path d="M150 0c14 0 14 18 0 20v14M62 70l88-36 88 36" fill="none" stroke="#eef" stroke-width="5"/>
+        <path d="M108 54l42 26 42-26 58 30 34 230-42 8-22-150 6 226H74l6-226-22 150-42-8L50 84z" fill="#2d2a3a"/>
+        <path d="M108 54l42 156 42-156-42 26z" fill="#fff"/><path d="M142 92h16l8 96-16 24-16-24z" fill="#d8176b"/>
+        <path d="M108 54L94 112l24 8-12 20 44 70 44-70-12-20 24-8-14-58" fill="none" stroke="#8d88a8" stroke-width="3"/>
+        <g fill="#ffcc33"><circle cx="150" cy="248" r="7"/><circle cx="150" cy="292" r="7"/></g>
+        <path d="M22 290l40 8M278 290l-40 8" stroke="#fff" stroke-width="3" stroke-dasharray="7 5"/>
+      </svg>
+      <button class="pt" style="left:50%;top:44%" data-i="Terno e alfaiataria">Caimento</button>
+      <button class="pt" style="left:18%;top:64%" data-i="Ajuste de manga">Manga</button>
+      <button class="pt" style="left:64%;top:80%" data-i="Reforma e customização">Reformar</button>
+    </div>
+  </div>
+  <div class="extras">
+    <button data-i="Uniforme">Uniforme</button><button data-i="Cortina, cama ou mesa">Cortina, cama e mesa</button><button data-i="Roupa infantil ou fantasia">Infantil e fantasia</button><button data-i="Fantasia de grupo ou escola de samba">Grupo ou escola de samba</button><button data-i="Artesanato ou lembrancinha">Lembrancinhas</button>
+  </div>
+</section>
+
+<section class="comanda-s" id="comanda">
+  <div class="comanda">
+    <h2>Sua comanda</h2>
+    <p>Ateliê Costura'art, loja 121</p>
+    <ul id="lista"></ul>
+    <div id="total" aria-live="polite"></div>
+    <label>Quando você leva a peça?<select id="dia"></select></label>
+    <label><input type="checkbox" id="urg">Tenho pressa</label>
+    <a class="btn" id="enviar" target="_blank" rel="noopener">Mandar no WhatsApp</a>
+  </div>
+</section>
+
+<section class="colcha">
+  <article class="ret g p1"><h3>Feito em 2020, no meio da pandemia</h3><p class="hist">“Comecei a costurar com 22 anos e trabalhei em ateliês de quase todo o Rio de Janeiro, até vir para Vila Isabel com uma amiga. Na pandemia ela desistiu da loja, e o ateliê nasceu.”</p></article>
+  <article class="ret p2"><h3 class="script">Lomax</h3><p><b>Lo</b>rena e <b>Max</b>: as iniciais dos dois filhos, bordadas no nome.</p></article>
+  <article class="ret p3"><h3>1 a 3 dias</h3><p>É o prazo. Com pressa, marque na comanda e pergunte pelo serviço urgente.</p></article>
+  <article class="ret p5"><h3>Seg a sex, 9h às 18h</h3><p class="st" id="status"></p></article>
+  <article class="ret p4"><h3>Boulevard 28 de Setembro, 226</h3><p>Loja 121, Vila Isabel, perto do Petisco da Vila.</p><p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Boulevard+28+de+Setembro+226+Vila+Isabel+Rio+de+Janeiro">Abrir no mapa</a></p></article>
+  <article class="ret g p6"><h3>Peças prontas, feitas aqui</h3><p>Artesanato, lembrancinhas e fantasias. Pergunte o que tem para levar hoje.</p><p><a data-zap="Oi! Quero saber quais peças prontas vocês têm.">Perguntar no WhatsApp</a></p></article>
+  <article class="ret p3"><h3>Pix, dinheiro ou débito</h3><p>Serviço mais complexo leva orçamento presencial antes.</p></article>
+</section>
+</main>
+
+<footer>
+  <div class="etiqueta">
+    <p class="script">ponto a ponto</p>
+    <p><b>Ateliê Costura'art Lomax</b><br>Feito à mão em Vila Isabel<br>Tel. (21) 3841-4350</p>
+    <svg viewBox="0 0 200 34" aria-hidden="true"><path d="M8 4h24l5 22H3zM52 6c6 22 26 22 32 0zM52 6h32M108 6h24v22h-24zM108 6l24 22M132 6l-24 22M160 17a14 14 0 1 0 28 0 14 14 0 1 0-28 0"/></svg>
+    <p><a href="https://www.instagram.com/ateliecosturartlomax/" target="_blank" rel="noopener">@ateliecosturartlomax</a></p>
+  </div>
+</footer>
+<a class="btn am flut" id="flut" href="#comanda"></a>
+
+<script>
+const NUM='552138414350';
+const link=m=>'https://wa.me/'+NUM+'?text='+encodeURIComponent(m);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---------- tecido ---------- */
+const cv=$('#cv'),g=cv.getContext('2d');
+let W,H,cy,amp,p=0,alvo=0,pano,pronto=false,pingos=[];
+const ruido=x=>Math.sin(x*.09)*5+Math.sin(x*.23+2)*4+Math.sin(x*.61)*2.5;
+const meio=x=>cy+Math.sin(x/W*7)*14;
+function medir(){
+  const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;g.setTransform(r,0,0,r,0,0);
+  cy=H*.54;amp=Math.min(H*.1,88);
+  const t=document.createElement('canvas');t.width=t.height=64;const q=t.getContext('2d');
+  q.fillStyle='#d8176b';q.fillRect(0,0,64,64);q.fillStyle='rgba(255,255,255,.07)';for(let i=0;i<64;i+=4){q.fillRect(i,0,1,64);q.fillRect(0,i,64,1)}
+  q.fillStyle='#ff77b2';[[16,16],[48,48]].forEach(([x,y])=>{q.beginPath();q.arc(x,y,6,0,7);q.fill()});
+  pano=g.createPattern(t,'repeat');
+}
+function abertura(x){
+  const base=Math.pow(Math.max(0,Math.sin(Math.PI*(x-W*.06)/(W*.88))),.55)*amp;
+  if(x<W*.06||x>W*.94)return 0;
+  const fim=W*.06+W*.88*p;
+  return base*Math.min(1,Math.max(0,(x-fim)/90));
+}
+function desenhar(){
+  g.fillStyle=pano;g.fillRect(0,0,W,H);
+  const cima=[],baixo=[];
+  for(let x=W*.06;x<=W*.94;x+=5){const a=abertura(x),n=a>2?ruido(x):0;cima.push([x,meio(x)-a+n]);baixo.push([x,meio(x)+a+ruido(x+40)*(a>2)])}
+  g.beginPath();cima.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));baixo.slice().reverse().forEach(([x,y])=>g.lineTo(x,y));g.closePath();
+  g.save();g.shadowColor='rgba(0,0,0,.45)';g.shadowBlur=16;g.fillStyle='#24101b';g.fill();g.restore();
+  g.lineWidth=1.6;g.strokeStyle='rgba(255,196,222,.85)';
+  [cima,baixo].forEach(l=>l.forEach(([x,y],i)=>{if(i%2||abertura(x)<8)return;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.sin(i*7)*7,y+(l===cima?1:-1)*(7+Math.abs(Math.sin(i*3))*9));g.stroke()}));
+  const fim=W*.06+W*.88*p;
+  g.lineWidth=4;g.lineCap='round';g.strokeStyle='#fff7ea';
+  for(let x=W*.07;x<fim-8;x+=26){const y=meio(x);g.beginPath();g.moveTo(x,y-15);g.lineTo(x+17,y+15);g.moveTo(x+17,y-15);g.lineTo(x,y+15);g.stroke()}
+  if(!pronto){const x=fim,y=meio(x);
+    g.strokeStyle='#ffcc33';g.lineWidth=2.5;g.beginPath();g.moveTo(Math.max(W*.07,x-70),meio(x-70));g.quadraticCurveTo(x-30,y+70,x+4,y+4);g.stroke();
+    g.save();g.translate(x+14,y-6);g.rotate(-.55);g.fillStyle='#e9eef5';g.shadowColor='rgba(0,0,0,.5)';g.shadowBlur=8;
+    g.beginPath();g.moveTo(46,0);g.lineTo(-26,-5);g.quadraticCurveTo(-36,0,-26,5);g.closePath();g.fill();g.fillStyle='#24101b';g.beginPath();g.ellipse(-22,0,6,1.8,0,0,7);g.fill();g.restore();}
+  pingos.forEach(b=>{g.fillStyle=b.c;g.beginPath();g.arc(b.x,b.y,b.r,0,7);g.fill();g.fillStyle='rgba(0,0,0,.45)';for(const d of[-1,1]){g.beginPath();g.arc(b.x+d*b.r*.3,b.y,b.r*.14,0,7);g.fill()}});
+}
+let antes=0;
+function quadro(t){
+  const dt=antes&&t?Math.min(200,t-antes):16.7;antes=t;
+  p+=(alvo-p)*(calmo?1:1-Math.pow(.84,dt/16.7));
+  if(!pronto&&p>.985){pronto=true;p=alvo=1;$('#titulo').textContent='Tá novo!';$('#dica').textContent='É isso que a gente faz, no Boulevard 28 de Setembro, em Vila Isabel.';$('#auto').textContent='Rasgar de novo';
+    if(!calmo)for(let i=0;i<46;i++)pingos.push({x:W/2+(Math.random()-.5)*W*.7,y:cy,vx:(Math.random()-.5)*7,vy:-6-Math.random()*9,r:7+Math.random()*9,c:['#ffcc33','#fff7ea','#5d8fd0','#24101b'][i%4]});}
+  pingos.forEach(b=>{b.vy+=.35;b.x+=b.vx;b.y+=b.vy});pingos=pingos.filter(b=>b.y<H+30);
+  desenhar();
+  if(Math.abs(alvo-p)>.001||pingos.length)req=requestAnimationFrame(quadro);else{req=0;antes=0}
+}
+let req=0;const animar=()=>{if(!req)req=requestAnimationFrame(quadro)};
+function puxar(e){
+  const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;
+  if(pronto||Math.abs(y-cy)>amp+80)return;
+  const v=(x-W*.06)/(W*.88);
+  if(v>alvo&&v<alvo+.3){alvo=Math.min(1,v+.03);animar()}
+}
+cv.addEventListener('pointermove',puxar);cv.addEventListener('pointerdown',puxar);
+$('#auto').addEventListener('click',()=>{
+  if(pronto){pronto=false;p=alvo=0;$('#titulo').textContent='Rasgou?';$('#dica').textContent='Passa o dedo no rasgo, da esquerda para a direita.';$('#auto').textContent='Costurar pra mim';animar();return}
+  if(calmo){alvo=1;animar();return}
+  const t0=performance.now(),de=alvo;(function f(t){alvo=Math.min(1,de+(t-t0)/1600);animar();if(alvo<1)requestAnimationFrame(f)})(t0);
+});
+let larg=0;const refazer=()=>{if(cv.clientWidth===larg&&Math.abs(cv.clientHeight-H)<90)return;larg=cv.clientWidth;medir();desenhar()};
+addEventListener('resize',refazer);refazer();
+
+/* ---------- comanda ---------- */
+const sel=new Map();
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const opc=['<option value="">Ainda não sei</option>'];
+for(let i=0,n=0;n<5;i++){const d=new Date(agora);d.setDate(d.getDate()+i);const w=d.getDay(),dm=d.getDate()+'/'+(d.getMonth()+1);
+  if(w===0||w===6||dm==='1/1'||dm==='25/12'||(i===0&&d.getHours()>=18))continue;n++;
+  const t=d.toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'2-digit'});opc.push(`<option value="${t}">${i===0?'Hoje, ':''}${t}</option>`)}
+$('#dia').innerHTML=opc.join('');
+function comanda(){
+  const itens=[...sel];
+  $('#lista').innerHTML=itens.length?itens.map(([n,v])=>`<li><span>${n}</span><b>${v?'a partir de R$ '+v:'a avaliar'}</b></li>`).join(''):'<li class="vazio">Toque nas peças para anotar aqui</li>';
+  const soma=itens.reduce((s,[,v])=>s+v,0),aval=itens.filter(([,v])=>!v).length;
+  $('#total').textContent=soma?`A partir de R$ ${soma}${aval?' + itens a avaliar':''}`:aval?'Orçamento na loja':'';
+  $('#enviar').href=link('Oi! Vi o site e quero um orçamento.'+(itens.length?'\n'+itens.map(([n])=>'- '+n).join('\n'):'')+($('#dia').value?'\nPretendo levar: '+$('#dia').value:'')+($('#urg').checked?'\nTenho pressa.':''));
+  const f=$('#flut');f.textContent=`Ver comanda (${sel.size})`;
+}
+$$('[data-i]').forEach(b=>{b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{
+  const n=b.dataset.i;sel.has(n)?sel.delete(n):sel.set(n,+(b.dataset.v||0));b.setAttribute('aria-pressed',sel.has(n));
+  const pc=b.closest('.peca');if(pc){pc.classList.remove('balanca');void pc.offsetWidth;pc.classList.add('balanca')}
+  comanda();flutuar();})});
+['#dia','#urg'].forEach(s=>$(s).addEventListener('change',comanda));
+let vendo=false,topo=true;const flutuar=()=>$('#flut').classList.toggle('on',sel.size>0&&!vendo&&!topo);
+new IntersectionObserver(([e])=>{topo=e.isIntersecting;flutuar()},{threshold:.4}).observe($('#pano'));
+new IntersectionObserver(([e])=>{vendo=e.isIntersecting;flutuar()},{threshold:.15}).observe($('#comanda'));
+comanda();
+$$('[data-zap]').forEach(a=>{a.href=link(a.dataset.zap);a.target='_blank';a.rel='noopener'});
+
+const aberto=agora.getDay()%6!==0&&agora.getHours()>=9&&agora.getHours()<18;
+$('#status').textContent=aberto?'Aberto agora':'Fechado agora';
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+$$('.ret').forEach(r=>io.observe(r));
+</script>
+</body>
+</html>
