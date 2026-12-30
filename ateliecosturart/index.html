@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ateliê Costura'art | Bainha, ajustes e consertos em Vila Isabel</title>
+<meta name="description" content="Ateliê de costura no Boulevard 28 de Setembro, 226, Vila Isabel. Bainha, ajustes, zíper, consertos, roupas de festa e fantasias. Prazo de 1 a 3 dias.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Ateliê Costura'art, ponto a ponto">
+<meta property="og:description" content="Bainha, ajustes e consertos em Vila Isabel.">
+<meta property="og:image" content="https://juan-sued.github.io/previas/ateliecosturart/img/og.jpg">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--rosa:#c2105f;--rosa2:#f4b6da;--creme:#fff6fa;--vinho:#3a0a22;--tinta:#2b1420;--jeans:#27518f;--fita:#f5c53a;--margem:max(20px,calc((100vw - 1200px)/2))}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.6 Figtree,system-ui,sans-serif;background:var(--creme);color:var(--tinta);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(34px,5.6vw,68px)}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--jeans);outline-offset:3px}
+.script{font-family:'Dancing Script',cursive;font-weight:700;color:var(--rosa)}
+.aviso{position:fixed;inset:0 0 auto;height:32px;z-index:60;background:var(--tinta);color:#fff;font-size:12.5px;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.barra{position:fixed;top:32px;left:0;height:4px;width:100%;transform-origin:left;transform:scaleX(0);background:var(--rosa);z-index:61}
+nav{position:fixed;top:32px;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:12px var(--margem);background:rgba(255,246,250,.9);backdrop-filter:blur(10px)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 18px Fraunces,serif}
+.marca img{width:40px;height:40px}
+.links{display:flex;gap:26px;font-weight:500;font-size:15px}
+.links a{text-decoration:none}.links a:hover{color:var(--rosa)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;font:700 16px Figtree,sans-serif;text-decoration:none;border:2px solid var(--rosa);background:var(--rosa);color:#fff;cursor:pointer;transition:background .25s,box-shadow .25s}
+.btn:hover{background:#9d0a4b;box-shadow:0 10px 26px rgba(194,16,95,.32)}
+.btn.vazio{background:transparent;color:var(--rosa)}.btn.vazio:hover{background:#fde3ef;box-shadow:none}
+.btn.claro{background:#fff;border-color:#fff;color:var(--rosa)}
+.btn.mini{min-height:42px;padding:8px 18px;font-size:14px}
+
+.pre{position:fixed;inset:0;z-index:100;background:var(--rosa);display:none;place-content:center;justify-items:center;gap:18px;color:#fff}
+.js .pre{display:grid}
+.pre svg{width:230px;height:230px;position:relative}
+.pre .anel{position:absolute}
+.pre .centro{position:relative;width:230px;height:230px;display:grid;place-items:center}
+.pre .centro img{position:absolute;width:184px}
+.pre .centro svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.pre p{font:700 38px 'Dancing Script',cursive}
+
+/* hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:130px var(--margem) 70px;position:relative;
+ background:radial-gradient(circle at 82% 45%,#fbd3ea 0 24%,transparent 56%),radial-gradient(rgba(194,16,95,.13) 2px,transparent 2.5px) 0 0/26px 26px,var(--creme)}
+.status{display:inline-flex;align-items:center;gap:9px;padding:7px 16px;border-radius:999px;background:#fff;border:1.5px solid var(--rosa2);font-size:14px;font-weight:500;margin-bottom:24px}
+.status i{width:9px;height:9px;border-radius:50%;background:#998a92;flex:none}
+.status.on i{background:#17924a;animation:pulso 1.8s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(23,146,74,.5)}100%{box-shadow:0 0 0 10px transparent}}
+h1{font-size:clamp(44px,6.6vw,92px)}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+h1 .ln span{display:block}
+h1 .script{font-size:1.18em;line-height:1}
+.hero p.sub{font-size:19px;max-width:30em;margin:22px 0 30px}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.selo{position:relative;justify-self:center;width:min(100%,540px);aspect-ratio:1}
+.selo>img{position:absolute;inset:7%;width:86%;height:auto;border-radius:50%;box-shadow:0 34px 60px -18px rgba(122,8,60,.45)}
+.selo>svg{position:absolute;inset:0;animation:gira 40s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.etq{position:absolute;background:var(--fita);border-radius:8px;padding:8px 14px;font-weight:700;font-size:14px;box-shadow:0 10px 20px -8px rgba(0,0,0,.35);transform:rotate(-6deg)}
+.etq.a{left:-3%;top:5%}.etq.b{right:-2%;bottom:3%;background:var(--jeans);color:#fff;transform:rotate(5deg)}
+
+/* faixas */
+.faixas{background:var(--rosa);color:#fff;padding:20px 0;overflow:hidden;transform:rotate(-1.6deg) scale(1.03)}
+.faixa{display:flex;white-space:nowrap;font:600 clamp(28px,4.6vw,56px)/1.25 Fraunces,serif;width:max-content}
+.faixa span::after{content:"";display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--fita);box-shadow:inset 0 0 0 4px #c99a14;margin:0 26px;vertical-align:middle}
+.faixa.f2{color:var(--rosa2)}
+
+section{padding:clamp(80px,10vw,140px) var(--margem)}
+.manifesto p{font:600 clamp(30px,4.6vw,60px)/1.2 Fraunces,serif;max-width:19em;letter-spacing:-.012em}
+.manifesto .w{display:inline-block}
+
+/* jornada */
+.caminho h2{max-width:11em}
+.trilha{position:relative;margin-top:60px;max-width:900px}
+.trilha>svg{position:absolute;left:0;top:0;width:80px;height:100%}
+.passo{position:relative;padding:0 0 70px 112px}
+.passo:last-child{padding-bottom:0}
+.passo b{position:absolute;left:14px;top:0;width:52px;height:52px;border-radius:50%;background:#fff;border:3px solid var(--rosa);display:grid;place-items:center;font:600 22px Fraunces,serif;color:var(--rosa)}
+.passo h3{font-size:clamp(24px,3vw,34px);margin-bottom:8px;padding-top:8px}
+.passo p{max-width:32em}
+
+/* serviços */
+.serv{background:var(--vinho);color:#fff;padding:0;overflow:hidden}
+.serv-int{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:110px 0 60px}
+.serv header{padding:0 var(--margem) 40px}
+.serv header p{color:var(--rosa2);margin-top:12px}
+.trilho{display:flex;gap:22px;padding:14px var(--margem);width:max-content}
+.cartao{width:300px;min-height:380px;border-radius:26px;background:#fff;color:var(--tinta);padding:14px;display:flex;flex:none;text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.cartao>div{border:2px dashed var(--c,#c2105f);border-radius:16px;padding:22px;display:flex;flex-direction:column;flex:1}
+.cartao:hover{transform:translateY(-10px) rotate(-1.2deg)}
+.cartao svg{width:64px;height:64px;fill:none;stroke:var(--c,#c2105f);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto}
+.cartao h3{font-size:28px;margin:28px 0 8px}
+.cartao p{font-size:15.5px;line-height:1.5}
+.cartao em{font-style:normal;font-weight:700;color:var(--c,#c2105f);margin-top:14px}
+
+/* preços */
+.precos{background:#fbdcee}
+.varal{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:80px;position:relative}
+.varal::before{content:"";position:absolute;left:-2vw;right:-2vw;top:-28px;border-top:3px solid var(--tinta);opacity:.5}
+.tag{background:#fff;border-radius:14px;padding:44px 20px 26px;text-align:center;position:relative;transform-origin:50% -28px;box-shadow:0 18px 34px -20px rgba(80,0,40,.5)}
+.tag::before{content:"";position:absolute;top:14px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#fbdcee;box-shadow:inset 0 2px 3px rgba(0,0,0,.25)}
+.tag::after{content:"";position:absolute;top:-28px;left:50%;height:45px;border-left:2px solid var(--rosa)}
+.tag h3{font-size:21px;min-height:2.2em}
+.tag small{display:block;margin-top:12px;font-size:14px}
+.tag strong{font:600 54px/1 Fraunces,serif;color:var(--rosa);white-space:nowrap}
+.nota{margin-top:30px;max-width:40em}
+.pag{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;list-style:none}
+.pag li{background:#fff;border-radius:999px;padding:7px 18px;font-weight:700;font-size:14px}
+
+/* pedido */
+.pedido{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:start}
+.pedido h2{margin-bottom:36px}
+fieldset{border:0;margin-bottom:30px}
+legend{font-weight:700;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:block;padding:10px 18px;min-height:44px;border:1.5px solid var(--rosa2);border-radius:999px;background:#fff;cursor:pointer;font-weight:500;transition:transform .2s,border-color .2s,background .2s}
+.chips label:hover{transform:translateY(-2px);border-color:var(--rosa)}
+.chips input:checked+label{background:var(--rosa);border-color:var(--rosa);color:#fff}
+.chips input:focus-visible+label{outline:3px solid var(--jeans);outline-offset:2px}
+.resumo{position:sticky;top:120px;background:var(--vinho);color:#fff;border-radius:28px;padding:34px 30px}
+.resumo h3{font-size:28px;margin-bottom:18px}
+.resumo dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1.5px dashed rgba(255,255,255,.28);padding:12px 0}
+.resumo dt{color:var(--rosa2)}.resumo dd{text-align:right;font-weight:700}
+.resumo .btn{width:100%;margin-top:24px}
+.resumo p{font-size:13.5px;color:var(--rosa2);margin-top:12px;text-align:center}
+
+/* peças */
+.pecas{background:var(--jeans);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.pecas p{font-size:19px;margin:20px 0 28px;max-width:28em}
+.molduras{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.moldura{aspect-ratio:4/5;border:2px dashed rgba(255,255,255,.65);border-radius:20px;display:grid;place-content:center;text-align:center;padding:16px;font-weight:500;font-size:15px;background:rgba(255,255,255,.07)}
+.moldura:nth-child(even){transform:translateY(30px)}
+
+/* história */
+.historia{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.historia blockquote{font:400 clamp(21px,2.4vw,28px)/1.55 Fraunces,serif}
+.historia blockquote+p{margin-top:24px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.num{background:#fff;border-radius:22px;padding:30px 22px;border:1.5px solid var(--rosa2)}
+.num strong{display:block;font:600 clamp(40px,5vw,68px)/1 Fraunces,serif;color:var(--rosa);margin-bottom:8px}
+
+/* local */
+.local{background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.local address{font-style:normal;font-size:21px;margin:22px 0 28px}
+.local table{border-collapse:collapse;width:100%;align-self:center}
+.local td{padding:15px 14px;border-bottom:1.5px dashed var(--rosa2)}
+.local td+td{text-align:right}
+.local tr.hoje{background:#fde3ef;font-weight:700}
+
+.fim{background:var(--rosa);color:#fff;text-align:center}
+.fim h2{font-size:clamp(46px,9vw,124px)}
+.fim p{font:700 clamp(30px,4vw,48px) 'Dancing Script',cursive;margin:10px 0 34px}
+footer{padding:40px var(--margem) 110px;text-align:center;font-size:14px}
+.zap{position:fixed;right:18px;bottom:18px;z-index:55;width:60px;height:60px;border-radius:50%;background:#1f8f4e;display:grid;place-items:center;box-shadow:0 12px 24px -8px rgba(0,0,0,.4)}
+.zap svg{width:30px;height:30px;fill:#fff}
+.zap::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1f8f4e;animation:onda 2s infinite}
+@keyframes onda{to{transform:scale(1.6);opacity:0}}
+
+@media(max-width:900px){
+ .links{display:none}
+ .hero{grid-template-columns:1fr;padding-top:112px;gap:36px;text-align:center}
+ .selo{order:-1;width:min(78vw,380px)}
+ .acoes{justify-content:center}.acoes .btn{flex:1 1 100%}
+ .hero p.sub{margin-inline:auto}
+ .serv-int{min-height:0;padding:80px 0}
+ .rolagem{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px}
+ .cartao{scroll-snap-align:start;width:min(78vw,300px)}
+ .varal{grid-template-columns:1fr 1fr;gap:60px 14px}
+ .tag strong{font-size:42px}
+ .pedido,.pecas,.historia,.local{grid-template-columns:1fr}
+ .resumo{position:static}
+ .aviso{font-size:11.5px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pre{display:none!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="pre" id="pre" aria-hidden="true">
+  <div class="centro">
+    <svg viewBox="0 0 100 100"><circle id="anel" cx="50" cy="50" r="47" fill="none" stroke="#fff" stroke-width="1.6" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+    <img src="img/logo.webp" alt="">
+  </div>
+  <p>ponto a ponto</p>
+</div>
+
+<div class="aviso">Prévia feita por Juan Sued para o Ateliê Costura'art</div>
+<div class="barra" id="barra"></div>
+<nav>
+  <a class="marca" href="#topo"><img src="img/icone.png" alt="">Costura'art</a>
+  <div class="links"><a href="#servicos">Serviços</a><a href="#precos">Preços</a><a href="#historia">Nossa história</a><a href="#onde">Onde estamos</a></div>
+  <a class="btn mini" href="#pedido">Fazer pedido</a>
+</nav>
+
+<main id="topo">
+<header class="hero">
+  <div>
+    <div class="status" id="status"><i></i><span>Segunda a sexta, das 9h às 18h</span></div>
+    <h1><span class="ln"><span>Sua roupa do</span></span><span class="ln"><span>seu jeito,</span></span><span class="ln"><span class="script">ponto a ponto</span></span></h1>
+    <p class="sub">Bainha, ajustes, consertos, festa e fantasia no Boulevard 28 de Setembro, em Vila Isabel. A maioria das peças fica pronta em 1 a 3 dias.</p>
+    <div class="acoes">
+      <a class="btn" href="#pedido">Montar meu pedido</a>
+      <a class="btn vazio" href="#precos">Ver preços</a>
+    </div>
+  </div>
+  <div class="selo">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47.5" fill="none" stroke="#c2105f" stroke-width=".7" stroke-dasharray="2.4 2"/></svg>
+    <img src="img/logo.webp" alt="Logo do Ateliê Costura'art: costureira de faixa vermelha na máquina de costura" width="960" height="960">
+    <span class="etq a">Serviço urgente</span>
+    <span class="etq b">Prazo de 1 a 3 dias</span>
+  </div>
+</header>
+
+<div class="faixas" aria-hidden="true">
+  <div class="faixa f1"><span>Bainha</span><span>Ajuste de tamanho</span><span>Troca de zíper</span><span>Consertos</span><span>Festa e noiva</span><span>Terno</span></div>
+  <div class="faixa f2"><span>Reforma</span><span>Uniformes</span><span>Cortina, cama e mesa</span><span>Fantasia</span><span>Artesanato</span><span>Lembrancinhas</span></div>
+</div>
+
+<section class="manifesto"><p id="frase">Aquela calça comprida demais, o vestido da festa, a fantasia do desfile: traga que a gente resolve com carinho, alegria e sem enrolação.</p></section>
+
+<section class="caminho">
+  <h2>Do “precisa ajustar” até a peça pronta</h2>
+  <div class="trilha">
+    <svg viewBox="0 0 80 1000" preserveAspectRatio="none" aria-hidden="true"><path id="linha" d="M40 26C78 150 2 230 40 340S78 560 40 670 6 880 40 940" fill="none" stroke="#c2105f" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+    <div class="passo"><b>1</b><h3>Você chama no WhatsApp</h3><p>Conta qual é a peça e o que precisa. Dá para montar o pedido aqui no site e mandar pronto.</p></div>
+    <div class="passo"><b>2</b><h3>Traz a peça na loja</h3><p>Loja 121 do número 226, perto do Petisco da Vila. A gente prova, marca e tira as medidas.</p></div>
+    <div class="passo"><b>3</b><h3>Sabe o valor antes</h3><p>Bainha e zíper têm preço inicial aqui no site. Serviço mais complexo leva orçamento presencial.</p></div>
+    <div class="passo"><b>4</b><h3>Busca pronto</h3><p>O prazo vai de 1 a 3 dias. Com pressa, pergunte pelo serviço urgente.</p></div>
+  </div>
+</section>
+
+<section class="serv" id="servicos">
+  <div class="serv-int">
+    <header><h2>Tudo o que passa pela nossa máquina</h2><p>Toque em um serviço para pedir.</p></header>
+    <div class="rolagem"><div class="trilho" id="trilho"></div></div>
+  </div>
+</section>
+
+<section class="precos" id="precos">
+  <h2>Preços pendurados à vista</h2>
+  <div class="varal">
+    <div class="tag"><h3>Bainha comum</h3><small>a partir de</small><strong>R$ 40</strong></div>
+    <div class="tag"><h3>Bainha original com detalhes</h3><small>a partir de</small><strong>R$ 45</strong></div>
+    <div class="tag"><h3>Troca de zíper</h3><small>a partir de</small><strong>R$ 40</strong></div>
+    <div class="tag"><h3>Bainha de vestido simples</h3><small>a partir de</small><strong>R$ 48</strong></div>
+  </div>
+  <p class="nota">Serviços mais complexos precisam de avaliação na loja para o orçamento.</p>
+  <ul class="pag"><li>Pix</li><li>Dinheiro</li><li>Débito</li></ul>
+</section>
+
+<section class="pedido" id="pedido">
+  <form id="form">
+    <h2>Monte seu pedido em três toques</h2>
+    <fieldset><legend>O que você precisa?</legend><div class="chips" id="c-serv"></div></fieldset>
+    <fieldset><legend>Que dia pretende levar a peça?</legend><div class="chips" id="c-dia"></div></fieldset>
+    <fieldset><legend>É urgente?</legend><div class="chips">
+      <input type="radio" name="urg" id="u0" value="Não" checked><label for="u0">Pode ser no prazo normal</label>
+      <input type="radio" name="urg" id="u1" value="Sim"><label for="u1">Sim, tenho pressa</label></div></fieldset>
+  </form>
+  <aside class="resumo">
+    <h3>Seu pedido</h3>
+    <dl>
+      <div><dt>Serviço</dt><dd id="r-serv">escolha ao lado</dd></div>
+      <div><dt>Dia</dt><dd id="r-dia">escolha ao lado</dd></div>
+      <div><dt>Urgente</dt><dd id="r-urg">Não</dd></div>
+    </dl>
+    <a class="btn claro" id="enviar" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+    <p>A mensagem já vai escrita. O ateliê confirma por lá.</p>
+  </aside>
+</section>
+
+<section class="pecas">
+  <div>
+    <h2>Peças prontas, feitas aqui</h2>
+    <p>Artesanato, lembrancinhas, fantasias e o que mais sair da nossa mesa. Pergunte o que tem para levar hoje.</p>
+    <a class="btn claro" data-zap="Oi! Vi o site e quero saber quais peças prontas vocês têm.">Ver o que tem pronto</a>
+  </div>
+  <div class="molduras" aria-label="Espaço reservado para fotos das peças">
+    <div class="moldura">Foto de uma peça sua entra aqui</div><div class="moldura">Foto de uma fantasia entra aqui</div>
+    <div class="moldura">Foto de uma lembrancinha entra aqui</div><div class="moldura">Antes e depois de um ajuste entra aqui</div>
+  </div>
+</section>
+
+<section class="historia" id="historia">
+  <div class="nums">
+    <div class="num"><strong data-n="2020">2020</strong>o ano em que o ateliê nasceu</div>
+    <div class="num"><strong data-n="11">11</strong>tipos de serviço</div>
+    <div class="num"><strong>1 a 3</strong>dias de prazo</div>
+    <div class="num"><strong data-n="5">5</strong>dias por semana</div>
+  </div>
+  <div>
+    <h2 style="margin-bottom:28px">Nasceu no meio da pandemia</h2>
+    <blockquote>“Comecei a costurar com 22 anos e trabalhei em ateliês de quase todo o Rio de Janeiro, até vir para Vila Isabel com uma amiga. Na pandemia ela desistiu da loja, e o ateliê nasceu em 2020.”</blockquote>
+    <p><span class="script" style="font-size:34px">Lomax</span> junta as iniciais dos dois filhos, Lorena e Max.</p>
+  </div>
+</section>
+
+<section class="local" id="onde">
+  <div>
+    <h2>Passe na loja</h2>
+    <address>Boulevard 28 de Setembro, 226, loja 121<br>Vila Isabel, Rio de Janeiro<br>Perto do Petisco da Vila</address>
+    <div class="acoes">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Boulevard+28+de+Setembro+226+Vila+Isabel+Rio+de+Janeiro">Abrir no mapa</a>
+      <a class="btn vazio" href="tel:+552138414350">Ligar (21) 3841-4350</a>
+      <a class="btn vazio" target="_blank" rel="noopener" href="https://www.instagram.com/ateliecosturartlomax/">Instagram</a>
+    </div>
+  </div>
+  <table id="horas"><tbody>
+    <tr data-d="1"><td>Segunda</td><td>9h às 18h</td></tr><tr data-d="2"><td>Terça</td><td>9h às 18h</td></tr><tr data-d="3"><td>Quarta</td><td>9h às 18h</td></tr><tr data-d="4"><td>Quinta</td><td>9h às 18h</td></tr><tr data-d="5"><td>Sexta</td><td>9h às 18h</td></tr><tr data-d="6"><td>Sábado</td><td>Fechado</td></tr><tr data-d="0"><td>Domingo</td><td>Fechado</td></tr>
+  </tbody></table>
+</section>
+
+<section class="fim">
+  <h2>Traz que a gente ajusta</h2>
+  <p>ponto a ponto</p>
+  <a class="btn claro" data-zap="Oi! Vi o site e quero um orçamento.">Chamar no WhatsApp</a>
+</section>
+</main>
+<footer>Ateliê Costura'art Lomax · Vila Isabel<br>Prévia feita por Juan Sued</footer>
+<a class="zap" data-zap="Oi! Vi o site e quero um orçamento." aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.7 6.700 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.900 2.500 1.1 2.700c.1.2 1.9 2.900 4.600 4 1.700.7 2.300.8 3.2.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const NUM='552138414350';
+const link=m=>'https://wa.me/'+NUM+'?text='+encodeURIComponent(m);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+
+const S=[
+['Bainha','Comum ou com o detalhe original da peça.','a partir de R$ 40','#c2105f','M10 50h44M14 14h36l4 36H10zM14 43h4m4 0h4m4 0h4m4 0h4m4 0h4'],
+['Ajuste de tamanho','Aperta, solta e acerta no seu corpo.','orçamento na loja','#27518f','M8 26h48v14H8zM16 26v7m8-7v5m8-5v7m8-7v5m8-5v7'],
+['Troca de zíper','Calça, vestido, jaqueta e mochila voltam a fechar.','a partir de R$ 40','#8a3ba8','M22 8l10 18L42 8M32 26v4m0 6v4m0 6v10M26 33h6m0 10h6M27 30h10v10H27z'],
+['Consertos e remendos','Rasgou, descosturou ou furou? Tem jeito.','orçamento na loja','#b3261e','M48 8L14 52M45 11a5 5 0 1 1 7 7c-3 3-9-4-7-7M12 24c14 2 8 20 24 20'],
+['Festa e noiva','Vestido de festa ajustado para o grande dia.','orçamento na loja','#c2105f','M24 8l2 14-4 6 -12 26h44L42 28l-4-6 2-14M22 28h20'],
+['Terno e alfaiataria','Caimento certo em paletó e calça social.','orçamento na loja','#27518f','M20 8L8 16v40h48V16L44 8l-12 14zM20 8l12 40L44 8M32 40v2m0 6v2'],
+['Reforma e customização','A peça parada no armário ganha outra cara.','orçamento na loja','#8a3ba8','M16 50a7 7 0 1 0 0-.1M48 50a7 7 0 1 0 0-.1M21 45L48 10M43 45L16 10'],
+['Uniformes','Ajustes para escola e trabalho.','orçamento na loja','#1d6b52','M22 8L6 20l8 10 6-4v30h24V26l6 4 8-10L42 8c-4 7-16 7-20 0z'],
+['Cortina, cama e mesa','Barra de cortina, lençol, toalha e afins.','orçamento na loja','#9a6200','M8 10h48M14 10v44c8-6 10-24 8-44M50 10v44c-8-6-10-24-8-44'],
+['Infantil e fantasia','Roupa de criança, festa da escola e desfile.','orçamento na loja','#c2105f','M32 8l7 15 16 2-12 11 3 17-14-8-14 8 3-17L9 25l16-2z'],
+['Artesanato e lembrancinhas','Feito à mão para presentear.','orçamento na loja','#b3261e','M10 24h44v32H10zM6 16h52v8H6zM32 16v40M32 16C20 16 18 4 26 6s6 10 6 10 0-8 6-10 6 10-6 10']];
+
+$('#trilho').innerHTML=S.map((s,i)=>`<a class="cartao" style="--c:${s[3]}" href="#pedido" data-s="${i}"><div><svg viewBox="0 0 64 64" aria-hidden="true"><path d="${s[4]}"/></svg><h3>${s[0]}</h3><p>${s[1]}</p><em>${s[2]}</em></div></a>`).join('');
+$('#c-serv').innerHTML=S.map((s,i)=>`<input type="radio" name="serv" id="s${i}" value="${s[0]}"><label for="s${i}">${s[0]}</label>`).join('');
+
+/* horário do Rio, independente do fuso de quem abre */
+const agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+const dias=[];for(let i=0;dias.length<5;i++){const d=new Date(agora);d.setDate(d.getDate()+i);const w=d.getDay();
+ const dm=d.getDate()+'/'+(d.getMonth()+1);
+ if(w===0||w===6||dm==='1/1'||dm==='25/12'||(i===0&&d.getHours()>=18))continue;
+ const data=d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});
+ dias.push([(i===0?'Hoje':d.toLocaleDateString('pt-BR',{weekday:'short'}).replace('.',''))+', '+data,d.toLocaleDateString('pt-BR',{weekday:'long'})+', '+data]);}
+$('#c-dia').innerHTML=dias.map((d,i)=>`<input type="radio" name="dia" id="d${i}" value="${d[1]}"><label for="d${i}">${d[0]}</label>`).join('');
+
+const aberto=agora.getDay()>0&&agora.getDay()<6&&agora.getHours()>=9&&agora.getHours()<18;
+$('#status').classList.toggle('on',aberto);
+$('#status span').textContent=aberto?'Aberto agora, até as 18h':'Fechado agora. Atendemos de segunda a sexta, 9h às 18h';
+$(`#horas tr[data-d="${agora.getDay()}"]`).classList.add('hoje');
+
+function resumo(){const f=new FormData($('#form')),s=f.get('serv'),d=f.get('dia'),u=f.get('urg');
+ $('#r-serv').textContent=s||'escolha ao lado';$('#r-dia').textContent=d||'escolha ao lado';$('#r-urg').textContent=u;
+ $('#enviar').href=link('Oi! Vi o site e quero um serviço.'+(s?'\nServiço: '+s:'')+(d?'\nPretendo levar: '+d:'')+(u==='Sim'?'\nTenho urgência.':''));}
+$('#form').addEventListener('change',resumo);resumo();
+$('#trilho').addEventListener('click',e=>{const c=e.target.closest('.cartao');if(c){$('#s'+c.dataset.s).checked=true;resumo();}});
+$$('[data-zap]').forEach(a=>{a.href=link(a.dataset.zap);a.target='_blank';a.rel='noopener'});
+
+/* animações */
+(function(){
+const pre=$('#pre'),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!window.gsap||!window.ScrollTrigger||calmo){pre.style.display='none';return}
+gsap.registerPlugin(ScrollTrigger);
+let lenis=null;
+if(window.Lenis){lenis=new Lenis();lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+ $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const h=a.getAttribute('href');if(h.length>1){e.preventDefault();lenis.scrollTo(h,{offset:h==='#servicos'?0:-70})}}));}
+gsap.timeline()
+ .to('#anel',{strokeDashoffset:0,duration:1,ease:'power2.inOut'})
+ .to(pre,{yPercent:-100,duration:.8,ease:'expo.inOut'},'+=.15')
+ .set(pre,{display:'none'})
+ .from('h1 .ln>span',{yPercent:115,stagger:.12,duration:1.1,ease:'expo.out'},'-=.3')
+ .from('.selo>img',{scale:.7,opacity:0,rotate:-12,duration:1.1,ease:'back.out(1.5)'},'<')
+ .from('.etq',{scale:0,stagger:.15,duration:.5,ease:'back.out(2.5)'},'-=.5');
+
+gsap.to('#barra',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:true}});
+gsap.to('.selo',{yPercent:14,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+[['.f1',0,-30],['.f2',-30,0]].forEach(([s,a,b])=>gsap.fromTo(s,{xPercent:a},{xPercent:b,ease:'none',scrollTrigger:{trigger:'.faixas',start:'top bottom',end:'bottom top',scrub:.6}}));
+
+const fr=$('#frase');fr.innerHTML=fr.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+gsap.fromTo('.manifesto .w',{opacity:.14},{opacity:1,stagger:.1,scrollTrigger:{trigger:fr,start:'top 80%',end:'bottom 52%',scrub:true}});
+
+const l=$('#linha');
+gsap.fromTo('.trilha>svg',{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',ease:'none',scrollTrigger:{trigger:'.trilha',start:'top 70%',end:'bottom 70%',scrub:true}});
+$$('.passo').forEach(p=>gsap.from(p.children,{x:40,opacity:0,stagger:.08,duration:.7,ease:'power3.out',scrollTrigger:{trigger:p,start:'top 78%',once:true}}));
+
+gsap.matchMedia().add('(min-width:901px)',()=>{
+ const t=$('#trilho'),dist=()=>Math.max(0,t.scrollWidth-innerWidth);
+ gsap.to(t,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.serv',start:'top top',end:()=>'+='+dist(),pin:true,scrub:.8,invalidateOnRefresh:true}});
+});
+
+gsap.fromTo('.tag',{rotate:i=>i%2?9:-9},{rotate:0,duration:2.4,ease:'elastic.out(1,.3)',stagger:.12,scrollTrigger:{trigger:'.varal',start:'top 80%',once:true}});
+$$('[data-n]').forEach(e=>{const n=+e.dataset.n,o={v:n>100?n-30:0};gsap.to(o,{v:n,duration:1.6,ease:'power2.out',onUpdate:()=>e.textContent=Math.round(o.v),scrollTrigger:{trigger:e,start:'top 85%',once:true}})});
+gsap.from('.moldura',{opacity:0,scale:.85,stagger:.1,duration:.7,ease:'back.out(1.6)',scrollTrigger:{trigger:'.molduras',start:'top 80%',once:true}});
+addEventListener('load',()=>ScrollTrigger.refresh());
+})();
+</script>
+</body>
+</html>
